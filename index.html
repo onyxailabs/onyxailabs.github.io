@@ -22,7 +22,7 @@
 <meta name="p:domain_verify" content="5a442900bd29d851a7ef948ca3e6450d"/>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://onyxailabs.me/#org","name":"Onyx AI Labs","url":"https://onyxailabs.me/","logo":"https://onyxailabs.me/og-image.png","founder":{"@type":"Person","name":"Muhammad Mohsin","image":"https://onyxailabs.me/founder-photo.jpg"},"email":"contactonyxailabs@gmail.com","sameAs":["https://onyxailabs.gumroad.com","https://github.com/onyxailabs","https://www.youtube.com/@onyxaipk","https://www.youtube.com/@The8KLoop","https://www.linkedin.com/in/muhammad-mohsin-2983b6267/","https://dev.to/mohsinakram91","https://facebook.com/people/ONYX-Systems/61567090904745/"]},
+{"@type":"Organization","@id":"https://onyxailabs.me/#org","name":"Onyx AI Labs","url":"https://onyxailabs.me/","logo":"https://onyxailabs.me/og-image.png","founder":{"@type":"Person","name":"Muhammad Mohsin","image":"https://onyxailabs.me/founder-photo.jpg"},"email":"contactonyxailabs@gmail.com","sameAs":["https://onyxailabs.gumroad.com","https://github.com/onyxailabs","https://www.youtube.com/@onyxaipk","https://www.youtube.com/@The8KLoop","https://www.linkedin.com/in/muhammad-mohsin-2983b6267/","https://dev.to/mohsinakram91","https://facebook.com/people/ONYX-Systems/61567090904745/","https://www.issuewire.com/onyx-ai-labs-launches-12-software-tools-you-pay-for-once-and-own-forever-1879583340013374","https://us.acrofan.com/detail.php?number=1025830","https://www.pr.com/press-release/982589"]},
 {"@type":"WebSite","@id":"https://onyxailabs.me/#site","url":"https://onyxailabs.me/","name":"Onyx AI Labs","publisher":{"@id":"https://onyxailabs.me/#org"}},
 {"@type":"ItemList","name":"Onyx AI Labs software — pay once, own forever","itemListElement":[
 {"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"OnyxIQ — YouTube Growth Studio","applicationCategory":"BusinessApplication","operatingSystem":"Chrome extension / Web","offers":{"@type":"Offer","price":"49","priceCurrency":"USD","url":"https://onyxailabs.gumroad.com/l/onyxiq"}}},
@@ -340,6 +340,14 @@ footer .blurb{color:var(--muted);font-size:14.5px;max-width:300px;margin-top:12p
 .adslot .ad-label{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
 .ad-banner{display:flex;justify-content:center;overflow:hidden;border-radius:12px}
 .ad-native{max-width:880px;margin:0 auto;text-align:left}
+.lib-list{list-style:none;margin:0}
+.lib-list li{padding:15px 2px;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}
+.lib-list li:last-child{border-bottom:0}
+.lib-list a{color:var(--gold);font-weight:600;text-decoration:none}
+.lib-list a:hover{text-decoration:underline}
+.lib-list b{color:#fff;font-family:'Space Grotesk';font-size:16.5px}
+.lib-list .lp{float:right;color:var(--gold);font-family:'Space Grotesk';font-weight:700;white-space:nowrap;margin-left:14px}
+@media(max-width:640px){.lib-list .lp{float:none;display:block;margin:2px 0 0}}
 </style>
 </head>
 <body>
@@ -361,6 +369,9 @@ footer .blurb{color:var(--muted);font-size:14.5px;max-width:300px;margin-top:12p
       <a href="#bundle">Bundle</a>
       <a href="#free">Free Tools</a>
       <a href="#faq">FAQ</a>
+      <a href="/guides/">Guides</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
       <a class="btn btn-gold btn-sm" href="https://onyxailabs.gumroad.com" target="_blank" rel="noopener">Visit the Store</a>
     </div>
   </nav>
@@ -440,7 +451,7 @@ footer .blurb{color:var(--muted);font-size:14.5px;max-width:300px;margin-top:12p
         <h3>What OnyxIQ does — and how it uses Google APIs</h3>
         <p>OnyxIQ's purpose is to help YouTube creators grow their own channels. When a creator signs in with Google or adds their own YouTube API key, OnyxIQ uses the YouTube Data API and the YouTube Analytics API in read-only mode to show that creator their own channel and video statistics, audit their titles, descriptions and tags, research keywords, and suggest improvements. OnyxIQ only ever accesses the signed-in creator's own data, and only to provide these features. All processing happens in the creator's browser — OnyxIQ has no server that receives or stores Google user data.</p>
         <p>OnyxIQ does not use Google APIs, Google user data, or any data obtained through Google APIs to create, generate, transform, or facilitate AI-generated non-consensual intimate imagery (AI NCII), and it does not use Google APIs for any form of deepfake or intimate-imagery abuse.</p>
-        <p>See the <a href="Catalog/onyxiq-privacy.html">OnyxIQ privacy policy</a> for full details of the data OnyxIQ accesses and why.</p>
+        <p>See the <a href="https://onyxailabs.me/Catalog/onyxiq-privacy.html">OnyxIQ privacy policy</a> for full details of the data OnyxIQ accesses and why. The site-wide <a href="/privacy/">privacy policy</a> covers this website itself.</p>
       </div>
     </div>
   </section>
@@ -496,6 +507,35 @@ footer .blurb{color:var(--muted);font-size:14.5px;max-width:300px;margin-top:12p
           <div><a class="btn btn-gold" id="spotBtn" href="#" target="_blank" rel="noopener">View product</a></div>
           <div class="spot-dots" id="spotDots"></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FULL LIBRARY (static list — crawlable text for search engines) ================= -->
+  <section id="library-list" style="padding-top:30px">
+    <div class="wrap">
+      <div class="kicker reveal">The full library</div>
+      <h2 class="sec-title reveal">Every Onyx AI Labs product, in one list</h2>
+      <p class="sec-sub reveal">The complete library of one-time-payment software — the same products shown in the grid above, listed here as plain text so search engines can read them all. Every price below is a one-time payment, and every product carries a 14-day money-back guarantee.</p>
+      <div class="panel reveal" style="margin-top:40px">
+        <ul class="lib-list">
+          <li><span class="lp">$49 one-time</span><a href="https://onyxailabs.gumroad.com/l/onyxiq" target="_blank" rel="noopener"><b>OnyxIQ — YouTube Growth Studio</b></a> — Channel and video audits, keyword research, competitor compare and thumbnail feed-testing. The one-time alternative to TubeBuddy and vidIQ. Also see the <a href="/onyxiq/">OnyxIQ page</a> and our <a href="/guides/what-is-onyxiq/">guide to OnyxIQ</a>.</li>
+          <li><span class="lp">$49 one-time</span><a href="https://onyxailabs.gumroad.com/l/onyxtranscribe" target="_blank" rel="noopener"><b>OnyxTranscribe — Offline Creator Transcriber</b></a> — Audio and video to transcripts, subtitles and notes, 100% offline on Windows. No uploads, no minute caps.</li>
+          <li><span class="lp">$49 one-time</span><a href="https://onyxailabs.gumroad.com/l/viral-content-machine" target="_blank" rel="noopener"><b>Viral Content Machine</b></a> — One topic in, a week of content out. A 28-node n8n system with Hook Lab, Trend Radar and a self-publishing queue for five platforms.</li>
+          <li><span class="lp">$39 one-time</span><a href="https://onyxailabs.gumroad.com/l/privatesuite" target="_blank" rel="noopener"><b>PrivateSuite</b></a> — Private AI meeting notetaker and spend tracker in one suite. Recording, transcription and summaries that never upload your data.</li>
+          <li><span class="lp">$49 one-time</span><a href="https://onyxailabs.gumroad.com/l/emosense-b2b" target="_blank" rel="noopener"><b>EmoSense B2B</b></a> — Customer emotion analytics dashboard that runs 100% in the browser: sentiment, emotions, intent and action items from your feedback.</li>
+          <li><span class="lp">$29 one-time</span><a href="https://onyxailabs.gumroad.com/l/aispendtracker" target="_blank" rel="noopener"><b>AI Spend Tracker</b></a> — Every AI subscription and API cost in one local dashboard, with a Savings Analyzer that shows where your money leaks. See <a href="/guides/track-ai-subscription-costs/">how to track AI subscription costs</a>.</li>
+          <li><span class="lp">$19 one-time</span><a href="https://onyxailabs.gumroad.com/l/ai-content-tools" target="_blank" rel="noopener"><b>AI Content Tools</b></a> — Twelve everyday AI writing and marketing tools in one app, running on your own free Gemini key.</li>
+          <li><span class="lp">$49 one-time</span><a href="https://onyxailabs.gumroad.com/l/whatsappkit" target="_blank" rel="noopener"><b>WhatsAppKit</b></a> — Four production-ready n8n WhatsApp workflows: order bot, AI lead qualifier, FAQ auto-reply and opt-in broadcast. See <a href="/guides/whatsapp-automation-with-n8n/">WhatsApp automation with n8n</a>.</li>
+          <li><span class="lp">$59 one-time</span><a href="https://onyxailabs.gumroad.com/l/agentkit" target="_blank" rel="noopener"><b>AgentKit</b></a> — Five local-first AI agents as import-ready n8n workflows: Telegram assistant, content repurposer, lead qualifier, researcher and support bot.</li>
+          <li><span class="lp">$29 one-time</span><a href="https://onyxailabs.gumroad.com/l/contractkit" target="_blank" rel="noopener"><b>ContractKit</b></a> — Freelance contract templates and generator that works 100% offline: five templates, smart clauses, drawn signatures, client-ready PDFs.</li>
+          <li><span class="lp">$59 one-time</span><a href="https://onyxailabs.gumroad.com/l/primeerp" target="_blank" rel="noopener"><b>PrimeERP</b></a> — Self-hosted mini ERP for small business: invoicing, inventory, HR and accounting in one dashboard. Full source code, Docker install.</li>
+          <li><span class="lp">$79 one-time</span><a href="https://onyxailabs.gumroad.com/l/proposalite" target="_blank" rel="noopener"><b>ProposaLite</b></a> — Proposal builder with built-in e-signature. Draft, share one private link, and your client signs right on the page.</li>
+          <li><span class="lp">$99 one-time</span><a href="https://onyxailabs.gumroad.com/l/tenderos" target="_blank" rel="noopener"><b>TenderOS</b></a> — Tender and procurement management end to end: bids, deadlines, documents, approvals and audit trail, on your own infrastructure.</li>
+          <li><span class="lp">$79 one-time</span><a href="https://onyxailabs.gumroad.com/l/dpp" target="_blank" rel="noopener"><b>DPP — Digital Product Passport</b></a> — Product passports with QR verification and live analytics, built for the EU's incoming digital product rules. Self-hosted, full source.</li>
+          <li><span class="lp">Free</span><a href="https://onyxailabs.github.io/onyxpdf/" target="_blank" rel="noopener"><b>OnyxPDF — Free PDF &amp; Image Tools</b></a> — Fifty browser-based PDF and image tools that run entirely on your device. No uploads, no sign-up, no daily limits. Also see the <a href="/onyxpdf/">OnyxPDF page</a>.</li>
+          <li><span class="lp">$319 one-time</span><a href="https://onyxailabs.gumroad.com/l/complete-bundle" target="_blank" rel="noopener"><b>The Complete Bundle — all 12 tools</b></a> — Twelve tools in one purchase for $319 instead of $638 separately. OnyxIQ is sold separately and is not part of the bundle.</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -668,7 +708,8 @@ footer .blurb{color:var(--muted);font-size:14.5px;max-width:300px;margin-top:12p
         <a href="https://www.linkedin.com/in/muhammad-mohsin-2983b6267/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://dev.to/mohsinakram91" target="_blank" rel="noopener">dev.to</a>
         <a href="https://www.pinterest.com/onyxailabs/" target="_blank" rel="noopener">Pinterest</a>
-        <a href="Catalog/onyxiq-privacy.html">Privacy policy</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="/terms/">Terms of use</a>
       </div>
     </div>
     <div class="copyright">

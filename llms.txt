@@ -24,6 +24,14 @@
 - [Best free AI tools for freelancers](https://onyxailabs.me/guides/best-free-ai-tools-for-freelancers/): an honest starter stack — ChatGPT, Claude, Gemini, Canva, CapCut and Notion free tiers.
 - [How to track AI subscription costs](https://onyxailabs.me/guides/track-ai-subscription-costs/): how to audit an AI tool stack and stop paying for unused subscriptions.
 - [How to set up an MCP server](https://onyxailabs.me/guides/how-to-set-up-an-mcp-server/): install the official filesystem MCP server, connect it and run real tool calls safely.
+- [WhatsApp auto-reply for a small business](https://onyxailabs.me/guides/whatsapp-auto-reply-for-small-business/): the official WhatsApp Business API versus a phone app, the four routes, real costs, and setup in a day.
+- [OnyxIQ vs TubeBuddy vs vidIQ](https://onyxailabs.me/guides/onyxiq-vs-tubebuddy-vs-vidiq/): price counted over one and two years, features, channel data privacy, and which creator each tool fits.
+- [One-time-payment software](https://onyxailabs.me/guides/one-time-payment-software/): what buy-once software really is, how subscriptions add up, and what to check before buying once.
+
+## Legal
+
+- [Privacy Policy](https://onyxailabs.me/privacy/): what this website collects (almost nothing directly), Gumroad purchases, cookies and advertising.
+- [Terms of Use](https://onyxailabs.me/terms/): one-time payments, the 14-day money-back guarantee, licences, and honest limits.
 
 ## About and contact
 

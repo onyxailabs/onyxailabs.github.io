@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WhatsApp Auto-Reply for a Small Business: Set It Up in a Day (2026)</title>
+<meta name="description" content="WhatsApp auto-reply for a small business: what it can answer, the three setup routes (Business app, n8n + Cloud API, ready-made WhatsAppKit), real message examples, costs and Meta's limits.">
+<link rel="canonical" href="https://onyxailabs.me/guides/whatsapp-auto-reply-for-small-business/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://onyxailabs.me/guides/whatsapp-auto-reply-for-small-business/">
+<meta property="og:title" content="WhatsApp Auto-Reply for a Small Business: Set It Up in a Day (2026)">
+<meta property="og:description" content="WhatsApp auto-reply for a small business: what it can answer, the three setup routes, real message examples, costs and Meta's limits.">
+<meta property="og:image" content="https://onyxailabs.me/og-image.png">
+<meta property="og:site_name" content="Onyx AI Labs">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,4 92,50 50,96 8,50' fill='%23f5c542'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"WhatsApp Auto-Reply for a Small Business: Set It Up in a Day (2026)","description":"WhatsApp auto-reply for a small business: what it can answer, the three setup routes (Business app, n8n + Cloud API, ready-made WhatsAppKit), real message examples, costs and Meta's limits.","mainEntityOfPage":"https://onyxailabs.me/guides/whatsapp-auto-reply-for-small-business/","datePublished":"2026-11-29","dateModified":"2026-11-29","author":{"@type":"Person","name":"Muhammad Mohsin"},"publisher":{"@type":"Organization","name":"Onyx AI Labs","url":"https://onyxailabs.me/"}}
+</script>
+<style>
+:root{
+  --bg:#05060f; --bg2:#0a0c1d; --panel:#0e1126; --panel2:#12152e;
+  --line:rgba(255,255,255,.09); --txt:#eef0ff; --muted:#a7abd0;
+  --gold:#f5c542; --gold2:#ffdf8e; --violet:#7c5cff; --green:#2ee6a8;
+  --radius:18px; --max:1100px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',system-ui,Arial,sans-serif;line-height:1.7}
+h1,h2,h3{font-family:'Space Grotesk','Inter',sans-serif;line-height:1.2}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+::selection{background:var(--gold);color:#111}
+header{border-bottom:1px solid var(--line);background:rgba(5,6,15,.9)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:var(--max);margin:0 auto;padding:16px 22px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--txt);font-family:'Space Grotesk';font-weight:700;letter-spacing:.14em;font-size:17px}
+.logo:hover{text-decoration:none}
+.logo .gem{width:28px;height:28px;flex:none}
+.logo small{display:block;font-size:9px;letter-spacing:.34em;color:var(--gold);font-weight:600}
+.nav-links{display:flex;gap:24px;flex-wrap:wrap}
+.nav-links a{color:var(--muted);font-size:14.5px;font-weight:500;text-decoration:none}
+.nav-links a:hover{color:#fff;text-decoration:none}
+.article{max-width:760px;margin:0 auto;padding:54px 22px 72px}
+.kicker{color:var(--gold);font-weight:700;letter-spacing:.26em;font-size:12px;text-transform:uppercase;margin-bottom:14px}
+.article h1{font-size:clamp(32px,5vw,46px);margin-bottom:20px}
+.article h2{font-size:clamp(23px,3.4vw,29px);margin:40px 0 12px}
+.article h3{font-size:19px;margin:26px 0 8px}
+.article p{color:var(--muted);font-size:16.5px;margin-bottom:16px}
+.article p.lede{font-size:18.5px;color:#dfe2ff}
+.article ul{color:var(--muted);font-size:16.5px;margin:0 0 16px 22px}
+.article li{margin-bottom:8px}
+.article strong{color:var(--txt)}
+.example-box{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid rgba(245,197,66,.35);border-radius:var(--radius);padding:26px;margin:26px 0}
+.example-box h3{margin-top:0;color:var(--gold2)}
+.example-box p:last-child{margin-bottom:0}
+.cta-box{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:26px;margin-top:38px}
+.cta-box p{margin-bottom:10px}
+.cta-box p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);background:rgba(5,6,15,.9);padding:40px 22px 30px}
+.foot{max-width:var(--max);margin:0 auto;display:flex;flex-wrap:wrap;gap:14px 44px;justify-content:space-between}
+.foot .brand{font-family:'Space Grotesk';font-weight:700;letter-spacing:.14em}
+.foot p,.foot a{color:var(--muted);font-size:14.5px}
+.foot a:hover{color:var(--gold)}
+.foot-links{display:flex;gap:22px;flex-wrap:wrap}
+.copyright{max-width:var(--max);margin:26px auto 0;padding-top:18px;border-top:1px solid var(--line);color:#6d7199;font-size:13px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is WhatsApp auto-reply for a small business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is an automatic reply sent when a customer messages your WhatsApp Business number — usually a greeting, your opening hours, or an answer to a question you get every day. The customer gets an instant answer at any hour, and you or your team follow up personally for anything the reply cannot handle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is WhatsApp auto-reply free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The basic away message inside the WhatsApp Business app is free. A fuller setup through the official WhatsApp Cloud API costs Meta's per-conversation fees beyond a free monthly allowance, and you pay for wherever the automation runs. Ready-made workflow kits such as WhatsAppKit are a separate one-time purchase of $49."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can auto-reply answer questions, or only say hello?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both, depending on the setup. The Business app's built-in away message can only send one fixed message. A workflow setup can answer from your own FAQ list — opening hours, prices, delivery areas — and look up an order status, then hand anything unusual to a human."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will auto-reply get my WhatsApp number banned?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not if it runs through Meta's official WhatsApp Cloud API or the WhatsApp Business app. Numbers get banned when businesses use unofficial gateways, scraped sessions, or spam people who never opted in. The official route, with messages only to people who contacted you or opted in, is the safe one."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to set up WhatsApp auto-reply?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Business app's away message takes minutes. A full workflow setup takes under an hour once your accounts exist — the slow part is Meta's side: registering your number, getting message templates approved, and completing business verification. Plan for days end to end and start the Meta steps first."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="logo" href="/" aria-label="Onyx AI Labs home">
+      <svg class="gem" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,4 92,50 50,96 8,50" fill="none" stroke="#f5c542" stroke-width="7"/><polygon points="50,26 72,50 50,74 28,50" fill="#f5c542"/></svg>
+      <span>ONYX<small>AI LABS</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/guides/">Guides</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="article">
+  <div class="kicker">Guide</div>
+  <h1>WhatsApp Auto-Reply for a Small Business: Set It Up in a Day (2026)</h1>
+
+  <p class="lede">WhatsApp auto-reply means a customer who messages your business number gets an answer immediately — even at 2 a.m., even while you are with another customer. For a small business, it is usually the first automation worth building: it answers the same five questions you already answer by hand every day, and it hands everything else to a person. This guide covers what auto-reply can and cannot do, the three setup routes, real message examples, and the honest limits.</p>
+
+  <h2>What auto-reply actually does</h2>
+  <p>At its simplest, auto-reply is a message your number sends by itself when someone writes to you. The useful version goes further: it matches the incoming message against the questions your customers ask every day — opening hours, prices, delivery areas, how to book — and answers from a list <em>you</em> wrote, in your own words. When a message does not match anything on that list, the system tells the customer a person will reply shortly and notifies you. That split is the whole point: the routine is instant, and the unusual still gets a human.</p>
+  <p>What auto-reply does not do is sell, negotiate, or handle complaints. A customer asking for a discount, reporting a problem, or describing something unusual should reach a person. Any tool that promises to replace that judgement entirely is selling you a demo, not a system.</p>
+
+  <h2>The three setup routes</h2>
+  <h3>Route 1 — WhatsApp Business app, built-in away message (free, minutes)</h3>
+  <p>The WhatsApp Business app has an away message built in: one fixed message sent automatically outside your business hours, or always. It costs nothing and takes minutes to write. Its limit is that it is one message — it cannot answer different questions differently, look anything up, or know whether the customer already got an answer. For a business that only needs "thanks for messaging, we open at 9 a.m.", this is enough, and you should start here.</p>
+  <h3>Route 2 — n8n plus the official WhatsApp Cloud API (free software, real setup)</h3>
+  <p>For a fuller system, the standard route is Meta's official <strong>WhatsApp Cloud API</strong> with the open-source workflow tool <strong>n8n</strong> in front of it. Incoming messages arrive as a webhook, an n8n workflow reads each one, matches it against your FAQ list or looks up an order, and sends the reply. You host n8n yourself (free) or pay for n8n Cloud. The full route is explained in our guides to <a href="/guides/whatsapp-automation-with-n8n/">WhatsApp automation with n8n</a> and <a href="/guides/how-to-set-up-whatsapp-cloud-api/">setting up the WhatsApp Cloud API</a>. The slow part is Meta's side — registering the number, template approval, and business verification — so start those steps first.</p>
+  <h3>Route 3 — Ready-made workflows (WhatsAppKit, $49 one time)</h3>
+  <p>If you would rather not build the workflows from a blank canvas, <strong>WhatsAppKit</strong> is a ready-made set of four production n8n workflows — FAQ auto-reply, order-status lookup, reminders, and human takeover — with a step-by-step guide written from steps that were actually run. It costs $49 once. It does not remove Meta's steps or Meta's conversation fees; it removes the blank-canvas work. For a business that wants the system running this week rather than built this month, that is the practical difference.</p>
+
+  <div class="example-box">
+    <h3>Worked example — a small salon (example)</h3>
+    <p><em>The following is an illustrative example of how a small business might use auto-reply; it is not a case study of a real customer.</em></p>
+    <p>A small salon gets the same messages every day: "What are your hours?", "How much is a haircut?", "Are you open on Sunday?" and "I want to book an appointment." With an FAQ auto-reply, the first three are answered instantly from the list the owner wrote once. The booking request is different — it needs a person — so the workflow replies that appointments are booked by the team, notes the request, and notifies the owner, who confirms the slot personally. The owner stops retyping opening hours and starts each morning with a short list of real booking requests instead of forty unread messages.</p>
+  </div>
+
+  <h2>Message examples you can copy and adapt</h2>
+  <p>Good auto-replies are short, specific, and honest about what happens next. A few starting points — rewrite them in your own words and with your own details before you use them:</p>
+  <ul>
+    <li><strong>Greeting:</strong> "Hello, thanks for messaging [business name]. We reply in person during opening hours (9 a.m. – 9 p.m.). Here are the answers to the questions we get most: hours, prices, and how to order are below."</li>
+    <li><strong>Opening hours:</strong> "We are open Monday to Saturday, 9 a.m. to 9 p.m., and closed on Sunday. Messages sent outside these hours are answered the next working day."</li>
+    <li><strong>Price question:</strong> "Our price list is here: [link]. If you tell us what you need, we will confirm the exact price before you order — no surprises."</li>
+    <li><strong>Out of hours:</strong> "Thanks for your message — we are closed right now and will reply in person when we open at 9 a.m. If this is urgent, please call [number]."</li>
+    <li><strong>Anything unusual:</strong> "Thanks — this one needs a person, so I have passed it to the team. We will reply within [timeframe]."</li>
+  </ul>
+  <p>Two rules for all of them: never let the reply promise something you cannot deliver ("we reply in 5 minutes" when you reply tomorrow), and always say what happens next. An auto-reply that hides the wait is worse than no reply at all.</p>
+
+  <h2>Honest limits — read this before you build</h2>
+  <ul>
+    <li><strong>Meta charges per-conversation fees.</strong> Beyond a free monthly allowance, the Cloud API bills per conversation, and rates vary by country and conversation type. The workflow software may be yours, but the channel is Meta's.</li>
+    <li><strong>Messages you start follow template rules.</strong> Replies inside an open conversation are flexible; messages you send first — like reminders — must use pre-approved templates. Plan for that approval step.</li>
+    <li><strong>Business verification takes days.</strong> Registering the number and getting full access runs on Meta's clock. Start the Meta steps before you build the workflows.</li>
+    <li><strong>Never message people who did not opt in.</strong> Auto-reply answers people who write to you. Broadcasts go only to customers who consented. Unsolicited bulk messaging gets numbers banned.</li>
+    <li><strong>Start with your single most repetitive question.</strong> One working auto-reply beats five half-built ones. Add the next answer only after the first has run for a while.</li>
+  </ul>
+
+  <h2>Frequently asked questions</h2>
+  <h3>What is WhatsApp auto-reply for a small business?</h3>
+  <p>It is an automatic reply sent when a customer messages your WhatsApp Business number — usually a greeting, your opening hours, or an answer to a question you get every day. The customer gets an instant answer at any hour, and you or your team follow up personally for anything the reply cannot handle.</p>
+  <h3>Is WhatsApp auto-reply free?</h3>
+  <p>The basic away message inside the WhatsApp Business app is free. A fuller setup through the official WhatsApp Cloud API costs Meta's per-conversation fees beyond a free monthly allowance, and you pay for wherever the automation runs. Ready-made workflow kits such as <a href="https://onyxailabs.gumroad.com/l/whatsappkit" target="_blank" rel="noopener">WhatsAppKit</a> are a separate one-time purchase of $49.</p>
+  <h3>Can auto-reply answer questions, or only say hello?</h3>
+  <p>Both, depending on the setup. The Business app's built-in away message can only send one fixed message. A workflow setup can answer from your own FAQ list — opening hours, prices, delivery areas — and look up an order status, then hand anything unusual to a human.</p>
+  <h3>Will auto-reply get my WhatsApp number banned?</h3>
+  <p>Not if it runs through Meta's official WhatsApp Cloud API or the WhatsApp Business app. Numbers get banned when businesses use unofficial gateways, scraped sessions, or spam people who never opted in. The official route, with messages only to people who contacted you or opted in, is the safe one.</p>
+  <h3>How long does it take to set up WhatsApp auto-reply?</h3>
+  <p>The Business app's away message takes minutes. A full workflow setup takes under an hour once your accounts exist — the slow part is Meta's side: registering your number, getting message templates approved, and completing business verification. Plan for days end to end and start the Meta steps first.</p>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/guides/whatsapp-automation-with-n8n/">WhatsApp automation with n8n: a practical guide</a></li>
+    <li><a href="/guides/how-to-set-up-whatsapp-cloud-api/">How to set up WhatsApp Cloud API, step by step</a></li>
+    <li><a href="/guides/ai-chatbot-for-small-business/">AI chatbot for a small business: options and real costs</a></li>
+    <li><a href="/guides/automate-small-business-with-ai/">How to automate a small business with AI: 5 playbooks</a></li>
+    <li><a href="/sovereign/">Sovereign — AI WhatsApp sales employee for real estate agencies</a></li>
+  </ul>
+
+  <div class="cta-box">
+    <p><strong>WhatsAppKit — $49, one time</strong></p>
+    <p><a href="https://onyxailabs.gumroad.com/l/whatsappkit" target="_blank" rel="noopener">Get WhatsAppKit on Gumroad</a></p>
+    <p>More reading: <a href="/guides/whatsapp-automation-with-n8n/">WhatsApp automation with n8n</a>, or browse <a href="/guides/">all guides</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <div class="brand">ONYX AI LABS</div>
+      <p>One-time-payment AI tools. Buy once, own forever.</p>
+    </div>
+    <div class="foot-links">
+      <a href="mailto:contactonyxailabs@gmail.com">contactonyxailabs@gmail.com</a>
+      <a href="https://onyxailabs.gumroad.com" target="_blank" rel="noopener">Gumroad store</a>
+      <a href="https://www.youtube.com/@onyxaipk" target="_blank" rel="noopener">Onyx AI on YouTube</a>
+    </div>
+  </div>
+  <div class="copyright">© 2026 Onyx AI Labs — Muzaffargarh, Punjab, Pakistan.</div>
+</footer>
+
+</body>
+</html>
