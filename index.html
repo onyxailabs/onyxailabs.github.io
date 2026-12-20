@@ -1216,5 +1216,67 @@ try{
     "The 3D universe needs WebGL — the full product grid below has everything.";
 }
 </script>
+<!-- OnyxReach chat+voice widget — paste before </body> on onyxailabs.me
+     Zero server cost: runs in visitor browser (Web Speech API for voice).
+     Change DEMO_URL to the live OnyxReach demo page URL after publishing. -->
+<script>
+(function(){
+  var DEMO_URL="https://onyxailabs.me/reach/"; /* TODO owner: live demo URL */
+  var css="#orx-btn{position:fixed;right:18px;bottom:18px;z-index:99999;background:#111;color:#fff;border:0;border-radius:999px;padding:14px 20px;font:600 15px system-ui;cursor:pointer;box-shadow:0 8px 30px rgba(0,0,0,.35)}"
+  +"#orx-box{position:fixed;right:18px;bottom:78px;z-index:99999;width:min(360px,calc(100vw - 36px));background:#fff;color:#111;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.35);font:15px/1.5 system-ui;overflow:hidden;display:none}"
+  +"#orx-head{background:#111;color:#fff;padding:14px 16px;font-weight:700}"
+  +"#orx-log{height:260px;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:8px}"
+  +".orx-m{padding:9px 12px;border-radius:14px;max-width:88%;white-space:pre-wrap}"
+  +".orx-a{background:#f1f1f4;align-self:flex-start}.orx-u{background:#111;color:#fff;align-self:flex-end}"
+  +"#orx-row{display:flex;gap:6px;padding:10px;border-top:1px solid #eee}"
+  +"#orx-in{flex:1;border:1px solid #ddd;border-radius:10px;padding:10px;font:inherit}"
+  +".orx-b{border:0;border-radius:10px;padding:10px 12px;background:#111;color:#fff;cursor:pointer;font:inherit}"
+  +".orx-g{background:#f1f1f4;color:#111}";
+  var st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
+  var btn=document.createElement("button");btn.id="orx-btn";btn.textContent="💬 Talk to OnyxReach";
+  var box=document.createElement("div");box.id="orx-box";
+  box.innerHTML='<div id="orx-head">OnyxReach agent · text + voice 🎤</div><div id="orx-log"></div>'
+    +'<div id="orx-row"><button class="orx-b orx-g" id="orx-mic" title="Speak English / اردو">🎤</button>'
+    +'<input id="orx-in" placeholder="Type or speak…"><button class="orx-b" id="orx-send">Send</button></div>';
+  document.body.appendChild(btn);document.body.appendChild(box);
+  var log=box.querySelector("#orx-log"),inp=box.querySelector("#orx-in");
+  var voiceLang="en-US";
+  function add(who,text){var d=document.createElement("div");d.className="orx-m "+(who==="u"?"orx-u":"orx-a");
+    if(/[\u0600-\u06FF]/.test(text))d.dir="rtl";d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight;}
+  function speak(text,lang){try{if(!window.speechSynthesis)return;speechSynthesis.cancel();
+    var u=new SpeechSynthesisUtterance(String(text).replace(/\s+/g," ").slice(0,500));
+    u.lang=lang;var vs=speechSynthesis.getVoices();
+    for(var i=0;i<vs.length;i++){if(vs[i].lang&&vs[i].lang.toLowerCase().indexOf(lang.slice(0,2))===0){u.voice=vs[i];break}}
+    speechSynthesis.speak(u);}catch(e){}}
+  function reply(t){
+    var s=t.toLowerCase(),ur=/[\u0600-\u06FF]/.test(t);
+    if(/price|قیمت|cost|\$/.test(s))return ur?"قیمتیں: واٹس ایپ ایجنٹ $99 سے شروع (دنیا بھر)، پاکستان کے لیے Rs 9,999 (Rs 5,000 پیشگی)۔ مکمل فہرست ڈیمو صفحے پر ہے: "+DEMO_URL
+      :"Prices: WhatsApp agent from $99 worldwide, Rs 9,999 in Pakistan (Rs 5,000 advance). Full list on the demo page: "+DEMO_URL;
+    if(/demo|ڈیمو|order|آرڈر/.test(s))return ur?"لائیو ڈیمو یہاں دیکھیں، آرڈر آتا ہوا نظر آئے گا: "+DEMO_URL
+      :"Watch a live order happen here (2 minutes, no sign-up): "+DEMO_URL;
+    if(/guarantee|ضمانت|refund/.test(s))return ur?"ضمانت: آپ کی تفصیل ملنے کے 48 گھنٹے میں پہلا آٹومیشن آپ کے اپنے نمبر پر لائیو اور ٹیسٹ شدہ، ورنہ رقم واپس۔"
+      :"Guarantee: within 48 hours of your details, your first automation is live and tested on your own number, or your money back.";
+    if(/pay|payment|ادائیگی|jazzcash|easypaisa/.test(s))return ur?"ادائیگی: دنیا بھر کے لیے Gumroad/کارڈ، آدھی پیشگی آدھی لائیو ہونے پر۔ پاکستان: JazzCash/Easypaisa 03201847179۔"
+      :"Payment: Gumroad/card worldwide, half to start, half when live. Pakistan: JazzCash/Easypaisa 03201847179.";
+    return ur?"میں قیمت، ڈیمو، ضمانت اور ادائیگی بتا سکتا ہوں۔ ڈیمو دیکھیں: "+DEMO_URL
+      :"I can help with prices, the live demo, guarantee and payment. Start here: "+DEMO_URL;
+  }
+  function handle(t,spoken){t=(t||"").trim();if(!t)return;add("u",t);inp.value="";
+    var r=reply(t);setTimeout(function(){add("a",r);if(spoken)speak(r,/[\u0600-\u06FF]/.test(t)?"ur-PK":voiceLang);},350);}
+  btn.onclick=function(){var open=box.style.display!=="block";box.style.display=open?"block":"none";
+    if(open&&!log.children.length)add("a","Assalam-o-Alaikum! I am the OnyxReach agent. Ask me prices, or tap 🎤 and speak — English or اردو.");};
+  box.querySelector("#orx-send").onclick=function(){handle(inp.value,false)};
+  inp.addEventListener("keydown",function(e){if(e.key==="Enter")handle(inp.value,false)});
+  var SR=window.SpeechRecognition||window.webkitSpeechRecognition,mic=box.querySelector("#orx-mic");
+  if(!SR){mic.disabled=true;mic.textContent="🎤✕";mic.title="Voice input needs Chrome/Edge — typing works";}
+  else{var rec=new SR();rec.interimResults=false;
+    mic.onclick=function(){voiceLang=voiceLang==="en-US"?"ur-PK":"en-US";rec.lang=voiceLang;
+      mic.textContent="🔴";try{rec.start()}catch(e){mic.textContent="🎤"}};
+    rec.onresult=function(ev){handle(ev.results[0][0].transcript,true)};
+    rec.onend=function(){mic.textContent="🎤"};
+    rec.onerror=function(){mic.textContent="🎤"};}
+})();
+</script>
+
 </body>
 </html>
