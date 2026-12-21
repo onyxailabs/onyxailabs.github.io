@@ -15,6 +15,14 @@
 
 - [OnyxReach — WhatsApp AI receptionist & chatbot](https://onyxailabs.me/reach/): done-for-you WhatsApp automation for clinics, restaurants and businesses of all sizes, worldwide (USA, UK, UAE/Gulf priority, Pakistan included). Auto-reply, bookings and orders answered 24/7 on the customer's own WhatsApp number; live demo with a guide agent and live order panel on the page. Entry WhatsApp auto-reply + FAQ setup: $99 worldwide / Rs 9,999 in Pakistan; monthly maintenance Rs 2,999 in Pakistan; first automation live and tested within 48 hours of receiving the customer's details, or money back. Payment and final confirmation always stay with the business owner.
 
+## Free tools and calculators
+
+- [Free tools hub](https://onyxailabs.me/tools/): free YouTube SEO score checker, WhatsApp link and QR generator, and Pakistan invoice generator.
+- [WhatsApp Revenue Leak Analyzer](https://onyxailabs.me/revenue-leak/): estimates monthly revenue lost to missed WhatsApp replies and shows a receptionist demo for your own business.
+- [WhatsApp AI receptionist for clinics](https://onyxailabs.me/clinics.html): appointment booking, reminders and patient enquiry replies on WhatsApp.
+- [WhatsApp AI receptionist for restaurants](https://onyxailabs.me/restaurants.html): table reservations, order taking and menu enquiries on WhatsApp.
+- [Agency partners](https://onyxailabs.me/partners/): white-label WhatsApp AI receptionist builds and 20% recurring referral share for agencies.
+
 ## Free guides (on this site)
 
 - [What is OnyxIQ?](https://onyxailabs.me/guides/what-is-onyxiq/): the YouTube Growth Studio explained, including its seven modules and pricing.
