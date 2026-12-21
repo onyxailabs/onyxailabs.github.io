@@ -72,9 +72,6 @@ input:focus,select:focus,textarea:focus{border-color:var(--accent)}
 footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .review{border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px;background:#0a0f1c}
 .review .r-stars{color:var(--gold)}
-.urdu{direction:rtl;text-align:right;line-height:2.1;font-size:16px}
-.urdu h2{font-size:24px}
-.msg.ur{direction:rtl;text-align:right;line-height:2}
 /* ---- working demo simulation ---- */
 .sim{margin-top:30px;overflow:hidden;position:relative}
 .sim-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap}
@@ -94,7 +91,6 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
 .bubble.customer{align-self:flex-start;background:#202c33;border-top-left-radius:3px}
 .bubble.agent{align-self:flex-end;background:#005c4b;border-top-right-radius:3px}
 .bubble small{display:block;text-align:right;color:rgba(255,255,255,.62);font-size:10.5px;margin-top:4px}
-.bubble.ur{direction:rtl;text-align:right;line-height:1.95}.bubble.ur small{text-align:left}
 .typing{align-self:flex-end;background:#005c4b;border-radius:12px;border-top-right-radius:3px;padding:12px 15px;display:none;gap:5px}
 .typing.show{display:flex}.typing i{width:7px;height:7px;border-radius:50%;background:#d9fdd3;animation:blink 1s infinite}.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
 @keyframes blink{0%,100%{opacity:.25;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
@@ -114,7 +110,6 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
 .owner-note.show{opacity:1;color:var(--text);border-color:rgba(251,191,36,.55)}
 .sim-caption{margin-top:18px;background:#0a0f1c;border:1px solid var(--line);border-radius:16px;padding:16px 18px;min-height:76px}
 .sim-caption strong{color:var(--accent);display:block;margin-bottom:3px}
-.sim-caption.ur{direction:rtl;text-align:right;line-height:2}
 .progress{height:7px;background:#16223d;border-radius:999px;overflow:hidden;margin-top:14px}
 .progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .7s ease}
 .sim-video{margin-top:18px}
@@ -125,9 +120,8 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
 <body>
 <div class="wrap">
 <header>
-  <div><div class="logo">ONYX<span>REACH</span></div><div class="tag">Onyx AI Labs · lead se deal tak</div></div>
+  <div><div class="logo">ONYX<span>REACH</span></div><div class="tag">Onyx AI Labs · from lead to deal</div></div>
   <div style="display:flex;gap:10px;flex-wrap:wrap">
-    <button class="btn ghost" id="urduToggle" type="button">اردو</button>
     <button class="btn ghost" id="exportBtn" type="button">Export my data (JSON)</button>
     <a href="#custom"><button class="btn" type="button">Custom order</button></a>
   </div>
@@ -136,7 +130,7 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
 <div class="hero">
   <h1>Your customers message at midnight. <em>Your agent answers.</em></h1>
   <p>Talk to the guide agent below. It will walk you step by step, take a test order, and you will watch that order arrive live on the right — exactly what your own customers would experience.</p>
-  <p class="tag">Worldwide service — USA, UK, UAE/Gulf priority, Pakistan included. English first for international customers; پاکستان کے لیے اصل اردو میں بات کریں — ایجنٹ اردو میں ہی جواب دے گا۔</p>
+  <p class="tag">Worldwide service — USA, UK, UAE/Gulf priority, Pakistan included. The agent speaks English, in text and voice.</p>
 </div>
 
 
@@ -149,7 +143,6 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
     <div class="sim-controls">
       <button class="btn" id="simPlay" type="button">▶ Play demo</button>
       <button class="btn ghost" id="simRestart" type="button">↻ Restart</button>
-      <button class="btn ghost" id="simLang" type="button">اردو captions</button>
     </div>
   </div>
 
@@ -198,37 +191,22 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
   </div>
 </section>
 
-<section id="urduSection" style="display:none">
-  <div class="card urdu" lang="ur" dir="rtl">
-    <h2>پاکستان کے کاروباروں کے لیے</h2>
-    <p>آپ کے گاہک رات کو پیغام بھیجتے ہیں، اور آپ کا ایجنٹ جواب دیتا ہے۔ یہ ایجنٹ آپ کے واٹس ایپ پر عام سوالات کے جواب دیتا ہے، بکنگ اور آرڈر لیتا ہے، اور ہر آرڈر آپ کو اسی وقت لائیو دکھاتا ہے۔</p>
-    <p><strong>قیمت:</strong> پاکستان کے لیے آغاز <strong>Rs 9,999</strong> سے ہے، جس میں <strong>Rs 5,000</strong> پیشگی اور باقی رقم کام لائیو ہونے پر ادا ہوگی۔ ماہانہ دیکھ بھال پہلے مہینے سے <strong>Rs 2,999</strong> ماہانہ ہے، جس میں نئے سوالات و جوابات کی تازہ کاری، چھوٹی تبدیلیاں اور ماہانہ رپورٹ شامل ہے۔ کوئی چیز مفت نہیں، اور کوئی پوشیدہ خرچ نہیں۔</p>
-    <p><strong>ادائیگی:</strong> جاز کیش / ایزی پیسہ <strong>03201847179</strong> پر، یا میزان بینک منتقلی کے ذریعے (بینک کھاتے کی تفصیل سودا طے ہونے پر مالک دے گا)۔ ادائیگی کے بعد اسکرین شاٹ مالک کو بھیجیں، وہ اپنے کھاتے میں خود تصدیق کرے گا۔ ایجنٹ کبھی پیسے نہیں لیتا، حتمی فیصلہ اور ادائیگی ہمیشہ مالک کے پاس رہتی ہے۔</p>
-    <p><strong>48 گھنٹے کی ضمانت:</strong> آپ کی تفصیل ملنے کے بعد پہلا خودکار نظام 48 گھنٹوں کے اندر آپ کے اپنے واٹس ایپ نمبر پر لائیو اور آزمایا ہوا ہوگا، ورنہ رقم واپس۔ گھڑی تفصیل ملنے سے شروع ہوتی ہے اور ایک وقت میں صرف 3 گاہک لیے جاتے ہیں تاکہ وعدہ پورا ہو۔</p>
-    <p><strong>مفت اوزار کیوں نہیں؟</strong> مفت اوزار خود لگانا، خود سیکھنا اور خود ٹھیک کرنا پڑتا ہے، اور رک جائے تو جواب دینے والا کوئی نہیں ہوتا۔ یہاں تنصیب ہم خود کرتے ہیں، آپ کے اپنے نمبر پر آزماتے ہیں، اصل مدد اور ماہانہ رپورٹ بھی دیتے ہیں۔ مفت اوزار مفت ہے، لیکن چھوٹ جانے والے آرڈر مہنگے پڑتے ہیں۔</p>
-    <p><strong>لائسنس کی شرط:</strong> یہ نظام صرف آپ کے اپنے کاروبار کے استعمال کے لیے ہے۔ اسے آگے بیچنا، نقل کر کے کسی اور کو دینا، نام بدل کر اپنا کہہ کر بیچنا یا رسائی بانٹنا منع ہے۔ ہر گاہک کی منفرد لائسنس کلید اس کے اپنے واٹس ایپ نمبر سے بندھی ہوتی ہے، نظام کسی دوسرے نمبر پر چلے گا ہی نہیں، اور سرگرمی کا ریکارڈ دیکھا جاتا ہے۔ آپ کو استعمال کا حق ملتا ہے، ملکیت نہیں؛ خلاف ورزی پر رسائی بند ہو سکتی ہے۔</p>
-    <p><strong>حوالے کا انعام:</strong> اگر آپ کے حوالہ کوڈ سے 5 ادائیگی کرنے والے گاہک شامل ہوں اور سب کی ادائیگیوں کی تصدیق ہو جائے تو آپ کو <strong>Rs 1,000</strong> رعایت (خدمتی کریڈٹ) ملے گی۔ یہ انعام ہر ایک حوالے پر نہیں، پانچ گاہک مکمل ہونے پر ہے۔</p>
-    <p>شروع کرنے کے لیے اوپر ایجنٹ سے اردو میں بات کریں، مثلاً لکھیں: «ڈیمو دکھائیں» یا «قیمتیں بتائیں»۔</p>
-  </div>
-</section>
-
 <div class="chips" id="nicheChips" style="margin-top:18px"></div>
 <p class="tag" id="nicheNote"></p>
 
 <div class="grid">
   <div class="card">
     <h2>Guide agent — text + voice</h2>
-    <p class="sub">Ask about prices, products, custom work — or just say “demo dikhao”. Tap 🎤 and speak in English or Urdu; the agent replies by voice too.</p>
+    <p class="sub">Ask about prices, products, custom work — or just say “show me a demo”. Tap 🎤 and speak in English; the agent replies by voice too, in one consistent male voice.</p>
     <div id="chat" aria-live="polite"></div>
     <div class="chips" id="chips"></div>
     <div class="chatrow">
-      <button class="btn ghost" id="micBtn" type="button" aria-label="Speak to the agent" title="Speak (English / اردو)">🎤</button>
-      <input id="chatInput" type="text" placeholder="Type or speak… / لکھیں یا بولیں…" autocomplete="off">
+      <button class="btn ghost" id="micBtn" type="button" aria-label="Speak to the agent" title="Speak in English">🎤</button>
+      <input id="chatInput" type="text" placeholder="Type or speak in English…" autocomplete="off">
       <button class="btn" id="sendBtn" type="button">Send</button>
     </div>
     <div class="chips" style="margin-top:8px">
       <button class="btn ghost" id="voiceToggle" type="button">🔊 Voice replies: ON</button>
-      <button class="btn ghost" id="voiceLang" type="button">Voice: English</button>
     </div>
     <p class="note" id="voiceNote">Voice runs in your browser (Web Speech API, no server, no cost). If your browser has no mic/voice support, typing still works exactly the same. Payment and final confirmation always stay with the owner — the agent never takes money.</p>
   </div>
@@ -245,7 +223,7 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
 <section class="two">
   <div class="card">
     <h2>Time calculator (ROI)</h2>
-    <p class="sub">Apne asal number daalo. Ye sirf waqt ka hisaab hai — sale ka koi jhoota waada nahi.</p>
+    <p class="sub">Enter your real numbers. This is a time calculation only — no invented sales promises.</p>
     <form id="roiForm">
       <label>Inquiries per day<input name="inq" type="number" min="0" value="20"></label>
       <label>Minutes per inquiry (typing replies)<input name="mins" type="number" min="0" value="3"></label>
@@ -256,55 +234,54 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
   </div>
   <div class="card">
     <h2>48-hour first-win guarantee</h2>
-    <p class="sub">Done-for-you setup: aap ki tafseel milne ke baad pehla automation 48 hours mein aap ke apne WhatsApp number par live aur tested hoga. Agar 48 hours mein live+tested na ho to paisa wapas — ye guarantee hai.</p>
-    <p class="note">Shartein saaf hain: 48-hour clock tab shuru hota hai jab aap apni tafseel (menu/services, timings, jawab) de dein. Aik waqt mein sirf 3 customers liye jate hain taake waada tootay na — slot owner confirm karega, agent jhooti urgency nahi banayega.</p>
+    <p class="sub">Done-for-you setup: once you provide your details, your first automation goes live and tested on your own WhatsApp number within 48 hours. If it is not live and tested in 48 hours, your money back — that is the guarantee.</p>
+    <p class="note">Terms are clear: the 48-hour clock starts when you provide your details (menu/services, timings, answers). Only 3 customers are taken at a time so the promise holds — the owner confirms every slot, and the agent never invents urgency.</p>
     <h2 style="margin-top:18px">Referral</h2>
-    <p class="sub">Har customer ko aik referral code milta hai. Agar aap ke code se <strong>5 paying customers</strong> join karein aur un sab ki payments verify ho jayein, to aap ko <strong>Rs 1,000 discount (service credit)</strong> milega — cash nahi, aglay kaam/maintenance mein discount. Ye inaam har aik referral par nahi, 5 paying customers mukammal honay par hai.</p>
+    <p class="sub">Every customer gets a referral code. If <strong>5 paying customers</strong> join with your code and all their payments are verified, you receive a <strong>Rs 1,000 discount (service credit)</strong> — not cash, a discount on your next work or maintenance. It unlocks when 5 paying customers complete, not per referral.</p>
     <p class="note">Your demo referral code: <strong id="refCode"></strong></p>
   </div>
 </section>
 
 <section>
   <div class="card">
-    <h2>Free tools kyun nahi? / Why not a free tool?</h2>
-    <p class="sub">Free tool aap ko khud lagana, khud seekhna aur khud theek karna parta hai — aur jab woh rukta hai to jawab dene wala koi nahi hota. Yahan kaam ulta hai:</p>
-    <p class="note">✓ <strong>Done-for-you setup</strong> — lagana hamara kaam hai, aap ka waqt sirf tafseel dene ka.<br>
-    ✓ <strong>Aap ke apne number par tested</strong> — live honay se pehle asal sawalon se test hota hai.<br>
-    ✓ <strong>48-hour guarantee</strong> — tafseel ke baad 48 hours mein live+tested, warna paisa wapas.<br>
-    ✓ <strong>Asal support</strong> — masla ho to banda jawab deta hai, forum par dhakka nahi.<br>
-    ✓ <strong>Monthly report</strong> — kitni chats sambhali, kitne orders aaye, sab saaf likha.<br>
-    Free tool muft hai lekin aap ka waqt aur miss honay walay orders mehnge parte hain. Ye nizam paisay ke badle waqt, bharosa aur natija deta hai.</p>
+    <h2>Why not a free tool?</h2>
+    <p class="sub">A free tool means you install it, learn it and fix it yourself — and when it breaks, nobody answers. Here it works the other way:</p>
+    <p class="note">✓ <strong>Done-for-you setup</strong> — installation is our job; your time goes only into giving your details.<br>
+    ✓ <strong>Tested on your own number</strong> — real questions are tested before it goes live.<br>
+    ✓ <strong>48-hour guarantee</strong> — live and tested within 48 hours of your details, or your money back.<br>
+    ✓ <strong>Real support</strong> — a person answers when there is a problem, not a forum thread.<br>
+    ✓ <strong>Monthly report</strong> — chats handled and orders received, written clearly.<br>
+    A free tool costs nothing, but your time and missed orders cost plenty. This system trades money for time, trust and results.</p>
   </div>
 </section>
 
 <section>
   <div class="card">
-    <h2>License terms — sirf aap ke apne business ke liye / for your own business only</h2>
-    <p class="sub">Har system sirf kharidne walay customer ke <strong>apne business ke istemal</strong> ke liye licensed hai. Ye license <strong>non-transferable</strong> hai: system ko kisi aur ko <strong>resell karna, copy kar ke dena, rebrand kar ke apna keh kar bechna, ya access share karna mana hai</strong>.</p>
-    <p class="note">Delivery owner ke lock ke under hoti hai — setup owner-hosted/owner-controlled rehta hai, taake system mehfooz rahe aur support sahi bande ko mile. Agar license ki khilaf-warzi (resale/copy/rebrand/access sharing) ho to access revoke aur license khatam ho sakta hai. Doosre businesses ko shamil karne ka sahi tareeqa referral code hai — woh seedha Onyx AI Labs se join karte hain, customer khud system aage nahi bechta.<br>
-    In short: licensed for your own business only, non-transferable, no resale, copying, rebranding or access sharing. Delivery stays under the owner's lock (owner-hosted/controlled setup); misuse can revoke access and end the license.</p>
-    <p class="note"><strong>License enforcement — humein kaise pata chalta hai ke sirf aap istemal kar rahe hain / how we know only you are using it:</strong><br>
-    1. <strong>Unique license key</strong> har customer ke liye, jo us ke <strong>apne WhatsApp number se bandhi (bound)</strong> hoti hai — system kisi doosre number par chalega hi nahi. / Each customer gets a unique license key bound to their own WhatsApp number; the system will not run on any other number.<br>
-    2. <strong>Automation sirf licensed number par jawab deta hai</strong> — doosra number, doosra business, to jawab band. / The automation answers only on the licensed number.<br>
-    3. <strong>Activity logs monitor hote hain</strong> (chats/orders ka hisaab) — achanak doosre business jaisi activity, number badalna ya access share karna logs mein nazar aa jata hai. / Activity logs (chats/orders) are monitored, so misuse is detected.<br>
-    4. <strong>Owner-controlled lock:</strong> setup owner ke control mein rehta hai; khilaf-warzi par access revoke ho sakta hai. Customer ko <strong>istemal ka haq (usage rights)</strong> milta hai, system ki <strong>malkiyat (ownership) nahi</strong>. / The owner holds the lock and can revoke access on misuse; you receive usage rights, not ownership.</p>
+    <h2>License terms — for your own business only</h2>
+    <p class="sub">Every system is licensed only for the buying customer's <strong>own business</strong>. The license is <strong>non-transferable</strong>: <strong>reselling, copying for others, rebranding it as your own to sell, or sharing access is not allowed</strong>.</p>
+    <p class="note">Delivery stays under the owner's lock (owner-hosted/controlled setup), so the system stays secure and support reaches the right person. Misuse (resale, copying, rebranding, access sharing) can revoke access and end the license. The right way to bring in other businesses is your referral code — they join directly through Onyx AI Labs; you never sell the system onward.</p>
+    <p class="note"><strong>License enforcement — how we know only you are using it:</strong><br>
+    1. <strong>Unique license key</strong> for every customer, <strong>bound to their own WhatsApp number</strong> — the system will not run on any other number.<br>
+    2. <strong>The automation answers only on the licensed number</strong> — a different number or business means no replies.<br>
+    3. <strong>Activity logs are monitored</strong> (chats/orders) — another business's activity, a changed number, or shared access shows up in the logs.<br>
+    4. <strong>Owner-controlled lock:</strong> the setup stays under the owner's control; misuse can revoke access. You receive <strong>usage rights</strong>, not <strong>ownership</strong> of the system.</p>
   </div>
 </section>
 
 <section>
   <h2 style="font-size:28px">Start small, grow big</h2>
-  <p class="tag">Pehle chhota offer, phir bara. Exact prices, no hidden charges invented here.</p>
+  <p class="tag">Start with the small offer, then grow. Exact prices, no hidden charges invented here.</p>
   <div class="products" id="products"></div>
 </section>
 
 <section class="two">
   <div class="card" id="custom">
     <h2>Custom order</h2>
-    <p class="sub">Kuch aur bhi banwana hai? Tafseel dein — owner khud review kar ke final deal karega.</p>
+    <p class="sub">Want something else built? Give the details — the owner reviews it personally and finalises the deal.</p>
     <form id="intakeForm">
-      <label>Your name / Aap ka naam<input name="name" required></label>
+      <label>Your name<input name="name" required></label>
       <label>WhatsApp or email<input name="contact" required></label>
-      <label>What do you want built? / Kya banwana hai?<textarea name="what" rows="3" required></textarea></label>
+      <label>What do you want built?<textarea name="what" rows="3" required></textarea></label>
       <label>Budget<input name="budget" placeholder="e.g. $99 / Rs 9,999"></label>
       <label>Deadline<input name="deadline" type="date"></label>
       <button class="btn" type="submit">Send custom request</button>
@@ -314,7 +291,7 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
 
   <div class="card">
     <h2>Honest review</h2>
-    <p class="sub">Acha ho ya bura — imaandaari se. Reviews are never edited or faked.</p>
+    <p class="sub">Good or bad — honestly. Reviews are never edited or faked.</p>
     <form id="reviewForm">
       <label>Your name<input name="name" required></label>
       <div><label>Rating</label><div class="stars" id="stars"><span data-v="1">★</span><span data-v="2">★</span><span data-v="3">★</span><span data-v="4">★</span><span data-v="5">★</span></div></div>
@@ -328,16 +305,16 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
 <section class="two">
   <div class="card">
     <h2>Payment — worldwide + Pakistan</h2>
-    <p class="sub"><strong>International (USA/UK/UAE/Gulf aur baqi duniya):</strong> Gumroad / card payment, split milestones ke saath (aadha advance, aadha kaam live honay par). <strong>Pakistan:</strong> JazzCash / Easypaisa: <strong>03201847179</strong> · Bank: <strong>Meezan Bank</strong> (account details on confirmation — owner deal final honay par dega). Split payment dono routes par: 50% advance, 50% kaam live honay par.</p>
-    <p class="note">⚠ Manual verification: payment ke baad screenshot owner ko bhejein, owner apne account mein khud verify kar ke confirm karega — screenshot akela saboot nahi. Agent kabhi paisa nahi leta.</p>
-    <p class="note">Refund: 48-hour guarantee wali shart par paisa wapas (tafseel milne ke baad 48 hours mein pehla automation live+tested na ho to). Is ke ilawa refund terms deal final honay se pehle owner likh kar dega.</p>
+    <p class="sub"><strong>International (USA/UK/UAE/Gulf and the rest of the world):</strong> Gumroad / card payment, in split milestones (half advance, half when the work goes live). <strong>Pakistan:</strong> JazzCash / Easypaisa: <strong>03201847179</strong> · Bank: <strong>Meezan Bank</strong> (account details on confirmation — the owner shares them once the deal is final). Split payment on both routes: 50% advance, 50% when live.</p>
+    <p class="note">⚠ Manual verification: after paying, send the screenshot to the owner, who verifies it in his own account before confirming — a screenshot alone is not proof. The agent never takes money.</p>
+    <p class="note">Refund: money back under the 48-hour guarantee condition (first automation not live and tested within 48 hours of receiving your details). Any further refund terms are given in writing by the owner before the deal is final.</p>
   </div>
   <div class="card">
     <h2>Grow ladder</h2>
-    <p class="sub">Chhoti shuruaat, phir qadam ba qadam:</p>
+    <p class="sub">Small start, then step by step:</p>
     <p class="note">1. $99 micro-offer (international entry, worldwide) / Rs 9,999 local Pakistan (auto-reply + FAQ)<br>
     2. Booking + order agent (custom quote)<br>
-    3. Monthly maintenance — Rs 2,999/mo pehle mahine se: naye sawal-jawab/flows ki updates, chhoti tabdeeliyan, monthly report (kitni chats, kitne orders). Hadd saaf hai: bari nayi features custom quote se hongi.<br>
+    3. Monthly maintenance — Rs 2,999/mo from the first month: new question/answer and flow updates, small changes, monthly report (chats handled, orders received). The limit is clear: major new features are quoted custom.<br>
     4. Complete Bundle $319 / custom build</p>
   </div>
 </section>
@@ -367,7 +344,7 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
 "use strict";
 var PRODUCTS=[
  {name:"WhatsApp Auto-Reply + FAQ (micro-offer)",price:"$99",desc:"International entry offer, worldwide (USA/UK/UAE/Gulf priority). Start here: your WhatsApp answers common questions and takes orders/bookings while you sleep. Support, reservation and order bot — compliant positioning.",tag:"INTERNATIONAL ENTRY"},
- {name:"Local Offer (Pakistan)",price:"Rs 9,999",desc:"Pakistan local offer. Rs 5,000 advance. WhatsApp auto-reply + FAQ setup for businesses in Pakistan, in proper Urdu (اردو) and English.",tag:"PAKISTAN LOCAL"},
+ {name:"Local Offer (Pakistan)",price:"Rs 9,999",desc:"Pakistan local offer. Rs 5,000 advance. WhatsApp auto-reply + FAQ setup for businesses in Pakistan, in English.",tag:"PAKISTAN LOCAL"},
  {name:"OnyxIQ Prime",price:"$49",desc:"YouTube SEO scoring for title, description and tags — the same 70/70 gate we use before every upload.",tag:"GUMROAD"},
  {name:"Viral Content Machine",price:"$49",desc:"Content system for creators who post daily and want every post to work harder.",tag:"GUMROAD"},
  {name:"PrivateSuite",price:"$39",desc:"Private, local-first tools suite. Your data stays with you.",tag:"GUMROAD"},
@@ -376,9 +353,9 @@ var PRODUCTS=[
  {name:"Complete Bundle (12 tools)",price:"$319",desc:"All 12 Onyx tools in one bundle (OnyxIQ excluded). Best value if you want the full shelf.",tag:"BEST VALUE"}
 ];
 var NICHES={
- restaurant:{label:"Restaurant",item:"Table booking for 4, tonight 8 PM",example:"menu, table booking, home delivery order",pain:"rush hours mein calls/messages miss"},
- clinic:{label:"Clinic",item:"Appointment booking, tomorrow 11 AM",example:"appointment, timings, fees ka sawal",pain:"raat ko appointment wale messages miss"},
- clothing:{label:"Clothing store",item:"Order: 2 kurtas, size M, cash on delivery",example:"size, price, delivery order",pain:"price/size poochne walon ko dair se jawab"}
+ restaurant:{label:"Restaurant",item:"Table booking for 4, tonight 8 PM",example:"menu, table booking, home delivery order",pain:"calls and messages missed during rush hours"},
+ clinic:{label:"Clinic",item:"Appointment booking, tomorrow 11 AM",example:"appointment, timings, fee questions",pain:"appointment messages missed at night"},
+ clothing:{label:"Clothing store",item:"Order: 2 kurtas, size M, cash on delivery",example:"size, price, delivery order",pain:"slow replies to price and size questions"}
 };
 var niche=load0("onyxreach_niche","restaurant");
 function load0(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
@@ -389,9 +366,11 @@ var chatEl=document.getElementById("chat"),inputEl=document.getElementById("chat
 var log=load("onyxreach_chat",[]),orders=load("onyxreach_orders",[]),orderSeq=load("onyxreach_seq",1000);
 function toast(t){var el=document.getElementById("toast");el.textContent=t;el.classList.add("show");setTimeout(function(){el.classList.remove("show")},3200)}
 function addMsg(who,text,record){
-  var d=document.createElement("div");d.className="msg "+who+(isUrduScript(text)?" ur":"");d.textContent=text;chatEl.appendChild(d);chatEl.scrollTop=chatEl.scrollHeight;
+  var d=document.createElement("div");d.className="msg "+who;d.textContent=text;chatEl.appendChild(d);chatEl.scrollTop=chatEl.scrollHeight;
   if(record!==false){log.push({who:who,text:text,at:new Date().toISOString()});save("onyxreach_chat",log)}
 }
+/* Intent detection only: the agent understands Urdu/Roman-Urdu keywords
+   but ALWAYS replies in English (owner order 21 Dec 2026). */
 function isUrduScript(s){return /[\u0600-\u06FF]/.test(s)}
 function isUrdu(s){return /\b(kya|hai|hain|mujhe|chahiye|dikhao|batao|kitna|kitne|kaise|kaisa|salaam|assalam|shukriya|nahi|haan|krna|karna|bhai|yr|acha|theek|paisa|qimat|se|ho|gi|ga|kar|mera|meri|wala|wali)\b/i.test(s)}
 function placeOrder(item,source){
@@ -411,132 +390,115 @@ function renderOrders(){
   }).join("");
   document.getElementById("orderStats").textContent=orders.length?("Total test orders on this device: "+orders.length):"";
 }
-var CHIPS=["ڈیمو دکھائیں","قیمتیں بتائیں","Demo dikhao","Prices batao","Custom kuch banwana hai","Mehnga hai","Show me prices"];
+var CHIPS=["Show me a demo","Show me prices","How does payment work?","48-hour guarantee?","That's expensive","Custom build"];
 function renderChips(){
   document.getElementById("chips").innerHTML=CHIPS.map(function(c){return '<button class="chip" type="button">'+c+'</button>'}).join("");
   Array.prototype.forEach.call(document.querySelectorAll(".chip"),function(b){b.onclick=function(){handle(b.textContent)}});
 }
-function priceList(lang){
+function priceList(){
   var lines=PRODUCTS.map(function(p){return "• "+p.name+" — "+p.price}).join("\n");
-  if(lang==="ur")return "یہ اصل قیمتیں ہیں، کوئی پوشیدہ خرچ نہیں:\n"+lines+"\n\nمیرا مخلص مشورہ: پاکستان میں ہیں تو پہلے Rs 9,999 والا مقامی آغاز لیں (Rs 5,000 پیشگی)، بیرون ملک ہیں تو $99 والا بین الاقوامی آغاز۔ مطمئن ہوں تو بڑا نظام لیں۔ کس کی تفصیل بتاؤں؟";
-  return lang==="roman"?("Ye exact prices hain, koi chhupa charge nahi:\n"+lines+"\n\nMeri salah: international ho to pehle $99 wala entry offer lo, Pakistan mein ho to Rs 9,999 local; khush ho to bara lo. Konsa wala tafseel se bataun?")
-             :("Exact prices, nothing hidden:\n"+lines+"\n\nMy honest advice: start with the $99 international entry offer (Rs 9,999 local in Pakistan), grow when it pays for itself. Which one shall I explain?");
+  return "Exact prices, nothing hidden:\n"+lines+"\n\nMy honest advice: start with the $99 international entry offer (Rs 9,999 local in Pakistan), grow when it pays for itself. Which one shall I explain?";
 }
-function reply(raw){
+function replyEnglish(raw){
   var s=raw.toLowerCase();
-  var lang=isUrduScript(raw)?"ur":(isUrdu(raw)?"roman":"en");
-  var urdu=lang!=="en";
-  function T(en,roman,ur){return lang==="ur"?ur:(lang==="roman"?roman:en)}
   if(/(jazzcash|easypaisa|bank|split|refund|advance|ادائیگی|جاز کیش|ایزی پیسہ|بینک|پیشگی|رقم واپس|واپسی)/.test(s))
-    return T("Worldwide payment: international customers (USA/UK/UAE/Gulf and beyond) pay by Gumroad/card with split milestones — 50% advance, 50% when live. In Pakistan: JazzCash/Easypaisa on 03201847179, or Meezan Bank transfer (bank account details on confirmation from the owner). After paying, send the screenshot to the owner, who verifies in his own account. I never take money.",
-             "Payment duniya bhar se hoti hai: international (USA/UK/UAE/Gulf) ke liye Gumroad/card, split milestones ke saath — 50% advance, 50% kaam live honay par. Pakistan mein JazzCash/Easypaisa 03201847179 par, ya Meezan Bank transfer (bank account details deal confirm honay par owner dega). Payment ke baad screenshot owner ko bhejna hai, woh apne account mein verify karega — mein paisa nahi leta.",
-             "ادائیگی دنیا بھر سے ہوتی ہے: بیرون ملک (امریکہ، برطانیہ، متحدہ عرب امارات اور خلیج) کے لیے Gumroad یا کارڈ سے، آدھی رقم پیشگی اور آدھی کام لائیو ہونے پر۔ پاکستان میں جاز کیش / ایزی پیسہ 03201847179 پر، یا میزان بینک منتقلی سے (بینک کھاتے کی تفصیل سودا طے ہونے پر مالک دے گا)۔ ادائیگی کے بعد اسکرین شاٹ مالک کو بھیجیں، وہ اپنے کھاتے میں خود تصدیق کرے گا۔ میں کبھی پیسے نہیں لیتا۔");
+    return "Worldwide payment: international customers (USA/UK/UAE/Gulf and beyond) pay by Gumroad/card with split milestones — 50% advance, 50% when live. In Pakistan: JazzCash/Easypaisa on 03201847179, or Meezan Bank transfer (bank account details on confirmation from the owner). After paying, send the screenshot to the owner, who verifies in his own account. I never take money.";
   if(/(free|muft|مفت)/.test(s))
-    return T("A free tool means you install it, learn it and fix it yourself — and when it breaks, nobody answers. Here setup is done for you, tested on your own number, with a 48-hour guarantee, real support and a monthly report. Free costs nothing, but missed orders cost plenty.",
-             "Free tool khud lagana, khud seekhna aur khud theek karna parta hai — ruk jaye to jawab dene wala koi nahi. Yahan setup done-for-you hai, aap ke apne number par tested, 48-hour guarantee ke saath, asal support aur monthly report bhi. Free muft hai, lekin miss honay walay orders mehnge parte hain.",
-             "مفت اوزار خود لگانا، خود سیکھنا اور خود ٹھیک کرنا پڑتا ہے، اور رک جائے تو جواب دینے والا کوئی نہیں ہوتا۔ یہاں تنصیب ہم خود کرتے ہیں، آپ کے اپنے نمبر پر آزماتے ہیں، 48 گھنٹے کی ضمانت، اصل مدد اور ماہانہ رپورٹ بھی دیتے ہیں۔ مفت اوزار مفت ہے، لیکن چھوٹ جانے والے آرڈر مہنگے پڑتے ہیں۔");
+    return "A free tool means you install it, learn it and fix it yourself — and when it breaks, nobody answers. Here setup is done for you, tested on your own number, with a 48-hour guarantee, real support and a monthly report. Free costs nothing, but missed orders cost plenty.";
   if(/(guarantee|48|first.win|slot|ضمانت|گارنٹی|48 گھنٹے)/.test(s))
-    return T("48-hour guarantee: once you provide your details, your first automation goes live and tested on your own number within 48 hours, or your money back. The clock starts when your details arrive, and only 3 customers are taken at a time so the promise holds — the owner confirms every slot.",
-             "48-hour guarantee: aap ki tafseel milne ke baad pehla automation 48 hours mein aap ke apne number par live aur tested hoga, warna paisa wapas. Clock tafseel milne se shuru hota hai, aur aik waqt mein sirf 3 customers liye jate hain taake waada pura ho — slot owner confirm karega.",
-             "48 گھنٹے کی ضمانت: آپ کی تفصیل ملنے کے بعد پہلا خودکار نظام 48 گھنٹوں کے اندر آپ کے اپنے نمبر پر لائیو اور آزمایا ہوا ہوگا، ورنہ رقم واپس۔ گھڑی تفصیل ملنے سے شروع ہوتی ہے اور ایک وقت میں صرف 3 گاہک لیے جاتے ہیں تاکہ وعدہ پورا ہو۔ ہر جگہ کی تصدیق مالک خود کرتا ہے۔");
+    return "48-hour guarantee: once you provide your details, your first automation goes live and tested on your own number within 48 hours, or your money back. The clock starts when your details arrive, and only 3 customers are taken at a time so the promise holds — the owner confirms every slot.";
   if(/(resell|re-sell|resale|rebrand|re-brand|license|licence|transfer|copy kar|copy karke|doosron ko bech|dusron ko bech|aage bech|agay bech|sell kar sakta|bech sakta|share access|access share|apna bana kar|apna bna kar|بیچ سکتا|آگے بیچ|لائسنس|نقل کر|دوسروں کو|نام بدل)/.test(s))
-    return T("No — this condition is clear: the system is licensed for your own business only. The license is non-transferable: no reselling, copying for others, rebranding it as your own to sell, or sharing access. Enforcement is built in: each customer's unique license key is bound to their own WhatsApp number and the system will not run on another number; the automation answers only on the licensed number; activity logs (chats/orders) are monitored so misuse is detected; and the owner holds the lock — you get usage rights, not ownership, and misuse can revoke access. If other businesses want it, give them your referral code — they join directly through Onyx AI Labs, and when 5 paying customers complete, you receive a Rs 1,000 discount (service credit).",
-             "Nahi, ye saaf shart hai: system sirf aap ke apne business ke istemal ke liye licensed hai. License non-transferable hai — resell karna, copy kar ke dena, rebrand kar ke apna keh kar bechna, ya access share karna mana hai. Enforcement bhi hai: har customer ki unique license key us ke apne WhatsApp number se bandhi hoti hai, system doosre number par chalega hi nahi; automation sirf licensed number par jawab deta hai; activity logs (chats/orders) monitor hote hain, ghalat istemal nazar aa jata hai; aur setup owner ke lock mein rehta hai — aap ko istemal ka haq milta hai, malkiyat nahi, khilaf-warzi par access revoke ho sakta hai. Agar doosre businesses ko shamil karna hai to referral code dein — woh seedha Onyx AI Labs se join karenge, aur 5 paying customers mukammal honay par aap ko Rs 1,000 discount (service credit) milega.",
-             "نہیں، یہ شرط واضح ہے: یہ نظام صرف آپ کے اپنے کاروبار کے استعمال کے لیے ہے۔ لائسنس کسی اور کو منتقل نہیں ہو سکتا: آگے بیچنا، نقل کر کے کسی اور کو دینا، نام بدل کر اپنا کہہ کر بیچنا یا رسائی بانٹنا منع ہے۔ نگرانی کا نظام بھی موجود ہے: ہر گاہک کی منفرد لائسنس کلید اس کے اپنے واٹس ایپ نمبر سے بندھی ہوتی ہے اور نظام کسی دوسرے نمبر پر چلے گا ہی نہیں؛ خودکار نظام صرف اسی نمبر پر جواب دیتا ہے؛ سرگرمی کا ریکارڈ دیکھا جاتا ہے تاکہ غلط استعمال پکڑا جائے؛ اور تالا مالک کے پاس رہتا ہے۔ آپ کو استعمال کا حق ملتا ہے، ملکیت نہیں، اور خلاف ورزی پر رسائی بند ہو سکتی ہے۔ اگر دوسرے کاروبار شامل ہونا چاہیں تو انہیں اپنا حوالہ کوڈ دیں، وہ براہ راست Onyx AI Labs سے شامل ہوں گے، اور 5 ادائیگی کرنے والے گاہک مکمل ہونے پر آپ کو Rs 1,000 رعایت (خدمتی کریڈٹ) ملے گی۔");
+    return "No — this condition is clear: the system is licensed for your own business only. The license is non-transferable: no reselling, copying for others, rebranding it as your own to sell, or sharing access. Enforcement is built in: each customer's unique license key is bound to their own WhatsApp number and the system will not run on another number; the automation answers only on the licensed number; activity logs (chats/orders) are monitored so misuse is detected; and the owner holds the lock — you get usage rights, not ownership, and misuse can revoke access. If other businesses want it, give them your referral code — they join directly through Onyx AI Labs, and when 5 paying customers complete, you receive a Rs 1,000 discount (service credit).";
   if(/(worldwide|international|usa|america|uk|britain|uae|dubai|gulf|qatar|saudi|abroad|bahar|doosre mulk|dusre mulk|country|timezone|time zone|دنیا بھر|بیرون ملک|دوسرے ملک|امریکہ|برطانیہ|دبئی|خلیج)/.test(s))
-    return T("Yes — this service is worldwide, not Pakistan-only. USA, UK and UAE/Gulf are priority markets (higher demand and paying power), and Pakistan is included. International entry is the $99 offer, paid by Gumroad/card in split milestones; Pakistan local is Rs 9,999 via JazzCash/Easypaisa. Which country are you in? I will match the demo and timings to your timezone.",
-             "Haan, ye service worldwide hai, sirf Pakistan nahi. USA, UK aur UAE/Gulf priority hain kyunke wahan demand aur paying power zyada hai, Pakistan bhi shamil hai. International ke liye $99 entry offer hai, payment Gumroad/card se split milestones mein; Pakistan ke liye Rs 9,999 local, JazzCash/Easypaisa se. Aap kis mulk se hain? Us hisaab se demo aur timings set kar deta hoon.",
-             "جی ہاں، یہ خدمت دنیا بھر کے لیے ہے، صرف پاکستان کے لیے نہیں۔ امریکہ، برطانیہ اور متحدہ عرب امارات و خلیج ترجیح ہیں کیونکہ وہاں مانگ اور ادائیگی کی طاقت زیادہ ہے، اور پاکستان بھی شامل ہے۔ بیرون ملک آغاز $99 سے ہے، ادائیگی Gumroad یا کارڈ سے آدھی پیشگی اور آدھی کام لائیو ہونے پر۔ پاکستان کے لیے آغاز Rs 9,999 ہے، جاز کیش یا ایزی پیسہ سے۔ آپ کس ملک سے ہیں؟ اسی حساب سے ڈیمو اور اوقات طے کر دیتا ہوں۔");
+    return "Yes — this service is worldwide, not Pakistan-only. USA, UK and UAE/Gulf are priority markets (higher demand and paying power), and Pakistan is included. International entry is the $99 offer, paid by Gumroad/card in split milestones; Pakistan local is Rs 9,999 via JazzCash/Easypaisa. Which country are you in? I will match the demo and timings to your timezone.";
   if(/(refer|referral|dost|friend|someone|5 bndy|5 bande|join krway|join karway|حوالہ|دوست|ریفرل)/.test(s))
-    return T("Thank you. Send your referral code to friends — if 5 paying customers join with your code and all their payments are verified, you receive a Rs 1,000 discount (service credit) toward your next work or maintenance. It is not per referral; it unlocks when 5 paying customers complete. And remember: reselling the system is not allowed — friends join directly through Onyx AI Labs.",
-             "Bohat shukriya. Apna referral code doston ko bhejo — agar tumhare code se 5 paying customers join karein aur un sab ki payments verify ho jayein, to tumhein Rs 1,000 discount (service credit) milega, aglay kaam ya maintenance mein. Ye har aik referral par nahi, 5 paying customers mukammal honay par hai. Aur yaad rahe: system aage bechna mana hai, dost seedha Onyx AI Labs se join karenge.",
-             "بہت شکریہ۔ اپنا حوالہ کوڈ دوستوں کو بھیجیں۔ اگر آپ کے کوڈ سے 5 ادائیگی کرنے والے گاہک شامل ہوں اور سب کی ادائیگیوں کی تصدیق ہو جائے تو آپ کو Rs 1,000 رعایت (خدمتی کریڈٹ) ملے گی، اگلے کام یا ماہانہ دیکھ بھال میں۔ یہ انعام ہر ایک حوالے پر نہیں، پانچ گاہک مکمل ہونے پر ہے۔ اور یاد رہے: نظام آگے بیچنا منع ہے، دوست براہ راست Onyx AI Labs سے شامل ہوں گے۔");
+    return "Thank you. Send your referral code to friends — if 5 paying customers join with your code and all their payments are verified, you receive a Rs 1,000 discount (service credit) toward your next work or maintenance. It is not per referral; it unlocks when 5 paying customers complete. And remember: reselling the system is not allowed — friends join directly through Onyx AI Labs.";
   if(/(roi|calculator|hours|waqt|time saved|کیلکولیٹر|گھنٹے بچ|وقت کا حساب)/.test(s))
-    return T("Use the Time calculator below — inquiries per day, minutes each, days per month. It shows hours saved only; no invented sales promises.",
-             "Neeche Time calculator hai — roz ki inquiries, har inquiry ke minutes, aur mahine ke din daalo. Wo sirf bacha hua waqt batayega, sale ka jhoota waada nahi karega.",
-             "نیچے وقت کا کیلکولیٹر ہے: روزانہ کے سوالات، ہر سوال کے منٹ، اور مہینے کے دن درج کریں۔ وہ صرف بچا ہوا وقت بتائے گا، فروخت کا جھوٹا وعدہ نہیں کرے گا۔");
-  if(/(price|prices|cost|kitna|kitne|qimat|rate|charges|قیمت|قیمتیں|کتنا|کتنے|ریٹ)/.test(s))return priceList(lang);
+    return "Use the Time calculator below — inquiries per day, minutes each, days per month. It shows hours saved only; no invented sales promises.";
+  if(/(price|prices|cost|kitna|kitne|qimat|rate|charges|قیمت|قیمتیں|کتنا|کتنے|ریٹ)/.test(s))return priceList();
   if(/(demo|order|booking|test|dikhao|show|ڈیمو|آرڈر|بکنگ|دکھاؤ|دکھائیں|آزمائش)/.test(s)){
     var o=placeOrder(NICHES[niche].item+" ("+NICHES[niche].label+" demo)","guide agent");
-    return T("Done — watch the live panel on the right. I just took a test order: "+o.id+", and it appeared there instantly.\n\nStep 1: customer messages on WhatsApp.\nStep 2: the agent answers and takes the order.\nStep 3: you see it live, like this.\n\nWhat type of business do you run — clinic, salon, restaurant, or something else?",
-             "Dekho, ho gaya. Mein ne abhi aik test order liya hai: "+o.id+".\n\nRight side wale live panel mein dekho — order wahan foran aa gaya hai, bilkul waisay jaisay tumhare customer ka order tumhein milega.\n\nStep 1: customer WhatsApp par likhta hai.\nStep 2: agent jawab deta hai, order leta hai.\nStep 3: tumhein live order milta hai.\n\nAb batao, tumhara business kis type ka hai — clinic, salon, restaurant, ya kuch aur?",
-             "دیکھیں، ہو گیا۔ میں نے ابھی ایک آزمائشی آرڈر لیا ہے: "+o.id+"۔\n\nدائیں طرف والے لائیو پینل میں دیکھیں، آرڈر وہاں فوراً آ گیا ہے، بالکل ویسے جیسے آپ کے گاہک کا آرڈر آپ کو ملے گا۔\n\nمرحلہ 1: گاہک واٹس ایپ پر لکھتا ہے۔\nمرحلہ 2: ایجنٹ جواب دیتا ہے اور آرڈر لیتا ہے۔\nمرحلہ 3: آپ کو آرڈر اسی وقت لائیو ملتا ہے۔\n\nاب بتائیں، آپ کا کاروبار کس قسم کا ہے: کلینک، سیلون، ریسٹورنٹ یا کچھ اور؟");
+    return "Done — watch the live panel on the right. I just took a test order: "+o.id+", and it appeared there instantly.\n\nStep 1: customer messages on WhatsApp.\nStep 2: the agent answers and takes the order.\nStep 3: you see it live, like this.\n\nWhat type of business do you run — clinic, salon, restaurant, or something else?";
   }
   if(/(mehnga|expensive|too much|discount|kam karo|مہنگا|مہنگی|رعایت|کم کریں)/.test(s))
-    return T("Fair point — that is exactly why the first step is small: the $99 micro-offer (or Rs 9,999 local, Rs 5,000 advance). If it saves even one missed night booking, it has paid for itself. See the demo first, decide after. No pressure.",
-             "Samajh sakta hoon. Isi liye pehla qadam chhota rakha hai: $99 wala micro-offer, ya Pakistan mein Rs 9,999 (Rs 5,000 advance). Agar aik bhi raat ki booking is se bach jaye to paisa wasool hai. Pehle demo dekho, phir faisla karo — koi zabardasti nahi.",
-             "سمجھ سکتا ہوں۔ اسی لیے پہلا قدم چھوٹا رکھا ہے: پاکستان میں Rs 9,999، جس میں Rs 5,000 پیشگی ہے۔ اگر ایک بھی رات کی بکنگ اس سے بچ جائے تو رقم وصول ہو جاتی ہے۔ پہلے ڈیمو دیکھیں، پھر فیصلہ کریں، کوئی زبردستی نہیں۔");
+    return "Fair point — that is exactly why the first step is small: the $99 micro-offer (or Rs 9,999 local, Rs 5,000 advance). If it saves even one missed night booking, it has paid for itself. See the demo first, decide after. No pressure.";
   if(/(soch|think|later|baad|waqt nahi|no time|busy|سوچ|بعد میں|وقت نہیں|مصروف)/.test(s))
-    return T("Of course, take your time. I will send one gentle reminder in 2 days and a final one in 7 — after that, no chasing. The demo stays here whenever you want to test it.",
-             "Bilkul, soch kar faisla karo. Mein tumhein 2 din baad aik naram yaad dehani bhej dunga, phir 7 din baad aakhri — us ke baad tang nahi karunga. Tab tak demo yahin hai, jab chaho test kar lo.",
-             "بالکل، سوچ کر فیصلہ کریں۔ میں 2 دن بعد ایک نرم یاد دہانی بھیجوں گا، پھر 7 دن بعد آخری، اس کے بعد تنگ نہیں کروں گا۔ تب تک ڈیمو یہیں ہے، جب چاہیں آزما لیں۔");
+    return "Of course, take your time. I will send one gentle reminder in 2 days and a final one in 7 — after that, no chasing. The demo stays here whenever you want to test it.";
   if(/(custom|banwana|banana|build|website|app|کسٹم|بنوانا|بنائیں|ایپ)/.test(s))
-    return T("Custom work is welcome. Use the 'Custom order' form below — what you want, budget, deadline. The owner reviews it personally and finalises the deal; I will not promise what he has not approved.",
-             "Custom kaam ho jayega. Neeche 'Custom order' wala form hai — kya banwana hai, budget aur deadline likh do. Owner khud review kar ke final deal karega, mein jhoota waada nahi karunga. Form bhar do, mein yahin hoon.",
-             "کسٹم کام ہو جائے گا۔ نیچے «کسٹم آرڈر» والا فارم ہے: کیا بنوانا ہے، بجٹ اور آخری تاریخ لکھ دیں۔ مالک خود جائزہ لے کر حتمی سودا کرے گا، میں جھوٹا وعدہ نہیں کروں گا۔");
+    return "Custom work is welcome. Use the 'Custom order' form below — what you want, budget, deadline. The owner reviews it personally and finalises the deal; I will not promise what he has not approved.";
   if(/(gumroad|website|products|tools|bundle|onyxiq|گم روڈ|ویب سائٹ|مصنوعات|اوزار|بنڈل)/.test(s))
-    return T("Our website is onyxailabs.me and products live on Gumroad. Highlights: OnyxIQ Prime $49 (YouTube SEO), AI Spend Tracker $29, Instagram Content Kit $15, and the Complete Bundle $319 (12 tools). Type 'prices' for the full list.",
-             "Hamari website onyxailabs.me hai aur products Gumroad par hain. Sab se zyada kaam ke: OnyxIQ Prime $49 (YouTube SEO), AI Spend Tracker $29, Instagram Content Kit $15, aur poora Complete Bundle $319 (12 tools). 'Prices batao' likho, poori list deta hoon.",
-             "ہماری ویب سائٹ onyxailabs.me ہے اور مصنوعات Gumroad پر ہیں۔ نمایاں مصنوعات: OnyxIQ Prime $49 (یوٹیوب ایس ای او)، AI Spend Tracker $29، Instagram Content Kit $15، اور مکمل بنڈل $319 (12 اوزار)۔ «قیمتیں بتائیں» لکھیں، پوری فہرست دیتا ہوں۔");
+    return "Our website is onyxailabs.me and products live on Gumroad. Highlights: OnyxIQ Prime $49 (YouTube SEO), AI Spend Tracker $29, Instagram Content Kit $15, and the Complete Bundle $319 (12 tools). Type 'prices' for the full list.";
   if(/(review|feedback|rating|جائزہ|ریویو|درجہ بندی)/.test(s))
-    return T("Thank you. The 'Honest review' section below takes your stars and your real words — good or bad. We never edit or fake reviews.",
-             "Shukriya. Neeche 'Honest review' wala hissa hai — stars do aur jo sach hai woh likho, acha ho ya bura. Hum review kabhi edit ya jhoota nahi karte.",
-             "شکریہ۔ نیچے «ایماندارانہ جائزہ» والا حصہ ہے: ستارے دیں اور جو سچ ہے وہ لکھیں، اچھا ہو یا برا۔ ہم جائزہ کبھی بدلتے یا جھوٹا نہیں بناتے۔");
+    return "Thank you. The 'Honest review' section below takes your stars and your real words — good or bad. We never edit or fake reviews.";
   if(/(pay|payment|paisa|advance|buy|kharid|پیسے|خرید|ادا)/.test(s))
-    return T("One clear boundary: I never take money; payment and the final yes stay with the owner. The route: Gumroad/card in split milestones for international customers; JazzCash/Easypaisa on 03201847179 or Meezan Bank transfer (account details on confirmation) in Pakistan. Half advance, half when live; the owner verifies the screenshot in his own account.",
-             "Aik hadd saaf hai: mein paisa nahi leta, payment aur final haan owner ki hoti hai. Tareeqa ye hai: international ke liye Gumroad/card split milestones mein, Pakistan ke liye JazzCash/Easypaisa 03201847179 ya Meezan Bank transfer (account details deal confirm honay par owner dega). Aadha advance, aadha kaam live honay par; screenshot owner apne account mein verify karega.",
-             "ایک حد واضح ہے: میں پیسے نہیں لیتا، ادائیگی اور حتمی ہاں مالک کی ہوتی ہے۔ طریقہ یہ ہے: بیرون ملک کے لیے Gumroad یا کارڈ سے آدھی رقم پیشگی اور آدھی کام لائیو ہونے پر؛ پاکستان کے لیے جاز کیش / ایزی پیسہ 03201847179 پر یا میزان بینک منتقلی سے (کھاتے کی تفصیل سودا طے ہونے پر مالک دے گا)۔ اسکرین شاٹ مالک اپنے کھاتے میں خود جانچے گا۔");
+    return "One clear boundary: I never take money; payment and the final yes stay with the owner. The route: Gumroad/card in split milestones for international customers; JazzCash/Easypaisa on 03201847179 or Meezan Bank transfer (account details on confirmation) in Pakistan. Half advance, half when live; the owner verifies the screenshot in his own account.";
   if(/(clinic|salon|restaurant|shop|store|real estate|hotel|dukaan|کلینک|سیلون|ریسٹورنٹ|دکان|ہوٹل)/.test(s))
-    return T("Perfect fit — businesses like yours miss the most messages at night and during rush. The agent takes bookings/orders, answers common questions, and you watch it live. The $99 micro-offer is the right start. Shall I place a demo order?",
-             "Perfect, is type ke business mein raat aur rush ke waqt messages sab se zyada miss hote hain. Agent booking/order le lega, aam sawalon ka jawab dega, aur tumhein live panel par sab dikhega. $99 wala micro-offer tumhare liye sahi shuruaat hai. Demo order kar ke dikhaun?",
-             "بہترین۔ اس قسم کے کاروبار میں رات اور رش کے وقت پیغامات سب سے زیادہ چھوٹتے ہیں۔ ایجنٹ بکنگ اور آرڈر لے گا، عام سوالات کے جواب دے گا، اور آپ کو سب کچھ لائیو پینل پر دکھے گا۔ پاکستان کے لیے Rs 9,999 والا آغاز درست ہے۔ ڈیمو آرڈر کر کے دکھاؤں؟");
+    return "Perfect fit — businesses like yours miss the most messages at night and during rush. The agent takes bookings/orders, answers common questions, and you watch it live. The $99 micro-offer is the right start. Shall I place a demo order?";
   if(/(salaam|assalam|hello|hi|hey|السلام علیکم|سلام|ہیلو)/.test(s))
-    return T("Hello, I am the OnyxReach guide agent. I will walk you step by step through how a WhatsApp agent works for your business. Type 'demo' or ask me prices.",
-             "Wa alaikum assalam. Mein OnyxReach guide agent hoon. Mein tumhein step by step dikhata hoon ke WhatsApp agent tumhare business ke liye kaise kaam karega. 'Demo dikhao' likho, ya prices poochho.",
-             "وعلیکم السلام۔ میں OnyxReach رہنما ایجنٹ ہوں۔ میں آپ کو مرحلہ وار دکھاتا ہوں کہ واٹس ایپ ایجنٹ آپ کے کاروبار کے لیے کیسے کام کرے گا۔ «ڈیمو دکھائیں» لکھیں، یا قیمتیں پوچھیں۔");
-  return T("Got it. I can help with three things:\n1. Demo — I place a live order for you (type 'demo')\n2. Prices — the exact list (type 'prices')\n3. Custom work — the form below\n\nWhere shall we start?",
-           "Samajh gaya. Mein teen cheezon mein madad kar sakta hoon:\n1. Demo — live order kar ke dikhata hoon ('demo dikhao')\n2. Prices — exact list ('prices batao')\n3. Custom kaam — neeche form hai\n\nKahan se shuru karein?",
-           "سمجھ گیا۔ میں تین چیزوں میں مدد کر سکتا ہوں:\n1. ڈیمو: لائیو آرڈر کر کے دکھاتا ہوں («ڈیمو دکھائیں» لکھیں)\n2. قیمتیں: اصل فہرست («قیمتیں بتائیں» لکھیں)\n3. کسٹم کام: نیچے فارم ہے\n\nکہاں سے شروع کریں؟");
+    return "Hello, I am the OnyxReach guide agent. I will walk you step by step through how a WhatsApp agent works for your business. Type 'demo' or ask me prices.";
+  return "Got it. I can help with three things:\n1. Demo — I place a live order for you (type 'demo')\n2. Prices — the exact list (type 'prices')\n3. Custom work — the form below\n\nWhere shall we start?";
 }
 
-/* ---- Voice agent (Web Speech API, zero cost, browser-only) ---- */
-var voiceOn=true, voiceLangPref="en-US", lastInputWasVoice=false;
-function pickVoice(lang){
+/* English only: Urdu/Roman-Urdu input is understood for intent, but the
+   reply is always polite English. */
+function reply(raw){
+  var r=replyEnglish(raw);
+  if(isUrduScript(raw)||isUrdu(raw))return "Thanks for writing — I reply in English so everything stays clear. "+r;
+  return r;
+}
+
+/* ---- Voice agent: English only, one consistent energetic male voice ---- */
+var voiceOn=true,lastInputWasVoice=false,cachedMaleVoice=null;
+/* Pick ONE male English voice and cache it, so the agent always sounds the
+   same person. Name heuristics first, then any English voice as fallback. */
+function pickMaleEnglishVoice(){
+  if(cachedMaleVoice)return cachedMaleVoice;
   try{
-    var vs=window.speechSynthesis?speechSynthesis.getVoices():[];
-    var want=lang.indexOf("ur")===0?"ur":"en";
-    for(var i=0;i<vs.length;i++){if(vs[i].lang&&vs[i].lang.toLowerCase().indexOf(want)===0)return vs[i]}
-    return null;
+    var vs=(window.speechSynthesis&&speechSynthesis.getVoices())||[];
+    var en=vs.filter(function(v){return v.lang&&v.lang.toLowerCase().indexOf("en")===0});
+    if(!en.length)return null;
+    var male=/\b(david|daniel|guy|christopher|eric|brian|matthew|justin|joey|male|google us english|microsoft david|microsoft guy|microsoft christopher)\b/i;
+    var female=/\b(zira|samantha|aria|jenny|emma|joanna|ivy|kendra|kimberly|salli|female|google uk english female)\b/i;
+    var best=null,bestScore=-1;
+    en.forEach(function(v){
+      var score=0;
+      if(male.test(v.name))score+=10;
+      if(female.test(v.name))score-=10;
+      if(v.lang.toLowerCase()==="en-us")score+=3;
+      if(v.default)score+=1;
+      if(score>bestScore){bestScore=score;best=v}
+    });
+    cachedMaleVoice=best; /* cached: same voice every reply */
+    return cachedMaleVoice;
   }catch(e){return null}
 }
-function speakText(text,lang){
+function speakText(text){
   if(!voiceOn||!window.speechSynthesis)return;
   try{
     speechSynthesis.cancel();
-    var clean=String(text).replace(/[*_#`>]/g,"").replace(/\s+/g," ").slice(0,600);
+    var clean=String(text).replace(/[*_#`>•✓]/g,"").replace(/\s+/g," ").slice(0,600);
     var u=new SpeechSynthesisUtterance(clean);
-    u.lang=lang||voiceLangPref;
-    var v=pickVoice(u.lang);if(v)u.voice=v;
-    u.rate=0.98;
+    u.lang="en-US";
+    var v=pickMaleEnglishVoice();if(v)u.voice=v;
+    u.rate=1.05;  /* energetic pace */
+    u.pitch=0.95; /* steady male tone, no gender flips */
     speechSynthesis.speak(u);
   }catch(e){}
-}
-function langOf(text){
-  if(isUrduScript(text))return "ur-PK";
-  if(isUrdu(text))return "ur-PK";
-  return voiceLangPref;
 }
 (function initVoice(){
   var mic=document.getElementById("micBtn"),note=document.getElementById("voiceNote");
   var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-  if(window.speechSynthesis){try{speechSynthesis.getVoices()}catch(e){}}
+  if(window.speechSynthesis){
+    try{speechSynthesis.getVoices()}catch(e){}
+    if(speechSynthesis.addEventListener)speechSynthesis.addEventListener("voiceschanged",function(){pickMaleEnglishVoice()});
+  }
   if(!SR){
     mic.disabled=true;mic.textContent="🎤✕";mic.title="Voice input not supported in this browser — typing works";
     if(note)note.textContent="Voice input is not supported in this browser (try Chrome/Edge) — typing works exactly the same, and voice replies still play if a voice is available. Payment and final confirmation always stay with the owner.";
   }else{
-    var rec=new SR();rec.interimResults=false;rec.maxAlternatives=1;
+    var rec=new SR();rec.interimResults=false;rec.maxAlternatives=1;rec.lang="en-US";
     mic.onclick=function(){
-      rec.lang=voiceLangPref;
+      rec.lang="en-US";
       mic.textContent="🔴";mic.disabled=true;
       try{rec.start()}catch(e){mic.textContent="🎤";mic.disabled=false}
     };
@@ -554,12 +516,6 @@ function langOf(text){
     vt.textContent=voiceOn?"🔊 Voice replies: ON":"🔇 Voice replies: OFF";
     if(!voiceOn&&window.speechSynthesis)try{speechSynthesis.cancel()}catch(e){}
   };
-  var vl=document.getElementById("voiceLang");
-  vl.onclick=function(){
-    voiceLangPref=voiceLangPref==="en-US"?"ur-PK":"en-US";
-    vl.textContent=voiceLangPref==="ur-PK"?"Voice: اردو (Urdu)":"Voice: English";
-    toast(voiceLangPref==="ur-PK"?"اب اردو میں بولیں":"Now speak in English");
-  };
 })();
 
 function handle(text){
@@ -569,7 +525,7 @@ function handle(text){
   setTimeout(function(){
     var r=reply(t);
     addMsg("agent",r);
-    if(wasVoice||voiceOn)speakText(r,langOf(t));
+    if(wasVoice||voiceOn)speakText(r);
   },450);
 }
 document.getElementById("sendBtn").onclick=function(){handle(inputEl.value)};
@@ -591,7 +547,7 @@ document.getElementById("intakeForm").addEventListener("submit",function(e){
   var f=new FormData(e.target),item={name:f.get("name"),contact:f.get("contact"),what:f.get("what"),budget:f.get("budget"),deadline:f.get("deadline"),at:new Date().toISOString()};
   var all=load("onyxreach_intakes",[]);all.push(item);save("onyxreach_intakes",all);
   e.target.reset();toast("Custom request saved");
-  addMsg("agent","آپ کی کسٹم درخواست مل گئی ہے، "+item.name+"۔ مالک خود جائزہ لے کر رابطہ کرے گا — حتمی سودا اور ادائیگی اسی کے پاس ہے۔ / Custom request received — the owner reviews it personally.");
+  addMsg("agent","Custom request received, "+item.name+". The owner reviews it personally and will contact you — the final deal and payment stay with him.");
   window.scrollTo({top:0,behavior:"smooth"});
 });
 /* reviews */
@@ -606,12 +562,12 @@ function renderReviews(){
 }
 document.getElementById("reviewForm").addEventListener("submit",function(e){
   e.preventDefault();
-  if(!rating){toast("Pehle stars chunein / pick stars first");return}
+  if(!rating){toast("Pick stars first");return}
   var f=new FormData(e.target),all=load("onyxreach_reviews",[]);
   all.push({name:f.get("name"),rating:rating,text:f.get("text"),at:new Date().toISOString()});
   save("onyxreach_reviews",all);e.target.reset();rating=0;paintStars();renderReviews();
-  toast("Review saved — shukriya");
-  addMsg("agent","جائزے کے لیے شکریہ۔ ایک اور بات: اپنا حوالہ کوڈ دوستوں کو بھیجیں۔ اگر آپ کے کوڈ سے 5 ادائیگی کرنے والے گاہک شامل ہوں اور سب کی ادائیگیوں کی تصدیق ہو جائے تو آپ کو Rs 1,000 رعایت (خدمتی کریڈٹ) ملے گی۔ نظام آگے بیچنا منع ہے، دوست براہ راست Onyx AI Labs سے شامل ہوں گے۔");
+  toast("Review saved — thank you");
+  addMsg("agent","Thank you for the review. One more thing: send your referral code to friends. If 5 paying customers join with your code and all their payments are verified, you receive a Rs 1,000 discount (service credit). Reselling the system is not allowed — friends join directly through Onyx AI Labs.");
 });
 /* export */
 document.getElementById("exportBtn").onclick=function(){
@@ -625,33 +581,25 @@ function renderNiches(){
   document.getElementById("nicheChips").innerHTML=Object.keys(NICHES).map(function(k){
     return '<button class="chip" type="button" data-niche="'+k+'"'+(k===niche?' style="border-color:var(--accent);color:var(--accent)"':'')+'>'+NICHES[k].label+' demo</button>';
   }).join("");
-  document.getElementById("nicheNote").textContent="Selected: "+NICHES[niche].label+" — agent examples: "+NICHES[niche].example+". Aam takleef: "+NICHES[niche].pain+".";
+  document.getElementById("nicheNote").textContent="Selected: "+NICHES[niche].label+" — agent examples: "+NICHES[niche].example+". Common pain: "+NICHES[niche].pain+".";
   Array.prototype.forEach.call(document.querySelectorAll("[data-niche]"),function(b){
     b.onclick=function(){niche=b.getAttribute("data-niche");save("onyxreach_niche",niche);renderNiches();
-      addMsg("agent",NICHES[niche].label+" demo select ho gaya. Is business mein agent "+NICHES[niche].example+" sambhalta hai. 'Demo dikhao' likho, live order dikhata hoon.");};
+      addMsg("agent",NICHES[niche].label+" demo selected. For this business the agent handles "+NICHES[niche].example+". Type 'demo' and I will show you a live order.");};
   });
 }
 /* ROI */
 document.getElementById("roiForm").addEventListener("submit",function(e){
   e.preventDefault();var f=new FormData(e.target);
   var r=roiCalc(f.get("inq"),f.get("mins"),f.get("days"));
-  document.getElementById("roiOut").textContent="Har mahine lagbhag "+r.hours+" ghante ("+r.minutes+" minutes) sirf replies likhne mein jate hain. Agent ye waqt wapas deta hai — sale ka waada nahi, waqt ka hisaab hai.";
+  document.getElementById("roiOut").textContent="About "+r.hours+" hours ("+r.minutes+" minutes) a month go into typing replies alone. The agent gives that time back — this is a time calculation, not a sales promise.";
   save("onyxreach_roi",{inq:f.get("inq"),mins:f.get("mins"),days:f.get("days"),hours:r.hours,at:new Date().toISOString()});
 });
 /* referral code (Rs 1,000 discount after 5 verified paying customers, owner decision 20 Dec 2026) */
 var refCode=load("onyxreach_refcode",null);
 if(!refCode){refCode="ONYX-"+Math.random().toString(36).slice(2,7).toUpperCase();save("onyxreach_refcode",refCode)}
 document.getElementById("refCode").textContent=refCode;
-/* Urdu section toggle (Pakistan: exact Urdu script) */
-document.getElementById("urduToggle").onclick=function(){
-  var s=document.getElementById("urduSection");
-  var show=s.style.display==="none";
-  s.style.display=show?"block":"none";
-  if(show)s.scrollIntoView({behavior:"smooth"});
-};
 /* ---- working demo simulation ---- */
-var SIM={
- en:{biz:"Onyx Demo Restaurant",online:"online · replies instantly",time:"Today · 11:47 PM",input:"Message",
+var SIM={biz:"Onyx Demo Restaurant",online:"online · replies instantly",time:"Today · 11:47 PM",input:"Message",
   m1:"Hi, are you open tonight? We need a table for 4 at 8 PM.",m1t:"11:47 PM",
   m2:"Hello! Yes, we are open until 11 PM. A table for 4 at 8:00 PM is available. Shall I confirm it for you?",m2t:"11:47 PM ✓✓",
   m3:"Yes please, confirm it. Name: Ahmed.",m3t:"11:48 PM",
@@ -665,37 +613,21 @@ var SIM={
    ["Step 3 — Customer confirms","One short reply from the customer and the booking details are complete."],
    ["Step 4 — Order received live","The agent confirms with a booking ID, and the order appears on the owner dashboard instantly."],
    ["Step 5 — Owner wakes up to orders","Chats answered, order captured, time saved. Payment and final decisions still stay with the owner."]],
-  play:"▶ Play demo",pause:"❚❚ Pause",resume:"▶ Resume",replay:"↻ Replay demo",lang:"اردو captions"},
- ur:{biz:"Onyx ڈیمو ریسٹورنٹ",online:"آن لائن · فوراً جواب",time:"آج · رات 11:47",input:"پیغام لکھیں",
-  m1:"السلام علیکم، کیا آج رات کھلے ہیں؟ ہمیں 8 بجے 4 افراد کے لیے میز چاہیے۔",m1t:"رات 11:47",
-  m2:"وعلیکم السلام! جی ہاں، ہم رات 11 بجے تک کھلے ہیں۔ 8 بجے 4 افراد کی میز دستیاب ہے۔ کیا میں تصدیق کر دوں؟",m2t:"رات 11:47 ✓✓",
-  m3:"جی ہاں، تصدیق کر دیں۔ نام: احمد۔",m3t:"رات 11:48",
-  m4:"تصدیق ہو گئی ✓ آج رات 8 بجے، 4 افراد کی میز، نام احمد۔ آپ کا بکنگ نمبر ORD-1048 ہے۔ ہم آپ کے منتظر رہیں گے!",m4t:"رات 11:48 ✓✓",
-  dashSub:"آرڈر یہاں لائیو آتے ہیں، پیغامات کے پیچھے بھاگنا نہیں پڑتا۔",chats:"جواب دی گئی چیٹس",ordersL:"موصول آرڈر",saved:"مالک کا بچا وقت",
-  orderStatus:"نیا آرڈر موصول ہوا",orderTitle:"4 افراد کی میز · آج رات 8 بجے",orderMeta:"آرڈر ORD-1048 · گاہک نے واٹس ایپ پر تصدیق کی · ایجنٹ نے 4 سیکنڈ میں جواب دیا",
-  owner:"مالک کا منظر: آپ سو رہے تھے۔ ایجنٹ نے جواب دیا، بکنگ کی تصدیق کی، اور یہ آرڈر گاہک کے نام اور وقت کے ساتھ آپ کا منتظر تھا۔",
-  steps:[
-   ["مرحلہ 1 — گاہک رات کو پیغام بھیجتا ہے","رات 11:47۔ عملہ جا چکا ہے، لیکن گاہک کو اب بھی بکنگ چاہیے۔"],
-   ["مرحلہ 2 — ایجنٹ چند سیکنڈ میں جواب دیتا ہے","نہ انتظار، نہ چھوٹی ہوئی بکنگ۔ ایجنٹ درخواست دیکھ کر دستیاب وقت پیش کرتا ہے۔"],
-   ["مرحلہ 3 — گاہک تصدیق کرتا ہے","گاہک کا ایک مختصر جواب اور بکنگ کی تفصیل مکمل ہو جاتی ہے۔"],
-   ["مرحلہ 4 — آرڈر لائیو موصول ہوتا ہے","ایجنٹ بکنگ نمبر کے ساتھ تصدیق کرتا ہے اور آرڈر فوراً مالک کے ڈیش بورڈ پر آ جاتا ہے۔"],
-   ["مرحلہ 5 — مالک آرڈروں کے ساتھ جاگتا ہے","چیٹس کے جواب مل گئے، آرڈر آ گیا، وقت بچ گیا۔ ادائیگی اور حتمی فیصلہ پھر بھی مالک کے پاس رہتا ہے۔"]],
-  play:"▶ ڈیمو چلائیں",pause:"❚❚ روکیں",resume:"▶ جاری رکھیں",replay:"↻ دوبارہ چلائیں",lang:"English captions"}
-};
-var simLang="en",simStep=-1,simTimer=null,simPlaying=false,simStarted=false;
+  play:"▶ Play demo",pause:"❚❚ Pause",resume:"▶ Resume",replay:"↻ Replay demo"};
+var simStep=-1,simTimer=null,simPlaying=false,simStarted=false;
 function simEl(id){return document.getElementById(id)}
 function simSetBubble(id,text,time){
-  var el=simEl(id);el.className=el.className.replace(/\bur\b/g,"").trim()+(simLang==="ur"?" ur":"");
+  var el=simEl(id);
   el.innerHTML="";el.appendChild(document.createTextNode(text));
   var sm=document.createElement("small");sm.textContent=time;el.appendChild(sm);
 }
 function simPaint(){
-  var L=SIM[simLang];
+  var L=SIM;
   simEl("simBiz").textContent=L.biz;simEl("simOnline").textContent=L.online;simEl("simTime").textContent=L.time;
   simEl("simInputText").textContent=L.input;simEl("simDashSub").textContent=L.dashSub;
   simEl("simStatChatsL").textContent=L.chats;simEl("simStatOrdersL").textContent=L.ordersL;simEl("simStatTimeL").textContent=L.saved;
   simEl("simOrderStatus").textContent=L.orderStatus;simEl("simOrderTitle").textContent=L.orderTitle;simEl("simOrderMeta").textContent=L.orderMeta;
-  simEl("simOwnerNote").textContent=L.owner;simEl("simOwnerNote").className="owner-note"+(simStep>=4?" show":"")+(simLang==="ur"?" urdu":"");
+  simEl("simOwnerNote").textContent=L.owner;simEl("simOwnerNote").className="owner-note"+(simStep>=4?" show":"");
   simSetBubble("simM1",L.m1,L.m1t);simSetBubble("simM2",L.m2,L.m2t);simSetBubble("simM3",L.m3,L.m3t);simSetBubble("simM4",L.m4,L.m4t);
   ["simM1","simM2","simM3","simM4"].forEach(function(id,i){
     var visible=(i===0&&simStep>=0)||(i===1&&simStep>=1)||(i===2&&simStep>=2)||(i===3&&simStep>=3);
@@ -706,12 +638,11 @@ function simPaint(){
   simEl("simStatChats").textContent=simStep>=1?"1":"0";
   simEl("simStatOrders").textContent=simStep>=3?"1":"0";
   simEl("simStatTime").textContent=simStep>=4?"12 min":(simStep>=1?"4 min":"0 min");
-  var cap=simEl("simCaption");cap.className="sim-caption"+(simLang==="ur"?" ur":"");
+  var cap=simEl("simCaption");cap.className="sim-caption";
   var s=L.steps[Math.max(0,simStep)];
-  cap.innerHTML="";var st=document.createElement("strong");st.textContent=simStep<0?(simLang==="ur"?"دیکھیں یہ نظام اصل میں کیسے کام کرتا ہے":"See exactly how it works"):s[0];
-  cap.appendChild(st);cap.appendChild(document.createTextNode(simStep<0?(simLang==="ur"?"چلانے کا بٹن دبائیں: گاہک کا پیغام، ایجنٹ کا جواب، لائیو آرڈر اور مالک کا ڈیش بورڈ۔":"Press play: customer message, agent reply, live order, owner dashboard."):s[1]));
+  cap.innerHTML="";var st=document.createElement("strong");st.textContent=simStep<0?"See exactly how it works":s[0];
+  cap.appendChild(st);cap.appendChild(document.createTextNode(simStep<0?"Press play: customer message, agent reply, live order, owner dashboard.":s[1]));
   simEl("simProgress").style.width=(simStep<0?0:((simStep+1)/5*100))+"%";
-  simEl("simLang").textContent=L.lang;
   simEl("simPlay").textContent=simPlaying?L.pause:(simStep>=4?L.replay:(simStarted?L.resume:L.play));
 }
 function simAdvance(){
@@ -728,7 +659,6 @@ function simPlayPause(){
 }
 simEl("simPlay").onclick=simPlayPause;
 simEl("simRestart").onclick=function(){clearTimeout(simTimer);simStep=-1;simStarted=true;simPlaying=true;simPaint();simAdvance()};
-simEl("simLang").onclick=function(){simLang=simLang==="en"?"ur":"en";simPaint()};
 simPaint();
 if("IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
   var simSeen=false;
@@ -742,7 +672,7 @@ if("IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion
 /* boot */
 renderChips();renderOrders();renderReviews();paintStars();renderNiches();
 if(log.length){log.slice(-12).forEach(function(m){addMsg(m.who,m.text,false)})}
-else addMsg("agent","السلام علیکم / Hello. میں OnyxReach رہنما ایجنٹ ہوں۔\n\nمیں آپ کو مرحلہ وار دکھاتا ہوں: گاہک پیغام بھیجے گا، ایجنٹ جواب دے گا، اور آرڈر لائیو پینل پر آئے گا۔\n\nشروع کریں؟ «ڈیمو دکھائیں» لکھیں۔ International customers: type 'demo' or ask me prices.");
+else addMsg("agent","Hello, I am the OnyxReach guide agent.\n\nI will walk you step by step: a customer messages, the agent replies, and the order lands on the live panel.\n\nShall we start? Type 'demo', or ask me prices.");
 </script>
 </body>
 </html>
