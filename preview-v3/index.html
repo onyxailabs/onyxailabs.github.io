@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Onyx AI Labs — WhatsApp Automation & Buy-Once AI Tools</title>
+<meta name="description" content="WhatsApp AI receptionist, auto-reply, booking and order bots for businesses of all sizes, plus buy-once AI tools. Clinics, restaurants, salons, real estate and online sellers.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,4 92,50 50,96 8,50' fill='%23f5c542'/></svg>">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8825663165079123" crossorigin="anonymous"></script>
+<script type="importmap">{"imports":{"three":"./assets/three.module.js"}}</script>
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:#05070d;color:#eef2ff;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;margin:auto;padding:0 22px}
+header{position:fixed;inset:0 0 auto;z-index:60;backdrop-filter:blur(16px);background:linear-gradient(180deg,rgba(5,7,13,.9),rgba(5,7,13,.55));border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}.logo{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.14em}.gem{width:30px;height:30px;background:linear-gradient(135deg,#ffe9a3,#f5c542 45%,#8a5a00);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 28px #f5c54288}.logo small{display:block;letter-spacing:.32em;color:#f5c542;font-size:9px}
+.links{display:flex;gap:26px;color:#c7d0e8;font-size:14px}.links a:hover{color:#fff}.cta{background:linear-gradient(135deg,#25d366,#0e9f6e);color:#04150c;font-weight:900;padding:11px 18px;border-radius:999px;box-shadow:0 8px 30px #25d36644;white-space:nowrap}
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#05070d}
+#room{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#room:active{cursor:grabbing}
+.hero-shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(4,6,11,.88) 0%,rgba(4,6,11,.62) 34%,rgba(4,6,11,0) 62%),linear-gradient(0deg,rgba(4,6,11,.75),transparent 30%)}
+.hero-copy{position:absolute;z-index:5;left:max(22px,calc((100vw - 1180px)/2 + 22px));top:50%;transform:translateY(-54%);max-width:560px;pointer-events:none}
+.hero-copy a{pointer-events:auto}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid #25d36655;background:rgba(6,20,14,.72);color:#8ff5bd;padding:8px 13px;border-radius:999px;font-size:13px;font-weight:700;backdrop-filter:blur(8px)}
+.dot{width:8px;height:8px;border-radius:50%;background:#25d366;box-shadow:0 0 14px #25d366;animation:pulse 1.6s infinite}@keyframes pulse{50%{opacity:.35}}
+h1{font-size:clamp(40px,5.4vw,68px);line-height:.99;letter-spacing:-.035em;margin:20px 0;text-shadow:0 4px 34px rgba(0,0,0,.7)}
+h1 .gold{background:linear-gradient(92deg,#fff3c4,#f5c542,#ffdf7e);-webkit-background-clip:text;background-clip:text;color:transparent}h1 .green{color:#25d366}
+.lead{font-size:18px;line-height:1.62;color:#d3dcf2;max-width:520px;text-shadow:0 2px 18px rgba(0,0,0,.85)}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn{padding:15px 24px;border-radius:14px;font-weight:900;display:inline-block}
+.btn.primary{background:linear-gradient(135deg,#25d366,#0e9f6e);color:#04150c;box-shadow:0 14px 38px #25d3663d}
+.btn.ghost{border:1px solid #ffffff38;background:rgba(10,14,24,.55);backdrop-filter:blur(10px)}
+.stats{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}.stat b{font-size:23px;display:block}.stat span{color:#a9b8d8;font-size:13px}
+.hint{position:absolute;z-index:5;left:50%;transform:translateX(-50%);bottom:86px;color:#c7d0e8;font-size:13px;letter-spacing:.04em;background:rgba(6,10,18,.55);border:1px solid rgba(255,255,255,.14);padding:7px 14px;border-radius:999px;backdrop-filter:blur(8px);white-space:nowrap;pointer-events:none}
+.hotspots{position:absolute;z-index:6;left:50%;transform:translateX(-50%);bottom:22px;display:flex;gap:9px;max-width:96vw;overflow-x:auto;padding:4px;scrollbar-width:none}
+.hotspots::-webkit-scrollbar{display:none}
+.hotspots button{flex:0 0 auto;cursor:pointer;font:inherit;font-weight:800;font-size:14px;color:#eef2ff;background:rgba(9,14,26,.78);border:1px solid rgba(255,255,255,.22);padding:11px 17px;border-radius:999px;backdrop-filter:blur(12px);transition:.25s}
+.hotspots button:hover{border-color:#f5c542;color:#ffd76a;transform:translateY(-2px)}
+.hotspots button.active{background:linear-gradient(135deg,#f5c542,#d99a16);color:#1a1200;border-color:#f5c542}
+.panel{position:absolute;z-index:7;right:26px;top:96px;width:min(330px,calc(100vw - 44px));background:rgba(8,12,22,.86);border:1px solid rgba(245,197,66,.4);border-radius:20px;padding:22px;backdrop-filter:blur(16px);box-shadow:0 30px 80px rgba(0,0,0,.6);opacity:0;transform:translateY(14px);pointer-events:none;transition:.4s}
+.panel.open{opacity:1;transform:none;pointer-events:auto}
+.panel h3{font-size:21px;margin-bottom:8px}.panel p{color:#b9c6e2;line-height:1.6;font-size:15px}
+.panel .btn{margin-top:16px;padding:12px 20px;font-size:15px}
+.panel .close{position:absolute;top:10px;right:14px;background:none;border:none;color:#93a2c4;font-size:20px;cursor:pointer}
+#fallback{position:absolute;inset:0;z-index:2;display:none;place-items:center;text-align:center;padding:120px 24px 90px;background:radial-gradient(800px 460px at 72% 30%,#123b2c66,transparent 60%),radial-gradient(700px 440px at 15% 10%,#2a1c5c66,transparent 60%),#070b16;color:#aebadd}
+section{padding:92px 0;position:relative}.kicker{color:#f5c542;letter-spacing:.28em;font-weight:900;font-size:12px;text-transform:uppercase}
+h2{font-size:clamp(32px,4.4vw,52px);letter-spacing:-.03em;margin:14px 0}.sub{color:#aebadd;line-height:1.7;max-width:760px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.card{background:linear-gradient(160deg,#ffffff10,#ffffff05);border:1px solid #ffffff17;border-radius:22px;padding:26px;transition:.35s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:#25d36666}.card h3{font-size:21px;margin:14px 0 9px}.card p{color:#aebadd;line-height:1.65}
+.price{color:#ffd76a;font-weight:1000;font-size:20px;margin-top:16px}.ico{font-size:30px}
+.ad{margin:10px auto;max-width:970px;border:1px dashed #f5c54266;background:#f5c5420d;color:#ffd76a;text-align:center;padding:26px;border-radius:18px;font-size:13px;letter-spacing:.18em}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+.pay{background:linear-gradient(160deg,#10182c,#090e1a);border:1px solid #ffffff1c;border-radius:24px;padding:30px}.pay h3{margin-bottom:12px}.pay p{color:#aebadd;line-height:1.75}.pay b{color:#fff}
+.faq details{border:1px solid #ffffff17;border-radius:16px;padding:20px;margin-top:12px;background:#ffffff06}.faq summary{font-weight:900;cursor:pointer}.faq p{color:#aebadd;line-height:1.7;margin-top:10px}
+footer{border-top:1px solid #ffffff14;padding:52px 0 36px;background:#04060b}.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.foot h4{margin-bottom:14px}.foot a{display:block;color:#93a2c4;margin:9px 0}.foot p{color:#93a2c4;line-height:1.7}
+@media(max-width:900px){
+ .links{display:none}.grid,.split,.foot{grid-template-columns:1fr}
+ .hero{min-height:700px}
+ .hero-shade{background:linear-gradient(180deg,rgba(4,6,11,.9) 0%,rgba(4,6,11,.68) 46%,rgba(4,6,11,.08) 72%),linear-gradient(0deg,rgba(4,6,11,.8),transparent 26%)}
+ .hero-copy{left:20px;right:20px;top:84px;transform:none;max-width:none}
+ h1{font-size:31px;margin:10px 0;line-height:1.12}.lead{font-size:14.5px;line-height:1.55}.actions{margin-top:14px;gap:8px}.btn{padding:11px 15px;font-size:14px}.eyebrow{font-size:11px;padding:6px 10px}
+ .stats{display:none}.hint{display:none}
+ .panel{top:auto;bottom:82px;right:16px;left:16px;width:auto}
+ .hotspots{justify-content:flex-start;left:12px;right:12px;transform:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.wipe{position:relative;border-radius:28px;overflow:hidden;border:1px solid #ffffff22;min-height:340px;margin-top:38px;background:linear-gradient(120deg,#0a2e1f,#123b2c 40%,#3a2a05)}
+.wipe .under{position:absolute;inset:0;padding:44px;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(600px 300px at 80% 20%,#25d36644,transparent),linear-gradient(120deg,#07130c,#0d1b22)}
+.wipe .frost{position:absolute;inset:0;backdrop-filter:blur(18px) saturate(1.2);background:linear-gradient(120deg,rgba(255,255,255,.16),rgba(255,255,255,.05));-webkit-mask-image:radial-gradient(circle 170px at var(--wx,50%) var(--wy,50%),transparent 0 55%,black 78%);mask-image:radial-gradient(circle 170px at var(--wx,50%) var(--wy,50%),transparent 0 55%,black 78%)}
+.wipe h3{font-size:clamp(26px,3.6vw,42px);letter-spacing:-.02em;max-width:640px}.wipe p{color:#c7d0e8;margin-top:12px;max-width:560px;line-height:1.7}
+.wipe .hint{position:absolute;right:22px;bottom:18px;color:#8ff5bd;font-size:13px;font-weight:800;letter-spacing:.14em;z-index:2}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#"><span class="gem"></span><span>ONYX<small>AI LABS</small></span></a>
+<nav class="links"><a href="#reach">OnyxReach</a><a href="#tools">Tools</a><a href="clinics.html">Clinics</a><a href="restaurants.html">Restaurants</a><a href="#payment">Payment</a><a href="#faq">FAQ</a></nav>
+<a class="cta" href="https://onyxailabs.me/reach/">Live Demo</a></div></header>
+
+<main>
+<div class="hero" id="hero">
+<canvas id="room" aria-label="Interactive 3D Onyx AI Labs control room. Drag to look around, tap a station button below to visit it."></canvas>
+<div id="fallback"><p>The 3D room could not start on this device — everything below still works.<br>Use the station buttons or scroll to explore Onyx AI Labs.</p></div>
+<div class="hero-shade"></div>
+<div class="hero-copy">
+<span class="eyebrow"><span class="dot"></span> AI receptionist online — replies in seconds</span>
+<h1>Your WhatsApp answers itself. <span class="green">Bookings</span> happen while you <span class="gold">sleep.</span></h1>
+<p class="lead">Step inside the Onyx control room. OnyxReach is an AI WhatsApp sales employee for businesses of all sizes — clinics, restaurants, salons, real estate and online sellers. It answers customers, books appointments, takes orders and guides payment, 24/7, on your own WhatsApp number.</p>
+<div class="actions"><a class="btn primary" href="https://onyxailabs.me/reach/">See the live demo →</a><a class="btn ghost" href="#tools">Browse buy-once tools</a></div>
+<div class="stats"><div class="stat"><b>24/7</b><span>customer replies</span></div><div class="stat"><b>48 hrs</b><span>first automation live*</span></div><div class="stat"><b>$99</b><span>international start</span></div><div class="stat"><b>Rs 9,999</b><span>Pakistan start</span></div></div>
+</div>
+<div class="panel" id="panel" role="dialog" aria-live="polite">
+<button class="close" id="panelClose" aria-label="Close panel">×</button>
+<h3 id="panelTitle"></h3><p id="panelText"></p>
+<a class="btn primary" id="panelLink" href="#">Open →</a>
+</div>
+<p class="hint">🖱️ Drag to look around · tap a station to walk to it</p>
+<nav class="hotspots" aria-label="Control room stations">
+<button data-station="desk">💬 WhatsApp Desk</button>
+<button data-station="products">📦 Products</button>
+<button data-station="clinic">🏥 Clinics</button>
+<button data-station="restaurant">🍽️ Restaurants</button>
+<button data-station="payment">💳 Payment</button>
+<button data-station="reset">⟲ Reset view</button>
+</nav>
+</div>
+
+<div class="wrap"><div class="ad">AD SLOT — Adsterra Native / AdSense (preview marker, no live ad code yet)</div></div>
+
+<section id="reach"><div class="wrap">
+<p class="kicker">OnyxReach</p><h2>One system. Every customer answered.</h2>
+<p class="sub">Not a generic chatbot. A trained sales employee that knows your services, prices and timings — answers in English and Urdu, collects bookings and orders, follows up, and hands your team ready-to-confirm customers.</p>
+<div class="grid">
+<article class="card"><div class="ico">💬</div><h3>Instant replies, 24/7</h3><p>Night, Friday, holiday — no enquiry waits. Approved answers only, so the AI never invents prices or promises.</p></article>
+<article class="card"><div class="ico">📅</div><h3>Bookings &amp; orders</h3><p>Appointments, table reservations, product orders — collected step by step and delivered to your team, ready to confirm.</p></article>
+<article class="card"><div class="ico">🛡️</div><h3>Licensed &amp; locked</h3><p>Bound to your WhatsApp number. Non-transferable, anti-resale, activity logged. Your system, your customers.</p></article>
+<article class="card"><div class="ico">🏥</div><h3>For clinics</h3><p>Appointment booking, reminders, treatment FAQs. See the clinic system.</p><p class="price"><a href="clinics.html">Clinics →</a></p></article>
+<article class="card"><div class="ico">🍽️</div><h3>For restaurants</h3><p>Reservations, menu questions, delivery orders on one number.</p><p class="price"><a href="restaurants.html">Restaurants →</a></p></article>
+<article class="card"><div class="ico">⚡</div><h3>48-hour first win*</h3><p>First automation live and tested on your number within 48 hours of your details — or money back. Max 3 concurrent customers.</p></article>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="wipe" id="wipe">
+<div class="under"><p class="kicker">Glass you can wipe</p><h3>Move your cursor — the system is already working behind the glass.</h3><p>Every enquiry answered, every booking collected, every payment guided. OnyxReach runs while your team sleeps.</p></div>
+<div class="frost"></div><span class="hint">WIPE THE GLASS →</span></div></div></section>
+
+<section id="tools" style="background:#070b16"><div class="wrap">
+<p class="kicker">Buy-once tools</p><h2>Pay once. Own it. No subscriptions.</h2>
+<p class="sub">Tools built by Onyx AI Labs — YouTube SEO, WhatsApp automation, AI spend tracking and more. Instant delivery on Gumroad.</p>
+<div class="grid">
+<article class="card"><div class="ico">📦</div><h3>Complete Bundle</h3><p>12 tools in one pack.</p><p class="price">$319 · <a href="https://onyxailabs.gumroad.com/l/complete-bundle">Buy →</a></p></article>
+<article class="card"><div class="ico">🎯</div><h3>OnyxIQ Prime</h3><p>YouTube SEO scoring before you publish.</p><p class="price">$49 · <a href="https://onyxailabs.gumroad.com/l/onyxiq">Buy →</a></p></article>
+<article class="card"><div class="ico">🤖</div><h3>AgentKit</h3><p>AI agent starter system.</p><p class="price"><a href="https://onyxailabs.gumroad.com/l/agentkit">Buy →</a></p></article>
+<article class="card"><div class="ico">🔐</div><h3>PrivateSuite</h3><p>Privacy tools that run locally.</p><p class="price">$39 · <a href="https://onyxailabs.gumroad.com/l/privatesuite">Buy →</a></p></article>
+<article class="card"><div class="ico">📊</div><h3>AI Spend Tracker</h3><p>Know exactly what AI costs you.</p><p class="price">$29 · <a href="https://onyxailabs.gumroad.com/l/aispendtracker">Buy →</a></p></article>
+<article class="card"><div class="ico">📱</div><h3>WhatsApp Kit</h3><p>WhatsApp automation starter.</p><p class="price"><a href="https://onyxailabs.gumroad.com/l/whatsappkit">Buy →</a></p></article>
+</div></div></section>
+
+<section id="payment"><div class="wrap">
+<p class="kicker">Payment</p><h2>Pay the way that suits you.</h2>
+<div class="split">
+<div class="pay"><h3>🇵🇰 Pakistan — Rs 9,999 start</h3>
+<p>JazzCash / Easypaisa: <b>03201847179</b><br>Account name: <b>Muhammad Mohsin</b></p>
+<p style="margin-top:14px">Meezan Bank transfer<br>Account title: <b>MUHAMMAD MOHSIN</b><br>IBAN: <b>PK31MEZN0000300114320453</b><br>SWIFT: <b>MEZNPKKA</b></p>
+<p style="margin-top:14px">50% advance, 50% on delivery. Payment is verified in our account — a screenshot alone is not proof.</p></div>
+<div class="pay"><h3>🌍 International — $99 start</h3>
+<p>Card payment via Gumroad, split milestones available. Buy tools instantly:</p>
+<p style="margin-top:14px"><a class="btn primary" href="https://onyxailabs.gumroad.com">Shop on Gumroad →</a></p>
+<p style="margin-top:16px">Maintenance from month one: Rs 2,999/month — updates, small changes, monthly report. Larger features custom-quoted. Nothing free, because quality is the product.</p></div>
+</div></div></section>
+
+<section id="faq" class="faq" style="background:#070b16"><div class="wrap">
+<p class="kicker">Questions</p><h2>Answers, straight.</h2>
+<details><summary>How much does WhatsApp automation cost?</summary><p>OnyxReach starts at $99 internationally and Rs 9,999 in Pakistan, with Rs 2,999/month maintenance. First automation live within 48 hours of your details, or money back.</p></details>
+<details><summary>Can AI answer my WhatsApp customers 24/7?</summary><p>Yes. OnyxReach replies instantly day and night using only your approved answers, books appointments, takes orders and guides payment to JazzCash, Easypaisa, bank or card.</p></details>
+<details><summary>Why not a free tool?</summary><p>Free tools give you a bot and leave you alone with it. OnyxReach is done-for-you: setup, training on your business, testing on your number, updates and a monthly report.</p></details>
+<details><summary>Who owns the system?</summary><p>You get full usage rights licensed to your WhatsApp number. It cannot be resold or transferred, which protects your investment and your customers.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+<div><a class="logo" href="#"><span class="gem"></span><span>ONYX<small>AI LABS</small></span></a>
+<p style="margin-top:16px">WhatsApp automation and buy-once AI tools for businesses of all sizes.</p>
+<p style="margin-top:10px">contactonyxailabs@gmail.com</p></div>
+<div><h4>Services</h4><a href="https://onyxailabs.me/reach/">OnyxReach</a><a href="clinics.html">For Clinics</a><a href="restaurants.html">For Restaurants</a><a href="https://onyxailabs.me/sovereign/">Sovereign Sales Grid</a></div>
+<div><h4>Tools</h4><a href="https://onyxailabs.gumroad.com">All tools</a><a href="https://onyxailabs.gumroad.com/l/complete-bundle">Complete Bundle</a><a href="https://onyxailabs.gumroad.com/l/onyxiq">OnyxIQ</a></div>
+<div><h4>Company</h4><a href="https://onyxailabs.me/about/">About</a><a href="https://onyxailabs.me/guides/">Guides</a><a href="https://onyxailabs.me/contact/">Contact</a><a href="https://onyxailabs.me/privacy/">Privacy</a><a href="https://onyxailabs.me/terms/">Terms</a></div>
+</div><div class="wrap" style="margin-top:34px;color:#5f6d8f;font-size:13px">© 2026 Onyx AI Labs · *48-hour guarantee conditions apply · Preview v3 (3D room) — not live</div></footer>
+
+<script type="module">
+import * as THREE from 'three';
+const STATIONS = {
+  desk:{title:'💬 WhatsApp Desk — OnyxReach',text:'Your AI sales employee at work: instant replies, bookings confirmed, orders logged, team notified — 24/7 on your own WhatsApp number.',link:'https://onyxailabs.me/reach/',cta:'See the live demo →'},
+  products:{title:'📦 Product Shelf — Buy-Once Tools',text:'OnyxIQ, AgentKit, PrivateSuite and the Complete Bundle. Pay once, own it forever, instant delivery.',link:'https://onyxailabs.gumroad.com',cta:'Shop on Gumroad →'},
+  clinic:{title:'🏥 Clinic Station',text:'Appointment booking, reminders and treatment FAQs answered instantly — patients never wait on hold again.',link:'clinics.html',cta:'For clinics →'},
+  restaurant:{title:'🍽️ Restaurant Station',text:'Table reservations, menu questions and delivery orders handled on one WhatsApp number, even at peak hour.',link:'restaurants.html',cta:'For restaurants →'},
+  payment:{title:'💳 Payment Counter',text:'JazzCash, Easypaisa, Meezan Bank or card — payment guided inside the chat and verified in our account.',link:'#payment',cta:'Payment details ↓'}
+};
+const canvas=document.getElementById('room');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const saveData=!!(navigator.connection&&navigator.connection.saveData);
+const isMobile=innerWidth<900;
+const stillMode=reduced||saveData;
+let renderer;
+try{
+  renderer=new THREE.WebGLRenderer({canvas,antialias:!isMobile,powerPreference:'high-performance'});
+  if(!renderer.getContext())throw new Error('no webgl');
+}catch(e){
+  document.getElementById('fallback').style.display='grid';canvas.style.display='none';
+  document.querySelectorAll('.hotspots button').forEach(b=>b.addEventListener('click',()=>{
+    const s=STATIONS[b.dataset.station];if(s)location.href=s.link;}));
+  throw e;
+}
+renderer.setPixelRatio(Math.min(devicePixelRatio||1,isMobile?1.25:1.5));
+renderer.shadowMap.enabled=!isMobile;
+renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure=1.32;
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+const scene=new THREE.Scene();
+scene.background=new THREE.Color(0x05070d);
+scene.fog=new THREE.Fog(0x05070d,14,32);
+const camera=new THREE.PerspectiveCamera(isMobile?68:54,1,0.1,60);
+scene.add(new THREE.HemisphereLight(0x9fc0ff,0x2a1c08,1.0));
+const key=new THREE.DirectionalLight(0xfff1d6,2.1);
+key.position.set(4,7,5);
+if(!isMobile){key.castShadow=true;key.shadow.mapSize.set(1024,1024);
+  key.shadow.camera.left=-10;key.shadow.camera.right=10;key.shadow.camera.top=8;key.shadow.camera.bottom=-4;}
+scene.add(key);
+const goldLight=new THREE.PointLight(0xf5c542,26,14,1.8);goldLight.position.set(3.75,3.1,1.25);scene.add(goldLight);
+const greenLight=new THREE.PointLight(0x25d366,18,11,1.8);greenLight.position.set(1.55,2.2,-1.2);scene.add(greenLight);
+const violetLight=new THREE.PointLight(0x7c5cff,16,13,1.8);violetLight.position.set(-6,3,1.5);scene.add(violetLight);
+const warmLight=new THREE.PointLight(0xff9a3c,12,10,1.8);warmLight.position.set(6.4,2.6,0.8);scene.add(warmLight);
+
+const clickables=[];
+function mat(color,o={}){return new THREE.MeshStandardMaterial({color,roughness:o.rough??0.65,metalness:o.metal??0.15,emissive:o.emissive??0x000000,emissiveIntensity:o.ei??1,map:o.map||null,transparent:!!o.transparent,opacity:o.opacity??1});}
+function box(w,h,d,material,x,y,z,parent=scene,station=null){
+  const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
+  m.position.set(x,y,z);m.castShadow=!isMobile;m.receiveShadow=true;
+  if(station){m.userData.station=station;clickables.push(m);}
+  parent.add(m);return m;}
+function plane(w,h,material,x,y,z,parent=scene,station=null){
+  const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),material);
+  m.position.set(x,y,z);m.receiveShadow=true;
+  if(station){m.userData.station=station;clickables.push(m);}
+  parent.add(m);return m;}
+function cyl(rt,rb,h,material,x,y,z,parent=scene,seg=24){
+  const m=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,seg),material);
+  m.position.set(x,y,z);m.castShadow=!isMobile;m.receiveShadow=true;parent.add(m);return m;}
+function canvasTex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=4;return t;}
+function rr(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();}
+
+const texWhatsApp=canvasTex(512,340,(x,w,h)=>{
+  x.fillStyle='#0b141a';x.fillRect(0,0,w,h);
+  x.fillStyle='#1f2c34';x.fillRect(0,0,w,56);
+  x.fillStyle='#25d366';x.beginPath();x.arc(34,28,18,0,7);x.fill();
+  x.fillStyle='#04150c';x.font='bold 20px sans-serif';x.fillText('O',27,35);
+  x.fillStyle='#e9edef';x.font='bold 19px sans-serif';x.fillText('OnyxReach Assistant',64,27);
+  x.fillStyle='#25d366';x.font='14px sans-serif';x.fillText('online · replies instantly',64,47);
+  const bubble=(t,y,out,bw)=>{x.fillStyle=out?'#005c4b':'#1f2c34';rr(x,out?w-bw-18:18,y,bw,52,12);x.fill();
+    x.fillStyle='#e9edef';x.font='16px sans-serif';t.forEach((l,i)=>x.fillText(l,(out?w-bw-18:18)+14,y+23+i*19));};
+  bubble(['Assalam-o-Alaikum, kal','appointment mil sakti hai?'],74,false,268);
+  bubble(['Yes — tomorrow 11:00 AM or','4:30 PM. Which suits you?'],140,true,300);
+  bubble(['4:30 please. Name is Ahmed.'],206,false,262);
+  bubble(['Booked ✓ Ahmed, tomorrow','4:30 PM. Reminder sent here.'],270,true,300);
+});
+const texOrders=canvasTex(512,340,(x,w,h)=>{
+  x.fillStyle='#0a101e';x.fillRect(0,0,w,h);
+  x.fillStyle='#f5c542';x.font='bold 22px sans-serif';x.fillText('● LIVE ORDERS',22,38);
+  x.fillStyle='#25d366';x.font='15px sans-serif';x.fillText('auto-captured from WhatsApp',288,38);
+  [['#1042','Clinic booking · 4:30 PM','CONFIRMED','#25d366'],['#1041','Table for 4 · tonight 8 PM','CONFIRMED','#25d366'],
+   ['#1040','Delivery order · Rs 2,450','PAID · JazzCash','#f5c542'],['#1039','Salon slot · tomorrow','REMINDER SENT','#7c5cff'],
+   ['#1038','Bundle purchase · $319','DELIVERED','#25d366']].forEach((r,i)=>{
+    const y=62+i*54;x.fillStyle='rgba(255,255,255,.05)';rr(x,18,y,w-36,44,10);x.fill();
+    x.fillStyle='#8fa3c8';x.font='bold 16px monospace';x.fillText(r[0],32,y+28);
+    x.fillStyle='#eef2ff';x.font='16px sans-serif';x.fillText(r[1],96,y+28);
+    x.fillStyle=r[3];x.font='bold 13px sans-serif';x.fillText(r[2],w-172,y+28);});
+});
+const texAnalytics=canvasTex(512,340,(x,w,h)=>{
+  x.fillStyle='#0a101e';x.fillRect(0,0,w,h);
+  x.fillStyle='#eef2ff';x.font='bold 21px sans-serif';x.fillText('Chats answered',22,38);
+  x.fillStyle='#25d366';x.font='bold 30px sans-serif';x.fillText('1,248',22,76);
+  x.fillStyle='#8fa3c8';x.font='14px sans-serif';x.fillText('this month · 0 missed',150,76);
+  const bars=[46,62,55,78,70,92,86,110,102,128,120,145];
+  bars.forEach((b,i)=>{const g=x.createLinearGradient(0,300-b,0,300);g.addColorStop(0,'#25d366');g.addColorStop(1,'#0e5c38');
+    x.fillStyle=g;rr(x,26+i*39,300-b,26,b,5);x.fill();});
+  x.strokeStyle='#f5c542';x.lineWidth=3;x.beginPath();
+  bars.forEach((b,i)=>{const px=39+i*39,py=292-b;i?x.lineTo(px,py):x.moveTo(px,py);});x.stroke();
+  x.fillStyle='#f5c542';x.font='bold 15px sans-serif';x.fillText('▲ bookings +38%',330,120);
+});
+function signTex(main,sub,color){return canvasTex(1024,256,(x,w,h)=>{
+  x.fillStyle='#070b14';x.fillRect(0,0,w,h);
+  x.strokeStyle=color;x.lineWidth=4;rr(x,14,14,w-28,h-28,26);x.stroke();
+  x.textAlign='center';x.shadowColor=color;x.shadowBlur=34;
+  x.fillStyle='#ffffff';x.font='900 104px sans-serif';x.fillText(main,w/2,sub?128:162);
+  if(sub){x.shadowBlur=16;x.fillStyle=color;x.font='bold 44px sans-serif';x.fillText(sub,w/2,198);}
+});}
+function labelTex(name,sub,color){return canvasTex(256,320,(x,w,h)=>{
+  const g=x.createLinearGradient(0,0,w,h);g.addColorStop(0,'#141c30');g.addColorStop(1,'#0a0f1c');
+  x.fillStyle=g;x.fillRect(0,0,w,h);
+  x.fillStyle=color;x.beginPath();x.moveTo(w/2,34);x.lineTo(w/2+34,84);x.lineTo(w/2,134);x.lineTo(w/2-34,84);x.closePath();x.fill();
+  x.textAlign='center';x.fillStyle='#ffffff';x.font='900 34px sans-serif';
+  name.split(' ').forEach((l,i)=>x.fillText(l,w/2,192+i*38));
+  x.fillStyle=color;x.font='bold 21px sans-serif';x.fillText(sub,w/2,282);
+});}
+const texMenu=canvasTex(512,640,(x,w,h)=>{
+  x.fillStyle='#120c06';x.fillRect(0,0,w,h);
+  x.strokeStyle='#f5c542';x.lineWidth=4;rr(x,16,16,w-32,h-32,22);x.stroke();
+  x.textAlign='center';x.fillStyle='#ffd76a';x.font='900 52px sans-serif';x.fillText('MENU',w/2,92);
+  x.font='24px sans-serif';
+  [['Chicken Karahi','Rs 1,850'],['BBQ Platter','Rs 2,400'],['Biryani','Rs 450'],['Fresh Naan','Rs 60'],['Mint Margarita','Rs 350']]
+  .forEach((r,i)=>{x.textAlign='left';x.fillStyle='#e8dcc0';x.fillText(r[0],52,176+i*72);
+    x.textAlign='right';x.fillStyle='#f5c542';x.fillText(r[1],w-52,176+i*72);});
+  x.textAlign='center';x.fillStyle='#25d366';x.font='bold 27px sans-serif';x.fillText('Order on WhatsApp →',w/2,572);
+});
+const texPOS=canvasTex(384,300,(x,w,h)=>{
+  x.fillStyle='#0a101e';x.fillRect(0,0,w,h);
+  x.textAlign='center';x.fillStyle='#8fa3c8';x.font='bold 20px sans-serif';x.fillText('AMOUNT DUE',w/2,52);
+  x.fillStyle='#ffffff';x.font='900 58px sans-serif';x.fillText('Rs 9,999',w/2,122);
+  x.fillStyle='#25d366';rr(x,52,152,w-104,54,14);x.fill();
+  x.fillStyle='#04150c';x.font='900 25px sans-serif';x.fillText('✓ PAYMENT VERIFIED',w/2,188);
+  x.fillStyle='#f5c542';x.font='bold 20px sans-serif';x.fillText('JazzCash · Easypaisa · Bank',w/2,252);
+});
+
+/* room shell */
+const wallMat=mat(0x1e2a4a,{rough:0.9,metal:0.05,emissive:0x0b142e,ei:0.7});
+const darkMat=mat(0x0b1020,{rough:0.8});
+const trimGold=mat(0x3a2c08,{emissive:0xf5c542,ei:1.6,rough:0.4});
+const trimGreen=mat(0x06301a,{emissive:0x25d366,ei:1.5,rough:0.4});
+const trimViolet=mat(0x1c1240,{emissive:0x7c5cff,ei:1.4,rough:0.4});
+const floor=plane(17,13,mat(0x111a2e,{rough:0.32,metal:0.35}),0,0,0.5);
+floor.rotation.x=-Math.PI/2;
+const grid=new THREE.GridHelper(16,32,0x2a3c66,0x16223e);
+grid.position.set(0,0.012,0.5);grid.material.transparent=true;grid.material.opacity=0.5;scene.add(grid);
+[1.25,0.88].forEach((r,i)=>{
+  const ring=new THREE.Mesh(new THREE.RingGeometry(r-0.035,r,64),
+    new THREE.MeshBasicMaterial({color:i?0x25d366:0xf5c542,transparent:true,opacity:0.75,side:THREE.DoubleSide}));
+  ring.rotation.x=-Math.PI/2;ring.position.set(3.75,0.02+i*0.004,1.25);scene.add(ring);});
+box(17,5.4,0.3,wallMat,0,2.7,-5.4);
+box(0.3,5.4,13,wallMat,-8.4,2.7,0.5);
+box(0.3,5.4,13,wallMat,8.4,2.7,0.5);
+box(17,0.3,13,darkMat,0,5.5,0.5);
+[-6.2,-3.1,3.4,6.4].forEach(px=>plane(2.5,3.9,mat(0x18264a,{rough:0.85,emissive:0x0d1836,ei:0.6}),px,2.35,-5.23));
+box(16.6,0.05,0.05,trimGold,0,4.62,-5.2);
+box(16.6,0.04,0.04,trimGreen,0,0.32,-5.2);
+box(0.05,0.05,12.6,trimViolet,-8.2,4.62,0.5);
+box(0.05,0.05,12.6,trimGold,8.2,4.62,0.5);
+[-4.5,0.5,5].forEach(px=>{const p=plane(3.2,1.1,mat(0x2a3244,{emissive:0xbccdf5,ei:0.5}),px,5.33,-1.5);p.rotation.x=Math.PI/2;});
+[-3,2].forEach(pz=>box(16.8,0.22,0.3,darkMat,0,5.28,pz));
+plane(4.8,1.2,new THREE.MeshBasicMaterial({map:signTex('ONYX','A I   L A B S','#f5c542')}),1.7,4.12,-5.22);
+
+/* WhatsApp desk */
+const desk=new THREE.Group();desk.position.set(1.55,0,-2.35);scene.add(desk);
+box(4.6,0.14,1.5,mat(0x1b2438,{rough:0.35,metal:0.4}),0,1.06,0,desk,'desk');
+box(4.6,0.05,0.05,trimGreen,0,0.97,0.76,desk);
+[-2.1,2.1].forEach(px=>box(0.12,1.0,1.3,darkMat,px,0.5,0,desk,'desk'));
+box(4.2,0.7,0.08,mat(0x0d1426,{}),0,0.55,-0.62,desk);
+function monitor(tex,x,z,ry,wdt=1.62){
+  const g=new THREE.Group();g.position.set(x,1.13,z);g.rotation.y=ry;desk.add(g);
+  box(0.09,0.42,0.09,darkMat,0,0.21,-0.05,g);
+  box(0.5,0.04,0.34,darkMat,0,0.02,0,g);
+  box(wdt+0.09,wdt*0.64+0.09,0.06,mat(0x05080f,{rough:0.4,metal:0.5}),0,0.78,0,g,'desk');
+  plane(wdt,wdt*0.64,new THREE.MeshBasicMaterial({map:tex}),0,0.78,0.036,g,'desk');
+  return g;}
+monitor(texOrders,-1.75,-0.18,0.34,1.85);
+monitor(texWhatsApp,0,-0.3,0,2.1);
+monitor(texAnalytics,1.75,-0.18,-0.34,1.85);
+box(1.5,0.045,0.5,mat(0x141c30,{rough:0.5}),0,1.16,0.42,desk);
+box(1.5,0.02,0.05,trimGreen,0,1.19,0.2,desk);
+cyl(0.09,0.07,0.16,mat(0xf5c542,{rough:0.4}),1.35,1.21,0.45,desk);
+const chair=new THREE.Group();chair.position.set(2.45,0,-0.8);chair.rotation.y=Math.PI+0.55;scene.add(chair);
+box(0.72,0.1,0.68,mat(0x151e33,{rough:0.7}),0,0.62,0,chair);
+box(0.68,1.0,0.1,mat(0x151e33,{rough:0.7}),0,1.22,-0.32,chair);
+cyl(0.05,0.05,0.55,darkMat,0,0.32,0,chair);
+cyl(0.36,0.4,0.06,darkMat,0,0.05,0,chair);
+
+/* holographic gem */
+const pedestal=cyl(0.48,0.64,0.72,mat(0x1c2742,{rough:0.35,metal:0.55}),3.75,0.36,1.25,scene,8);
+pedestal.userData.station='desk';clickables.push(pedestal);
+cyl(0.51,0.51,0.05,trimGold,3.75,0.75,1.25,scene,8);
+const gem=new THREE.Mesh(new THREE.OctahedronGeometry(0.52),
+  mat(0xf5c542,{emissive:0xcc8a00,ei:0.85,rough:0.15,metal:0.65,transparent:true,opacity:0.94}));
+gem.scale.y=1.55;gem.position.set(3.75,1.72,1.25);gem.castShadow=!isMobile;
+gem.userData.station='desk';clickables.push(gem);scene.add(gem);
+const gemWire=new THREE.Mesh(new THREE.OctahedronGeometry(0.56),
+  new THREE.MeshBasicMaterial({color:0xffe9a3,wireframe:true,transparent:true,opacity:0.35}));
+gemWire.scale.y=1.55;gemWire.position.copy(gem.position);scene.add(gemWire);
+const orbitRing=new THREE.Mesh(new THREE.TorusGeometry(0.85,0.018,10,72),
+  new THREE.MeshBasicMaterial({color:0x25d366,transparent:true,opacity:0.8}));
+orbitRing.position.copy(gem.position);orbitRing.rotation.x=Math.PI/2.4;scene.add(orbitRing);
+cyl(0.05,0.3,0.7,new THREE.MeshBasicMaterial({color:0xf5c542,transparent:true,opacity:0.16}),3.75,1.12,1.25,scene,24);
+
+/* product shelf */
+const shelf=new THREE.Group();shelf.position.set(6.15,0,-4.75);scene.add(shelf);
+[-1.25,1.25].forEach(px=>box(0.1,3.3,0.55,darkMat,px,1.65,0,shelf,'products'));
+box(2.7,0.12,0.6,darkMat,0,3.36,0,shelf,'products');
+plane(2.5,0.62,new THREE.MeshBasicMaterial({map:signTex('TOOLS','BUY ONCE · OWN FOREVER','#25d366')}),0,3.78,0.1,shelf,'products');
+const products=[['OnyxIQ Prime','$49 · SEO','#f5c542'],['AgentKit','AI AGENTS','#25d366'],
+  ['PrivateSuite','$39 · PRIVACY','#7c5cff'],['Complete Bundle','$319 · 12 TOOLS','#ff9a3c'],
+  ['Spend Tracker','$29','#4cc9f0'],['WhatsApp Kit','AUTOMATION','#25d366']];
+[0.55,1.62,2.69].forEach((sy,row)=>{
+  box(2.6,0.08,0.58,mat(0x1b2438,{rough:0.4,metal:0.4}),0,sy-0.32,0,shelf);
+  box(2.6,0.035,0.035,row===1?trimGreen:trimGold,0,sy-0.26,0.3,shelf);
+  [-0.62,0.62].forEach((px,col)=>{
+    const p=products[row*2+col];
+    box(0.78,0.96,0.42,mat(0x10182c,{rough:0.5}),px,sy+0.17,0,shelf,'products');
+    plane(0.72,0.9,new THREE.MeshBasicMaterial({map:labelTex(p[0],p[1],p[2])}),px,sy+0.17,0.215,shelf,'products');
+  });});
+
+/* clinic station */
+const clinic=new THREE.Group();clinic.position.set(-5.1,0,-4.55);scene.add(clinic);
+plane(2.9,0.72,new THREE.MeshBasicMaterial({map:signTex('CLINIC','APPOINTMENTS · 24/7','#4cc9f0')}),0,3.55,0.35,clinic,'clinic');
+box(2.9,1.05,0.85,mat(0x14203a,{rough:0.45,metal:0.3}),0,0.53,0.3,clinic,'clinic');
+box(3.05,0.09,1.0,mat(0xdfe9ff,{rough:0.3}),0,1.1,0.3,clinic);
+box(2.9,0.05,0.05,mat(0x0a2a3a,{emissive:0x4cc9f0,ei:1.6}),0,0.92,0.74,clinic);
+box(1.7,1.9,0.08,mat(0x0d1830,{rough:0.7}),0,2.05,-0.35,clinic,'clinic');
+const crossMat=mat(0x0a2a3a,{emissive:0x4cc9f0,ei:2.0});
+box(0.34,1.05,0.07,crossMat,0,2.05,-0.28,clinic,'clinic');
+box(1.05,0.34,0.07,crossMat,0,2.05,-0.28,clinic,'clinic');
+box(0.85,0.56,0.05,mat(0x05080f,{}),-0.85,1.48,0.15,clinic,'clinic');
+plane(0.78,0.5,new THREE.MeshBasicMaterial({map:texWhatsApp}),-0.85,1.48,0.18,clinic,'clinic');
+[-0.8,0.55].forEach(px=>{cyl(0.3,0.3,0.09,mat(0x1d3a5f,{rough:0.6}),px,0.66,1.35,clinic);cyl(0.045,0.045,0.62,darkMat,px,0.31,1.35,clinic);});
+cyl(0.24,0.18,0.42,mat(0x24304a,{}),1.75,0.21,0.9,clinic);
+const plant=new THREE.Mesh(new THREE.IcosahedronGeometry(0.42,1),mat(0x14532d,{rough:0.9}));
+plant.position.set(1.75,0.85,0.9);plant.castShadow=!isMobile;clinic.add(plant);
+
+/* restaurant station */
+const rest=new THREE.Group();rest.position.set(-7.55,0,0.4);rest.rotation.y=Math.PI/2;scene.add(rest);
+plane(3.0,0.75,new THREE.MeshBasicMaterial({map:signTex('RESTAURANT','RESERVATIONS · ORDERS','#ff9a3c')}),0,3.6,0.3,rest,'restaurant');
+box(3.2,1.02,0.9,mat(0x2a1a0e,{rough:0.55}),0,0.51,0.35,rest,'restaurant');
+box(3.35,0.09,1.05,mat(0x4a2f18,{rough:0.35}),0,1.07,0.35,rest);
+box(3.2,0.05,0.05,mat(0x3a1e06,{emissive:0xff9a3c,ei:1.7}),0,0.9,0.82,rest);
+box(1.25,1.54,0.06,darkMat,-1.55,1.95,-0.3,rest,'restaurant');
+plane(1.15,1.44,new THREE.MeshBasicMaterial({map:texMenu}),-1.55,1.95,-0.25,rest,'restaurant');
+[-1.1,0,1.1].forEach(px=>{
+  cyl(0.015,0.015,1.1,darkMat,px,4.45,0.55,rest,8);
+  cyl(0.07,0.3,0.3,mat(0x1b2438,{rough:0.4,metal:0.5}),px,3.78,0.55,rest);
+  const bulb=new THREE.Mesh(new THREE.SphereGeometry(0.09,16,12),new THREE.MeshBasicMaterial({color:0xffc46b}));
+  bulb.position.set(px,3.62,0.55);rest.add(bulb);});
+[-1.0,0,1.0].forEach(px=>{cyl(0.31,0.31,0.09,mat(0x5a3a1e,{rough:0.6}),px,0.68,1.45,rest);cyl(0.045,0.045,0.64,darkMat,px,0.32,1.45,rest);});
+cyl(0.55,0.55,0.06,mat(0xdfe9ff,{rough:0.3}),2.35,0.78,1.5,rest);
+cyl(0.05,0.05,0.75,darkMat,2.35,0.38,1.5,rest);
+[-0.2,0.22].forEach(px=>cyl(0.17,0.13,0.035,mat(0xffffff,{rough:0.25}),2.35+px,0.83,1.5,rest));
+
+/* payment counter */
+const pay=new THREE.Group();pay.position.set(6.6,0,1.1);pay.rotation.y=-0.5;scene.add(pay);
+plane(2.5,0.62,new THREE.MeshBasicMaterial({map:signTex('PAY HERE','JAZZCASH · EASYPAISA · BANK','#f5c542')}),0,2.95,-0.5,pay,'payment');
+box(2.5,1.05,0.85,mat(0x1c1830,{rough:0.45,metal:0.3}),0,0.53,0,pay,'payment');
+box(2.65,0.09,1.0,mat(0x2a2438,{rough:0.3,metal:0.4}),0,1.1,0,pay);
+box(2.5,0.05,0.05,trimGold,0,0.92,0.44,pay);
+const pos=new THREE.Group();pos.position.set(-0.55,1.15,0.05);pos.rotation.x=-0.18;pay.add(pos);
+box(0.95,0.72,0.06,mat(0x05080f,{rough:0.4}),0,0.4,0,pos,'payment');
+plane(0.88,0.65,new THREE.MeshBasicMaterial({map:texPOS}),0,0.4,0.036,pos,'payment');
+box(0.09,0.3,0.09,darkMat,0,0.02,-0.05,pos);
+box(0.34,0.1,0.5,mat(0x141c30,{rough:0.45}),0.62,1.2,0.12,pay,'payment');
+box(0.26,0.03,0.3,trimGreen,0.62,1.26,0.12,pay);
+[0,1,2].forEach(i=>cyl(0.17,0.17,0.045,mat(0xf5c542,{rough:0.25,metal:0.8,emissive:0x664d00,ei:0.5}),1.0,1.17+i*0.05,-0.18,pay));
+
+/* particles */
+const pCount=isMobile?160:320;
+const pGeo=new THREE.BufferGeometry();
+const pPos=new Float32Array(pCount*3);
+for(let i=0;i<pCount;i++){pPos[i*3]=(Math.random()-0.5)*15;pPos[i*3+1]=Math.random()*4.6+0.3;pPos[i*3+2]=Math.random()*9-5;}
+pGeo.setAttribute('position',new THREE.BufferAttribute(pPos,3));
+const particles=new THREE.Points(pGeo,new THREE.PointsMaterial({color:0xf5c542,size:0.035,transparent:true,opacity:0.65}));
+scene.add(particles);
+
+/* camera rig */
+const VIEWS={
+  home:{target:isMobile?[2.0,2.35,-1.4]:[1.15,1.9,-2.0],yaw:0.05,pitch:isMobile?-0.02:0.09,radius:isMobile?9.8:8.7},
+  desk:{target:[1.55,1.75,-2.35],yaw:0.0,pitch:0.1,radius:4.4},
+  products:{target:[6.15,1.8,-4.7],yaw:-0.12,pitch:0.1,radius:4.4},
+  clinic:{target:[-5.1,1.8,-4.4],yaw:0.14,pitch:0.1,radius:4.6},
+  restaurant:{target:[-7.2,1.8,0.4],yaw:Math.PI/2-0.15,pitch:0.1,radius:4.8},
+  payment:{target:[6.5,1.5,1.0],yaw:-0.55,pitch:0.14,radius:4.2}
+};
+const cur={target:new THREE.Vector3(...VIEWS.home.target),yaw:VIEWS.home.yaw,pitch:VIEWS.home.pitch,
+  radius:stillMode?VIEWS.home.radius:VIEWS.home.radius+4.5};
+const goal={target:cur.target.clone(),yaw:cur.yaw,pitch:cur.pitch,radius:VIEWS.home.radius};
+let dragYaw=0,dragPitch=0;
+function applyCamera(){
+  const yaw=cur.yaw+dragYaw,pitch=THREE.MathUtils.clamp(cur.pitch+dragPitch,-0.05,0.62);
+  camera.position.set(
+    cur.target.x+Math.sin(yaw)*Math.cos(pitch)*cur.radius,
+    cur.target.y+Math.sin(pitch)*cur.radius,
+    cur.target.z+Math.cos(yaw)*Math.cos(pitch)*cur.radius);
+  camera.lookAt(cur.target.x,cur.target.y,cur.target.z);
+}
+const panel=document.getElementById('panel');
+function snapToGoal(){cur.target.copy(goal.target);cur.yaw=goal.yaw;cur.pitch=goal.pitch;cur.radius=goal.radius;}
+function goStation(name){
+  document.querySelectorAll('.hotspots button').forEach(b=>b.classList.toggle('active',b.dataset.station===name));
+  dragYaw=0;dragPitch=0;
+  if(name==='reset'||!VIEWS[name]){
+    const v=VIEWS.home;goal.target.set(...v.target);goal.yaw=v.yaw;goal.pitch=v.pitch;goal.radius=v.radius;
+    panel.classList.remove('open');
+  }else{
+    const v=VIEWS[name];goal.target.set(...v.target);goal.yaw=v.yaw;goal.pitch=v.pitch;goal.radius=v.radius;
+    const s=STATIONS[name];
+    document.getElementById('panelTitle').textContent=s.title;
+    document.getElementById('panelText').textContent=s.text;
+    const link=document.getElementById('panelLink');link.href=s.link;link.textContent=s.cta;
+    panel.classList.add('open');
+  }
+  if(stillMode){snapToGoal();renderOnce();}
+}
+document.querySelectorAll('.hotspots button').forEach(b=>b.addEventListener('click',()=>goStation(b.dataset.station)));
+document.getElementById('panelClose').addEventListener('click',()=>panel.classList.remove('open'));
+
+/* drag look + tap raycast */
+const raycaster=new THREE.Raycaster();
+let dragging=false,moved=0,lastX=0,lastY=0;
+canvas.addEventListener('pointerdown',e=>{dragging=true;moved=0;lastX=e.clientX;lastY=e.clientY;canvas.setPointerCapture(e.pointerId);});
+canvas.addEventListener('pointermove',e=>{
+  if(!dragging)return;
+  const dx=e.clientX-lastX,dy=e.clientY-lastY;
+  lastX=e.clientX;lastY=e.clientY;moved+=Math.abs(dx)+Math.abs(dy);
+  dragYaw=THREE.MathUtils.clamp(dragYaw-dx*0.0032,-0.6,0.6);
+  dragPitch=THREE.MathUtils.clamp(dragPitch+dy*0.0022,-0.22,0.4);
+  if(stillMode)renderOnce();
+});
+canvas.addEventListener('pointerup',e=>{
+  dragging=false;
+  if(moved>7)return;
+  const r=canvas.getBoundingClientRect();
+  const ndc=new THREE.Vector2(((e.clientX-r.left)/r.width)*2-1,-((e.clientY-r.top)/r.height)*2+1);
+  raycaster.setFromCamera(ndc,camera);
+  const hit=raycaster.intersectObjects(clickables,false)[0];
+  if(hit&&hit.object.userData.station)goStation(hit.object.userData.station);
+});
+
+/* sizing + loop guards */
+function resize(){
+  renderer.setSize(canvas.clientWidth,canvas.clientHeight,false);
+  camera.aspect=canvas.clientWidth/canvas.clientHeight;camera.updateProjectionMatrix();
+  if(stillMode)renderOnce();
+}
+addEventListener('resize',resize);
+function renderOnce(){applyCamera();renderer.render(scene,camera);}
+let heroVisible=true;
+new IntersectionObserver(en=>{heroVisible=en[0].isIntersecting;},{threshold:0.02}).observe(document.getElementById('hero'));
+const clock=new THREE.Clock();
+function animate(){
+  requestAnimationFrame(animate);
+  if(!heroVisible||document.hidden)return;
+  const t=clock.getElapsedTime();
+  cur.target.lerp(goal.target,0.045);
+  cur.yaw+=(goal.yaw-cur.yaw)*0.045;
+  cur.pitch+=(goal.pitch-cur.pitch)*0.045;
+  cur.radius+=(goal.radius-cur.radius)*0.035;
+  gem.rotation.y=t*0.7;gemWire.rotation.y=-t*0.45;
+  gem.position.y=1.72+Math.sin(t*1.4)*0.09;gemWire.position.y=gem.position.y;
+  orbitRing.position.y=gem.position.y;orbitRing.rotation.z=t*0.6;
+  goldLight.intensity=24+Math.sin(t*1.4)*5;
+  particles.rotation.y=t*0.012;
+  particles.position.y=Math.sin(t*0.25)*0.12;
+  applyCamera();
+  renderer.render(scene,camera);
+}
+resize();
+if(stillMode){snapToGoal();renderOnce();}else animate();
+</script>
+</body></html>
