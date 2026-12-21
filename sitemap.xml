@@ -2,8 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://onyxailabs.me/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://onyxailabs.me/reach/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
   </url>
   <url>
     <loc>https://onyxailabs.me/sovereign/</loc>
@@ -75,7 +82,7 @@
   </url>
   <url>
     <loc>https://onyxailabs.me/guides/ai-chatbot-for-small-business/</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -105,7 +112,7 @@
   </url>
   <url>
     <loc>https://onyxailabs.me/guides/whatsapp-auto-reply-for-small-business/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

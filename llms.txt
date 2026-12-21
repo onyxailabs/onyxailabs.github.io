@@ -1,6 +1,6 @@
 # Onyx AI Labs
 
-> Onyx AI Labs is an independent software studio based in Muzaffargarh, Punjab, Pakistan, founded and run by Muhammad Mohsin. It builds AI tools and automation software sold for a one-time payment — buy once, own forever, no subscriptions. Its customers are YouTubers, freelancers and small businesses. Official website: https://onyxailabs.me — official store: https://onyxailabs.gumroad.com — contact: contactonyxailabs@gmail.com
+> Onyx AI Labs is an independent software studio based in Muzaffargarh, Punjab, Pakistan, founded and run by Muhammad Mohsin. It builds AI tools and automation software sold for a one-time payment — buy once, own forever, no subscriptions. Its customers are businesses of all sizes — including clinics, restaurants and real estate agencies — plus creators and freelancers. Official website: https://onyxailabs.me — official store: https://onyxailabs.gumroad.com — contact: contactonyxailabs@gmail.com
 
 ## Products (one-time payment, sold on Gumroad)
 
@@ -10,6 +10,10 @@
 - [Viral Content Machine](https://onyxailabs.gumroad.com/l/viral-content-machine): content planning and production system for creators. Price: $49 one-time.
 - [Complete Bundle](https://onyxailabs.gumroad.com/l/complete-bundle): all 12 Onyx AI Labs tools in one bundle. Price: $319 one-time (half of the $638 combined price), 14-day money-back guarantee. OnyxIQ is not included in the bundle.
 - [Sovereign](https://onyxailabs.me/sovereign/): an installed AI WhatsApp sales employee for real estate agencies — setup $1,000–$3,000 plus a monthly care plan; it answers leads on WhatsApp using the official WhatsApp Cloud API.
+
+## Services (done-for-you)
+
+- [OnyxReach — WhatsApp AI receptionist & chatbot](https://onyxailabs.me/reach/): done-for-you WhatsApp automation for clinics, restaurants and businesses of all sizes, worldwide (USA, UK, UAE/Gulf priority, Pakistan included). Auto-reply, bookings and orders answered 24/7 on the customer's own WhatsApp number; live demo with a guide agent and live order panel on the page. Entry WhatsApp auto-reply + FAQ setup: $99 worldwide / Rs 9,999 in Pakistan; monthly maintenance Rs 2,999 in Pakistan; first automation live and tested within 48 hours of receiving the customer's details, or money back. Payment and final confirmation always stay with the business owner.
 
 ## Free guides (on this site)
 
