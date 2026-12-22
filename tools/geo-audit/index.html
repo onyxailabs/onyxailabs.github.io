@@ -1,0 +1,177 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Onyx GEO Audit — SEO, AEO & AI Search Visibility Checker | Onyx AI Labs</title>
+<meta name="description" content="Free GEO, AEO and SEO audit: scan any URL for title, meta, schema, FAQ, llms.txt, robots, sitemap and AI citation readiness. Competitor compare, prioritized fix list and PDF report.">
+<link rel="canonical" href="https://onyxailabs.me/tools/geo-audit/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Onyx GEO Audit","applicationCategory":"SEO Tool","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"Onyx AI Labs"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial;background:#070b14;color:#eaf2ff}main{max-width:1120px;margin:auto;padding:28px 18px 70px}
+h1{font-size:clamp(34px,6vw,64px);line-height:1.02;margin:18px 0}h1 span{color:#39e6c3}.sub{color:#a9bad3;font-size:18px;max-width:760px}
+.card{background:#0e1626;border:1px solid #1e2c47;border-radius:20px;padding:20px;margin:18px 0;box-shadow:0 20px 60px #0008}
+label{font-weight:700;display:block;margin:12px 0 6px}input,textarea{width:100%;padding:14px;border-radius:12px;border:1px solid #2a3d63;background:#08101f;color:#fff;font-size:16px}
+button{background:#39e6c3;color:#04231c;border:0;padding:14px 22px;border-radius:999px;font-weight:900;cursor:pointer;margin:14px 8px 0 0}button.alt{background:#16263f;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.score{font-size:48px;font-weight:900}.muted{color:#93a7c4}
+.check{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #1c2a44}.ok{color:#39e6c3}.bad{color:#ff7a7a}.warn{color:#ffd166}
+table{width:100%;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid #1c2a44;text-align:left}pre{white-space:pre-wrap;background:#08101f;padding:14px;border-radius:12px;overflow:auto}
+@media print{body{background:#fff;color:#111}.no-print{display:none}.card{box-shadow:none;border-color:#ccc;background:#fff}}
+</style></head><body><main>
+<p>ONYX AI LABS</p><h1>Will AI <span>recommend you</span> — or your competitor?</h1>
+<p class="sub">One scan for SEO + AEO + GEO: title, meta, schema, FAQ, llms.txt, robots, sitemap, AI-citation readiness, competitor compare and a prioritized fix list.</p>
+
+<section class="card no-print">
+<label>Your website URL</label><input id="url" value="https://onyxailabs.me/" placeholder="https://example.com">
+<label>Competitor URL (optional)</label><input id="comp" placeholder="https://competitor.com">
+<label>Brand / keyword (for AI prompt pack)</label><input id="brand" value="Onyx AI Labs WhatsApp AI receptionist">
+<button onclick="run()">Run full audit</button><button class="alt" onclick="demo()">▶ Demo scan (instant sample)</button><button class="alt" onclick="window.print()">Download PDF report</button>
+<details><summary>Paste HTML fallback (if a site blocks scanning)</summary><textarea id="paste" rows="6" placeholder="Paste page HTML here, then Run"></textarea></details>
+<p id="status" class="muted" role="status"></p><p id="error" style="display:none;background:#3a1220;border:1px solid #ff7a7a;color:#ffd7d7;padding:14px;border-radius:12px"></p></section>
+
+<section id="out"></section>
+
+<section class="card"><h2>Honest limits</h2><p class="muted">This zero-server tool checks public page signals in your browser. It cannot log into Google Search Console, guarantee rankings, or query paid AI engines live — so instead it generates the exact buyer prompts to test in ChatGPT, Claude, Gemini and Perplexity, and scores how citation-ready your page is. Some sites block browser scanning; use Paste HTML then.</p></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function setStatus(s){$('status').textContent=s}
+async function tryFetch(u,opts,ms){
+  const c=new AbortController();const t=setTimeout(()=>c.abort(),ms);
+  try{const r=await fetch(u,{...opts,signal:c.signal});const x=await r.text();return{status:r.status,text:x}}
+  finally{clearTimeout(t)}
+}
+// Tested 22 Dec 2026: allorigins/codetabs return 521/522, corsproxy.io/cors.lol need API keys.
+// r.jina.ai with x-respond-with:html returns full HTML and reflects Origin (CORS-ok). It rate-limits (429) -> retry once.
+async function fetchText(u,label,useProxy=true){
+  // 1) direct (works same-origin / CORS-open sites)
+  try{const r=await tryFetch(u,{},6000);if(r.status>=200&&r.status<300&&r.text.length>20)return r.text}catch(e){}
+  // 2) Jina reader proxy (primary)
+  for(let i=0;useProxy&&i<4;i++){
+    try{
+      if(label)setStatus('Fetching '+label+' via proxy'+(i?' (retry)':'')+'…');
+      const r=await tryFetch('https://r.jina.ai/'+u,{headers:{'x-respond-with':'html'}},25000);
+      if(r.status===429){setStatus('Proxy rate limit — waiting '+(3*(i+1))+'s then retry…');await sleep(3000*(i+1));continue}
+      if(r.status>=200&&r.status<300&&r.text.length>20&&!/^\{"data":null/.test(r.text))return r.text;
+    }catch(e){}
+  }
+  // 3) last-resort proxies
+  for(const p of useProxy?['https://api.allorigins.win/raw?url='+encodeURIComponent(u),'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u)]:[]){
+    try{const r=await tryFetch(p,{},12000);if(r.status>=200&&r.status<300&&r.text.length>100&&/<html|<!doctype/i.test(r.text))return r.text}catch(e){}
+  }
+  return null;
+}
+function audit(html,url,extra){
+  const d=new DOMParser().parseFromString(html,'text/html');
+  const title=(d.querySelector('title')?.textContent||'').trim();
+  const desc=d.querySelector('meta[name="description"]')?.content||'';
+  const h1=[...d.querySelectorAll('h1')].map(x=>x.textContent.trim());
+  const h2=d.querySelectorAll('h2').length;
+  const text=(d.body?.innerText||'').replace(/\s+/g,' ');
+  const words=text.split(' ').filter(Boolean).length;
+  const schemas=[...d.querySelectorAll('script[type="application/ld+json"]')].map(s=>s.textContent);
+  const schemaText=schemas.join(' ');
+  const imgs=[...d.querySelectorAll('img')]; const alt=imgs.filter(i=>i.alt).length;
+  const links=[...d.querySelectorAll('a[href]')];
+  const internal=links.filter(a=>{try{return new URL(a.href,url).hostname===new URL(url).hostname}catch(e){return false}}).length;
+  const faq=/faq|frequently asked/i.test(text)||/FAQPage/.test(schemaText);
+  const checks=[
+   ['SEO','Title present, 30–60 chars',title.length>=30&&title.length<=60,title||'missing',title.length+' chars'],
+   ['SEO','Meta description 120–160 chars',desc.length>=120&&desc.length<=170,desc||'missing',desc.length+' chars'],
+   ['SEO','Exactly one H1',h1.length===1,h1.join(' | ')||'missing',h1.length+' H1'],
+   ['SEO','H2 structure (3+)',h2>=3,h2+' H2 headings',''],
+   ['SEO','Canonical tag',!!d.querySelector('link[rel="canonical"]'),d.querySelector('link[rel="canonical"]')?.href||'missing',''],
+   ['SEO','Open Graph tags',!!d.querySelector('meta[property="og:title"]'),'og:title '+(d.querySelector('meta[property="og:title"]')?'found':'missing'),''],
+   ['SEO','Image alt text',imgs.length===0||alt/imgs.length>=.8,alt+'/'+imgs.length+' images have alt',''],
+   ['SEO','Internal links (5+)',internal>=5,internal+' internal links',''],
+   ['SEO','Content depth 600+ words',words>=600,words+' words',''],
+   ['AEO','FAQ section or FAQPage schema',faq,faq?'found':'missing',''],
+   ['AEO','Question-style headings',[...d.querySelectorAll('h2,h3')].some(h=>/\?|how|what|why|best/i.test(h.textContent)),'buyer questions in headings',''],
+   ['AEO','Answer-first summary near top',words>50,'first text: '+text.slice(0,140),''],
+   ['AEO','Lists / tables for extraction',d.querySelectorAll('ul,ol,table').length>=2,d.querySelectorAll('ul,ol,table').length+' lists/tables',''],
+   ['GEO','JSON-LD schema present',schemas.length>0,schemas.length+' schema blocks',''],
+   ['GEO','Organization / Service / Product schema',/Organization|LocalBusiness|Service|Product|SoftwareApplication|WebApplication/.test(schemaText),'entity schema '+( /Organization|Service|Product/.test(schemaText)?'found':'missing'),''],
+   ['GEO','llms.txt present',extra.llms===undefined?null:!!extra.llms,extra.llms===undefined?'could not check (proxy limit)':extra.llms?'found':'missing',''],
+   ['GEO','robots.txt present',extra.robots===undefined?null:!!extra.robots,extra.robots===undefined?'could not check (proxy limit)':extra.robots?'found':'missing',''],
+   ['GEO','AI crawlers not blocked in robots',extra.robots===undefined?null:!/(GPTBot|ClaudeBot|PerplexityBot|Google-Extended)[\s\S]{0,80}Disallow:\s*\//i.test(extra.robots||''),'check GPTBot/ClaudeBot/PerplexityBot',''],
+   ['GEO','sitemap.xml present',extra.sitemap===undefined?null:!!extra.sitemap,extra.sitemap===undefined?'could not check (proxy limit)':extra.sitemap?'found':'missing',''],
+   ['GEO','Contact / trust signals',/contact|@|whatsapp|phone/i.test(text),'contact signals in page text',''],
+   ['GEO','Pricing / offer clarity',/\$|price|pricing|rs\.?\s?\d/i.test(text),'price/offer mentioned',''],
+  ];
+  const by={SEO:[0,0],AEO:[0,0],GEO:[0,0]};
+  checks.forEach(c=>{if(c[2]===null)return;by[c[0]][1]++;if(c[2])by[c[0]][0]++});
+  const score=k=>by[k][1]?Math.round(by[k][0]/by[k][1]*100):0;
+  const total=Math.round((score('SEO')+score('AEO')+score('GEO'))/3);
+  return {url,title,desc,words,checks,scores:{total,SEO:score('SEO'),AEO:score('AEO'),GEO:score('GEO')}};
+}
+async function scan(url){
+  const origin=new URL(url).origin;
+  setStatus('Fetching '+url+' …');
+  const html=await fetchText(url,'page');
+  if(!html||!/<html|<!doctype|<title/i.test(html)) throw new Error('Scan failed: could not fetch '+url+'. The site or the free proxy blocked it. Try again in 1 minute, try the Demo scan, or use Paste HTML fallback below.');
+  const extra={};
+  for(const [k,p] of [['llms','/llms.txt'],['robots','/robots.txt'],['sitemap','/sitemap.xml']]){
+    setStatus('Checking '+p+' …');
+    const x=await fetchText(origin+p,p,false); // direct only: save proxy quota for main page
+    // Jina wraps text files in <pre>; a 404 page also returns HTML, so verify content shape
+    if(x===null)extra[k]=undefined;
+    else if(k==='robots')extra[k]=/user-agent/i.test(x)?x:'';
+    else if(k==='sitemap')extra[k]=/<urlset|<sitemapindex/i.test(x)?x:'';
+    else extra[k]=/<!doctype html|<title>404|not found/i.test(x.slice(0,400))?'':x;
+    await sleep(600);
+  }
+  return audit(html,url,extra);
+}
+function render(a,comp){
+  const fixes=a.checks.filter(c=>c[2]===false);
+  const brand=$('brand').value||'your brand';
+  const prompts=[`Best ${brand} alternatives?`,`Who should I hire for ${brand}?`,`Compare ${brand} vs competitors, with prices.`,`Is ${brand} trustworthy? Cite sources.`];
+  let h=`<section class="card"><h2>Report — ${esc(a.url)}</h2><div class="grid">
+  ${Object.entries(a.scores).map(([k,v])=>`<div class="card"><div class="muted">${k} SCORE</div><div class="score">${v}</div><div class="muted">/100</div></div>`).join('')}
+  </div><p><b>Title:</b> ${esc(a.title||'missing')}<br><b>Meta:</b> ${esc(a.desc||'missing')}<br><b>Words:</b> ${a.words}</p></section>`;
+  h+=`<section class="card"><h2>Prioritized fix list (${fixes.length})</h2>${fixes.length?fixes.map((c,i)=>`<div class="check"><span class="bad">✗</span><div><b>${i+1}. [${c[0]}] ${c[1]}</b><br><span class="muted">Now: ${esc(c[3])} ${esc(c[4])}</span></div></div>`).join(''):'<p class="ok">No failed checks. Keep content fresh and collect reviews.</p>'}</section>`;
+  h+=`<section class="card"><h2>All checks</h2>${a.checks.map(c=>`<div class="check"><span class="${c[2]===null?'warn':c[2]?'ok':'bad'}">${c[2]===null?'?':c[2]?'✓':'✗'}</span><div><b>[${c[0]}] ${c[1]}</b><br><span class="muted">${esc(c[3])} ${esc(c[4])}</span></div></div>`).join('')}</section>`;
+  if(comp){h+=`<section class="card"><h2>Competitor compare</h2><table><tr><th>Score</th><th>You</th><th>Competitor</th></tr>${Object.keys(a.scores).map(k=>`<tr><td>${k}</td><td>${a.scores[k]}</td><td>${comp.scores[k]}</td></tr>`).join('')}</table><p class="muted">Competitor: ${esc(comp.url)} — ${esc(comp.title)}</p></section>`}
+  h+=`<section class="card"><h2>AI visibility prompt pack</h2><p class="muted">Paste each prompt into ChatGPT, Claude, Gemini and Perplexity. Note: are you mentioned, cited, or replaced by a competitor?</p><pre>${prompts.join('\n')}</pre></section>`;
+  $('out').innerHTML=h;
+}
+function demo(scroll=true){
+  $('error').style.display='none';
+  const words=('<p>Our WhatsApp AI receptionist replies to customers in seconds, books appointments on your calendar, sends reminders and hands over to your team when needed. Clinics, restaurants and service businesses use it to stop losing orders at night. Setup is done for you in 48 hours, pricing is clear, and support is one message away on WhatsApp. Contact us at hello@example.com or on WhatsApp for a live demo and honest pricing.</p>').repeat(6);
+  const html=`<!doctype html><html><head><title>WhatsApp AI Receptionist for Clinics and Restaurants</title>
+  <meta name="description" content="WhatsApp AI receptionist that replies in seconds, books appointments, sends reminders and confirms orders 24/7 for clinics, restaurants and businesses.">
+  <link rel="canonical" href="https://demo.example.com/"><meta property="og:title" content="WhatsApp AI Receptionist">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Demo Co"}<\/script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[]}<\/script></head>
+  <body><h1>WhatsApp AI Receptionist that books for you</h1>${words}
+  <h2>How does it work?</h2><ul><li>Instant reply</li><li>Calendar booking</li><li>Reminders</li></ul>
+  <h2>What does it cost?</h2><p>Price: $99 setup. Pricing is fixed, no hidden charges.</p>
+  <h2>Frequently asked questions</h2><table><tr><td>Setup time</td><td>48 hours</td></tr></table>
+  <img src="a.png" alt="dashboard"><a href="/pricing">Pricing</a><a href="/contact">Contact</a><a href="/about">About</a><a href="/faq">FAQ</a><a href="/demo">Demo</a>
+  </body></html>`;
+  const a=audit(html,'https://demo.example.com/ (SAMPLE)',{llms:'# Demo',robots:'User-agent: *\nAllow: /',sitemap:'<urlset></urlset>'});
+  render(a,null);
+  setStatus('Demo scan done — this is sample data. Enter your URL and press Run full audit for a real scan.');
+  if(scroll)$('out').scrollIntoView({behavior:'smooth'});
+}
+async function run(){
+  $('error').style.display='none';setStatus('Scanning…');
+  try{
+    let url=$('url').value.trim(); if(!url)throw new Error('Please enter a website URL first, or press Demo scan.');
+    if(!/^https?:/.test(url))url='https://'+url;
+    new URL(url);
+    let a;
+    if($('paste').value.trim().length>100){a=audit($('paste').value,url,{llms:undefined,robots:undefined,sitemap:undefined})}
+    else a=await scan(url);
+    let comp=null;
+    if($('comp').value.trim()){let c=$('comp').value.trim();if(!/^https?:/.test(c))c='https://'+c;setStatus('Scanning competitor…');comp=await scan(c)}
+    render(a,comp);setStatus('Done ✓ — report below.');
+    $('out').scrollIntoView({behavior:'smooth'});
+  }catch(e){
+    setStatus('');
+    $('error').textContent='⚠ '+e.message;
+    $('error').style.display='block';
+  }
+}
+// Show instant sample so the page is never blank
+demo(false);setStatus('Demo sample loaded. Enter your URL and press Run full audit.');
+
+</script></body></html>
