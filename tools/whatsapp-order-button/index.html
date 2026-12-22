@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free WhatsApp Order Button Generator — Onyx AI Labs</title>
+<meta name="description" content="Add a WhatsApp order and booking button to any website in 1 minute. Customers pick a service, tap once, and the order lands in your WhatsApp. Free generator by Onyx AI Labs.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#070b12;color:#eef3f8}
+.wrap{max-width:1080px;margin:auto;padding:28px 18px 70px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.08;margin:8px 0}
+.sub{color:#a9b8c8;font-size:17px;max-width:680px}
+.badge{display:inline-block;background:#0e2a1c;color:#3ddc84;border:1px solid #1d5c3a;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:#0d1420;border:1px solid #1c2a3d;border-radius:18px;padding:20px}
+label{display:block;font-size:13px;color:#9fb2c7;margin:14px 0 6px;font-weight:600}
+input,textarea,select{width:100%;background:#081019;border:1px solid #24374f;color:#fff;border-radius:10px;padding:11px 12px;font-size:15px}
+textarea{min-height:84px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{cursor:pointer;border:0;border-radius:11px;padding:12px 16px;font-weight:700;font-size:15px}
+.primary{background:#22c55e;color:#04140a;width:100%;margin-top:18px}
+.ghost{background:#16263c;color:#dbeafe}
+code{display:block;white-space:pre-wrap;word-break:break-all;background:#05090f;border:1px solid #1c2a3d;border-radius:10px;padding:12px;font-size:12px;color:#9fd8b4;max-height:170px;overflow:auto}
+.preview{position:relative;min-height:430px;background:linear-gradient(160deg,#101c2e,#0a111d);border-radius:14px;overflow:hidden;padding:22px}
+.preview h3{margin:0 0 6px;font-size:24px}.preview p{color:#a9b8c8}
+.skel{height:12px;background:#1b2b42;border-radius:6px;margin:14px 0}.skel.s{width:55%}
+#fab{position:absolute;right:18px;bottom:18px;background:#22c55e;color:#04140a;border-radius:999px;padding:13px 18px;font-weight:800;box-shadow:0 10px 30px rgba(34,197,94,.35)}
+#pop{position:absolute;right:18px;bottom:76px;width:min(300px,86%);background:#fff;color:#111;border-radius:16px;padding:16px;box-shadow:0 18px 50px rgba(0,0,0,.5);display:none}
+#pop h4{margin:0 0 4px}#pop p{color:#555;font-size:13px;margin:0 0 10px}
+#pop select{background:#fff;color:#111;border-color:#ccc}
+#pop a{display:block;text-align:center;background:#22c55e;color:#04140a;text-decoration:none;font-weight:800;padding:11px;border-radius:10px;margin-top:10px}
+#pop small{display:block;text-align:center;color:#888;margin-top:8px}
+.note{color:#8fa4ba;font-size:13px;margin-top:12px}
+.money{margin-top:18px;background:linear-gradient(135deg,#0e2a1c,#0d1420);border:1px solid #1d5c3a;border-radius:18px;padding:20px}
+.money a{color:#3ddc84;font-weight:700}
+</style></head><body><div class="wrap">
+<span class="badge">FREE TOOL · NO SIGNUP · 1 MINUTE</span>
+<h1>WhatsApp Order Button for Your Website</h1>
+<p class="sub">Customers pick what they want, tap once, and the order lands in your WhatsApp — already written for them. Works on any website: clinic, restaurant, shop, salon, agency.</p>
+<div class="grid">
+<section class="card"><h2 style="margin-top:0">1. Fill this</h2>
+<label>Business name</label><input id="biz" value="Your Business">
+<label>Your WhatsApp number (with country code)</label><input id="num" value="923001234567" inputmode="tel">
+<label>Greeting customers see</label><input id="greet" value="Assalam o Alaikum! Order karna hai?">
+<div class="row"><div><label>Button text</label><input id="btn" value="Order on WhatsApp"></div>
+<div><label>Button colour</label><select id="col"><option value="#22c55e">Green</option><option value="#0ea5e9">Blue</option><option value="#f59e0b">Amber</option><option value="#111827">Black</option></select></div></div>
+<label>Services / products — one per line, price after |</label>
+<textarea id="items">Haircut | Rs 800
+Beard trim | Rs 400
+Full package | Rs 1,500</textarea>
+<button class="primary" onclick="build()">Generate my button</button>
+<p class="note">Nothing is sent anywhere. The code is made in your browser.</p>
+<h2>2. Paste this on your website</h2>
+<code id="code">Press Generate…</code>
+<div class="row" style="margin-top:12px"><button class="ghost" onclick="copyCode()">Copy embed code</button>
+<button class="ghost" onclick="copyLink()">Copy order link</button></div>
+<p class="note" id="msg"></p></section>
+<section class="card"><h2 style="margin-top:0">Live preview — tap the button</h2>
+<div class="preview"><h3 id="pvBiz">Your Business</h3><p>Your website, with orders coming straight to WhatsApp.</p>
+<div class="skel"></div><div class="skel s"></div><div class="skel"></div><div class="skel s"></div>
+<div id="pop"><h4 id="popBiz">Your Business</h4><p id="popGreet"></p><select id="popItems"></select>
+<a id="popGo" target="_blank" rel="noopener">Send order on WhatsApp</a><small>Powered by Onyx AI Labs</small></div>
+<button id="fab" onclick="toggle()">Order on WhatsApp</button></div>
+<div class="money"><h3 style="margin-top:0">Want it to reply &amp; book by itself, 24/7?</h3>
+<p style="color:#b9c9da">This free button sends the order. The paid OnyxReach setup answers, books appointments, sends reminders and follows up — even while you sleep. Custom paid setup, done for you.</p>
+<a href="https://onyxailabs.me/reach/" target="_blank" rel="noopener">See the live demo →</a></div>
+</section></div></div>
+<script>
+let orderLink='';
+function items(){return document.getElementById('items').value.split('\n').map(s=>s.trim()).filter(Boolean)}
+function build(){
+ const biz=v('biz'),num=v('num').replace(/\D/g,''),greet=v('greet'),btn=v('btn'),col=v('col'),list=items();
+ document.getElementById('pvBiz').textContent=biz;document.getElementById('popBiz').textContent=biz;
+ document.getElementById('popGreet').textContent=greet;
+ const fab=document.getElementById('fab');fab.textContent=btn;fab.style.background=col;
+ const sel=document.getElementById('popItems');sel.innerHTML=list.map(i=>`<option>${i}</option>`).join('');
+ const upd=()=>{const t=encodeURIComponent(`Assalam o Alaikum ${biz}! Mujhe ye chahiye: ${sel.value}. Naam: ___  Address/Time: ___`);
+  orderLink=`https://wa.me/${num}?text=${t}`;document.getElementById('popGo').href=orderLink};
+ sel.onchange=upd;upd();
+ const code=`<script>(function(){var b=document.createElement('a');b.textContent=${JSON.stringify(btn)};b.href=${JSON.stringify(orderLink)};b.target='_blank';b.style.cssText='position:fixed;right:18px;bottom:18px;z-index:9999;background:${col};color:#fff;font:700 15px system-ui;padding:13px 18px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3)';document.body.appendChild(b);var s=document.createElement('small');s.textContent='Powered by Onyx AI Labs';s.style.cssText='position:fixed;right:22px;bottom:2px;z-index:9999;font:10px system-ui;color:#888';document.body.appendChild(s)})();<\/script>`;
+ document.getElementById('code').textContent=code;
+ document.getElementById('msg').textContent='Ready. Paste the code before </body> on your site, or share the order link anywhere.';
+}
+function v(id){return document.getElementById(id).value.trim()}
+function toggle(){const p=document.getElementById('pop');p.style.display=p.style.display==='block'?'none':'block'}
+function copyCode(){navigator.clipboard.writeText(document.getElementById('code').textContent);document.getElementById('msg').textContent='Embed code copied.'}
+function copyLink(){navigator.clipboard.writeText(orderLink);document.getElementById('msg').textContent='Order link copied: '+orderLink}
+build();
+</script></body></html>
