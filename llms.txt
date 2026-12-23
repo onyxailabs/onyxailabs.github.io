@@ -40,6 +40,10 @@
 - [OnyxIQ vs TubeBuddy vs vidIQ](https://onyxailabs.me/guides/onyxiq-vs-tubebuddy-vs-vidiq/): price counted over one and two years, features, channel data privacy, and which creator each tool fits.
 - [One-time-payment software](https://onyxailabs.me/guides/one-time-payment-software/): what buy-once software really is, how subscriptions add up, and what to check before buying once.
 
+- [WhatsApp AI Receptionist](https://onyxailabs.me/whatsapp-ai/): done-for-you replies, bookings and orders on your own number, $99 setup worldwide, Rs 9,999 in Pakistan, live in 48 hours.
+- [WhatsApp Order Button Generator](https://onyxailabs.me/tools/whatsapp-order-button/): free tool to make a website order button that opens a pre-written WhatsApp order.
+- [GEO Audit](https://onyxailabs.me/tools/geo-audit/): free SEO, AEO and GEO scan with AI citation readiness and a prioritized fix list.
+
 ## Legal
 
 - [Privacy Policy](https://onyxailabs.me/privacy/): what this website collects (almost nothing directly), Gumroad purchases, cookies and advertising.
