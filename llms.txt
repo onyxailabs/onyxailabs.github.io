@@ -11,6 +11,8 @@
 - [Complete Bundle](https://onyxailabs.gumroad.com/l/complete-bundle): all 12 Onyx AI Labs tools in one bundle. Price: $319 one-time (half of the $638 combined price), 14-day money-back guarantee. OnyxIQ is not included in the bundle.
 - [Sovereign](https://onyxailabs.me/sovereign/): an installed AI WhatsApp sales employee for real estate agencies — setup $1,000–$3,000 plus a monthly care plan; it answers leads on WhatsApp using the official WhatsApp Cloud API.
 
+- [SelfLinker](https://onyxailabs.me/selflinker/): local workflow automation with 642 connectors, built-in CRM, AI models and MCP — runs on the buyer's own Windows/Mac/Linux computer, no server, no per-task bill. A Zapier/Make/n8n alternative. 3-day free trial, then $19/month Pro (Starter $9, Agency $49) on Gumroad: https://onyxailabs.gumroad.com/l/selflinker
+
 ## Services (done-for-you)
 
 - [OnyxReach — WhatsApp AI receptionist & chatbot](https://onyxailabs.me/reach/): done-for-you WhatsApp automation for clinics, restaurants and businesses of all sizes, worldwide (USA, UK, UAE/Gulf priority, Pakistan included). Auto-reply, bookings and orders answered 24/7 on the customer's own WhatsApp number; live demo with a guide agent and live order panel on the page. Entry WhatsApp auto-reply + FAQ setup: $99 worldwide / Rs 9,999 in Pakistan; monthly maintenance Rs 2,999 in Pakistan; first automation live and tested within 48 hours of receiving the customer's details, or money back. Payment and final confirmation always stay with the business owner.
