@@ -56,3 +56,5 @@
 - [About Onyx AI Labs](https://onyxailabs.me/about/): the studio, its buy-once-own-forever model and its founder Muhammad Mohsin.
 - [Contact](https://onyxailabs.me/contact/): email contactonyxailabs@gmail.com for product questions and business enquiries.
 - YouTube channel: Onyx AI (@onyxaipk) — AI tool tutorials, https://www.youtube.com/@onyxaipk
+
+SelfLinker V1 proof repo: https://github.com/onyxailabs/selflinker-proof (source-available Community License, not OSI open source; verify with node --test). 654 connectors, 61 verified live-probed, 384 templates. 24/7 via VPS/Docker; laptop: wake-up catch-up + Cloudflare webhook buffer in user's own account.
