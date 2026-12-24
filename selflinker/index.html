@@ -14,7 +14,7 @@
 <body><main>
 <p><a href="/">Home</a> · <a href="/whatsapp-ai/">WhatsApp AI</a> · <a href="/tools/">Free Tools</a> · <a href="/reach/">Live Demo</a> · <a href="/partners/">Agency Partners</a> · <a href="/guides/">Guides</a> · <a href="/contact/">Contact</a></p>
 <h1>SelfLinker V1 — <span class="glow">654 connectors. No Python. Zero servers.</span></h1>
-<p><strong>Connect all your apps. Automate locally. No Python. No server.</strong> SelfLinker is drag-and-drop workflow automation that runs on your own computer — Windows, Mac or Linux. Double-click to start, or one command. No per-task bill, no cloud lock-in, and your data stays with you. Version 16.1 is stress-tested: 87 automated checks covering API pagination, security attacks, license forgery and load.</p>
+<p><strong>Connect all your apps. Automate locally. No Python. No server.</strong> SelfLinker is drag-and-drop workflow automation that runs on your own computer — Windows, Mac or Linux. Double-click to start, or one command. No per-task bill, no cloud lock-in, and your data stays with you. SelfLinker V1 (1.0.0) is stress-tested: 96 automated checks covering API pagination, security attacks, license forgery and load.</p>
 <p><a class="btn" href="https://onyxailabs.gumroad.com/l/selflinker">Start free forever — Pro trial 14 days</a> <a class="btn" href="https://www.facebook.com/reel/1500515474868805/">Watch the intro video</a></p>
 
 <div class="card"><h2>Get SelfLinker</h2>
@@ -31,12 +31,13 @@
 <li><strong>Magic Autopilot</strong> — Leak Hunter finds lost revenue in your local data, What-If Simulator dry-runs a workflow with zero sends, Self-Heal diagnoses errors and patches the workflow</li>
 <li><strong>Messaging built in</strong> — Twilio, Meta WhatsApp Cloud API, Vonage, MessageBird and 20+ official messaging providers</li>
 <li><strong>MCP included</strong> — connect AI agents to your workflows, or expose SelfLinker itself as an MCP server</li>
+<li><strong>Best open-source embeds</strong> — Playwright browser node (Apache-2.0 optional companion you install; honest QUEUED until then), MCP/FastMCP pack with 9 tools and ready Claude/Cursor/VS Code configs, Ollama + built-in local RAG document Q&amp;A (zero API bill), Temporal-style durable journal (crash-resume, no duplicate sends), local analytics + OpenTelemetry export to your own collector. Only MIT/Apache companions, never bundled — the download stays ~0.6 MB, zero dependencies. AGPL/fair-code engines are never embedded</li>
 <li><strong>Execution history + 1-click rerun</strong> — every run recorded with its data snapshot, error workflows, dead-letter queue and webhook dedupe</li>
 <li><strong>Cron schedules, sub-workflows, pin data</strong> — full cron syntax, reusable sub-workflows, test with pinned sample data</li>
 <li><strong>384 workflow templates</strong> — lead capture to WhatsApp welcome, appointment and invoice reminders, review requests, cart recovery, AI lead qualifier and more</li>
 <li><strong>Encrypted named credentials</strong> — AES-256-GCM local vault; secrets never appear in exports, backups or logs</li>
 <li><strong>Real API pagination</strong> — cursor, offset, page and Link-header styles handled, with loop protection and honest truncation flags</li>
-<li><strong>Stress-tested security (v1)</strong> — 87 automated checks: sandbox escapes, drive-by attacks, forged licenses and secret leaks all blocked; you can run the test suite yourself</li>
+<li><strong>Stress-tested security (v1)</strong> — 96 automated checks: sandbox escapes, drive-by attacks, forged licenses and secret leaks all blocked; you can run the test suite yourself</li>
 <li><strong>Legal only</strong> — official APIs only; unofficial WhatsApp mods, bulk spam and fake engagement are refused with a legal alternative</li>
 </ul></div>
 
@@ -68,7 +69,8 @@
 <h3>How much does it cost?</h3><p>Community $0 forever (unlimited local runs). Pro $19/month after a 14-day trial; Agency $49/month.</p>
 <h3>Which computers does it run on?</h3><p>Windows, macOS and Linux with Node 18 or newer. No Python, no Docker required. It does not run on a phone.</p>
 <h3>How is SelfLinker different from self-hosted n8n?</h3><p>Honestly: n8n Community is free and its node ecosystem is mature. SelfLinker is for people who want CRM, AI models, MCP, 384 ready workflow templates, a support team and Magic Autopilot built into one small local tool — without Docker, Python or server upkeep, and with execution history, 1-click rerun, cron schedules, encrypted named credentials and full API pagination included. Coming from n8n? SelfLinker imports n8n workflow JSON (credentials are never imported).</p>
-<h3>Is it secure?</h3><p>Version 16.1 passed 87 automated stress and security checks: every common API pagination style, drive-by website attacks on localhost, code-sandbox escape attempts, forged license keys, secret leaks in exports, and load tests. Credentials sit in an AES-256-GCM encrypted local vault and secrets are redacted from every export and log. Local mode contacts no Onyx server at all; the optional sign-in relay is used only if you choose managed 1-click sign-in.</p>
+<h3>Is it secure?</h3><p>SelfLinker V1 (1.0.0) passed 96 automated stress and security checks: every common API pagination style, drive-by website attacks on localhost, code-sandbox escape attempts, forged license keys, secret leaks in exports, and load tests. Credentials sit in an AES-256-GCM encrypted local vault and secrets are redacted from every export and log. Local mode contacts no Onyx server at all; the optional sign-in relay is used only if you choose managed 1-click sign-in.</p>
+<h3>Are Playwright, RAG and Temporal included?</h3><p>Local RAG, the durable journal, local analytics and the MCP server are built in with zero download. Playwright, Ollama, Qdrant/Chroma, a Temporal server and an OpenTelemetry collector are optional MIT/Apache companions you install yourself — SelfLinker detects them and queues honestly until they are present. Nothing heavy is bundled.</p>
 <h3>Is my data private?</h3><p>Yes. In local mode workflows, CRM leads and keys stay on your computer and SelfLinker contacts no Onyx server. The sign-in relay exists only as an opt-in for managed 1-click sign-in, and it never stores your tokens or account data.</p>
 </div>
 
