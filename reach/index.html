@@ -322,7 +322,7 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
 <section class="two">
   <div class="card">
     <h2>Payment — worldwide + Pakistan</h2>
-    <p class="sub"><strong>International (USA/UK/UAE/Gulf and the rest of the world):</strong> Gumroad / card payment, in split milestones (half advance, half when the work goes live). <strong>Pakistan:</strong> JazzCash / Easypaisa: <strong>03201847179</strong> · Bank: <strong>Meezan Bank</strong> (account details on confirmation — the owner shares them once the deal is final). Split payment on both routes: 50% advance, 50% when live.</p>
+    <p class="sub"><strong>International (USA/UK/UAE/Gulf and the rest of the world):</strong> Gumroad / card payment, in split milestones (half advance, half when the work goes live). <strong>Pakistan:</strong> JazzCash / Easypaisa / Meezan Bank (payment details shared privately on confirmation, once the deal is final). Split payment on both routes: 50% advance, 50% when live.</p>
     <p class="note">⚠ Manual verification: after paying, send the screenshot to the owner, who verifies it in his own account before confirming — a screenshot alone is not proof. The agent never takes money.</p>
     <p class="note">Refund: money back under the 48-hour guarantee condition (first automation not live and tested within 48 hours of receiving your details). Any further refund terms are given in writing by the owner before the deal is final.</p>
   </div>
@@ -331,7 +331,7 @@ footer{margin-top:54px;color:var(--muted);font-size:14px;border-top:1px solid va
     <p class="sub">Small start, then step by step:</p>
     <p class="note">1. $99 micro-offer (international entry, worldwide) / Rs 9,999 local Pakistan (auto-reply + FAQ)<br>
     2. Booking + order agent (custom quote)<br>
-    3. Monthly maintenance — Rs 2,999/mo from the first month: new question/answer and flow updates, small changes, monthly report (chats handled, orders received). The limit is clear: major new features are quoted custom.<br>
+    3. Care plan (separate from the one-time setup fee) — Rs 2,999/mo from the first month in Pakistan; worldwide care quoted upfront before you pay: new question/answer and flow updates, small changes, monthly report (chats handled, orders received). The limit is clear: major new features are quoted custom.<br>
     4. Complete Bundle $319 / custom build</p>
   </div>
 </section>
@@ -419,7 +419,7 @@ function priceList(){
 function replyEnglish(raw){
   var s=raw.toLowerCase();
   if(/(jazzcash|easypaisa|bank|split|refund|advance|ادائیگی|جاز کیش|ایزی پیسہ|بینک|پیشگی|رقم واپس|واپسی)/.test(s))
-    return "Worldwide payment: international customers (USA/UK/UAE/Gulf and beyond) pay by Gumroad/card with split milestones — 50% advance, 50% when live. In Pakistan: JazzCash/Easypaisa on 03201847179, or Meezan Bank transfer (bank account details on confirmation from the owner). After paying, send the screenshot to the owner, who verifies in his own account. I never take money.";
+    return "Worldwide payment: international customers (USA/UK/UAE/Gulf and beyond) pay by Gumroad/card with split milestones — 50% advance, 50% when live. In Pakistan: JazzCash/Easypaisa or Meezan Bank transfer (payment details shared privately on confirmation from the owner). After paying, send the screenshot to the owner, who verifies in his own account. I never take money.";
   if(/(free|muft|مفت)/.test(s))
     return "A free tool means you install it, learn it and fix it yourself — and when it breaks, nobody answers. Here setup is done for you, tested on your own number, with a 48-hour guarantee, real support and a monthly report. Free costs nothing, but missed orders cost plenty.";
   if(/(guarantee|48|first.win|slot|ضمانت|گارنٹی|48 گھنٹے)/.test(s))
@@ -448,7 +448,7 @@ function replyEnglish(raw){
   if(/(review|feedback|rating|جائزہ|ریویو|درجہ بندی)/.test(s))
     return "Thank you. The 'Honest review' section below takes your stars and your real words — good or bad. We never edit or fake reviews.";
   if(/(pay|payment|paisa|advance|buy|kharid|پیسے|خرید|ادا)/.test(s))
-    return "One clear boundary: I never take money; payment and the final yes stay with the owner. The route: Gumroad/card in split milestones for international customers; JazzCash/Easypaisa on 03201847179 or Meezan Bank transfer (account details on confirmation) in Pakistan. Half advance, half when live; the owner verifies the screenshot in his own account.";
+    return "One clear boundary: I never take money; payment and the final yes stay with the owner. The route: Gumroad/card in split milestones for international customers; JazzCash/Easypaisa or Meezan Bank transfer (payment details shared privately on confirmation) in Pakistan. Half advance, half when live; the owner verifies the screenshot in his own account.";
   if(/(clinic|salon|restaurant|shop|store|real estate|hotel|dukaan|کلینک|سیلون|ریسٹورنٹ|دکان|ہوٹل)/.test(s))
     return "Perfect fit — businesses like yours miss the most messages at night and during rush. The agent takes bookings/orders, answers common questions, and you watch it live. The $99 micro-offer is the right start. Shall I place a demo order?";
   if(/(salaam|assalam|hello|hi|hey|السلام علیکم|سلام|ہیلو)/.test(s))
@@ -788,7 +788,7 @@ Array.prototype.forEach.call(document.querySelectorAll('#journeyBtns .chip'),fun
 </script>
 <section style="max-width:1080px;margin:auto;padding:20px"><h2>What is included, in one list?</h2>
 <ul><li>Instant replies on your own number, 24 hours a day</li><li>Bookings with real calendar slots and reminders</li><li>Orders collected in chat with full details</li><li>Approval flow for sensitive replies</li><li>Leads saved to a sheet or CRM</li><li>Missed-call follow-up and review requests</li></ul>
-<table><tr><th>Plan</th><th>Setup</th><th>Care</th></tr>
-<tr><td>Worldwide</td><td>$99</td><td>Quoted first</td></tr>
-<tr><td>Pakistan</td><td>Rs 9,999</td><td>Rs 2,999 per month</td></tr></table></section><footer style="max-width:1080px;margin:auto;padding:20px"><p>By Muhammad Mohsin, founder. Updated December 2026. <a href="https://www.youtube.com/@onyxaipk">YouTube</a> · <a href="https://www.facebook.com/Onyxailabs">Facebook</a> · <a href="https://www.instagram.com/onyx_ai_official">Instagram</a> · <a href="https://x.com/Onyxai_labs">X</a> · <a href="https://www.tiktok.com/@mohsinakram871">TikTok</a> · <a href="/contact/">Contact</a></p></footer></body>
+<p>Setup fee and care plan are always separate, never mixed. Software kits on Gumroad are one-time purchases with a 14-day refund; managed WhatsApp deployments separate the one-time build fee from the monthly care plan.</p><table><tr><th>Plan</th><th>One-time setup</th><th>Monthly care plan</th></tr>
+<tr><td>Worldwide</td><td>$99</td><td>Quoted upfront before you pay</td></tr>
+<tr><td>Pakistan</td><td>Rs 9,999 (Rs 5,000 advance)</td><td>Rs 2,999 per month from month one</td></tr></table></section><footer style="max-width:1080px;margin:auto;padding:20px"><p>By Muhammad Mohsin, founder. Updated December 2026. <a href="https://www.youtube.com/@onyxaipk">YouTube</a> · <a href="https://www.facebook.com/Onyxailabs">Facebook</a> · <a href="https://www.instagram.com/onyx_ai_official">Instagram</a> · <a href="https://x.com/Onyxai_labs">X</a> · <a href="https://www.tiktok.com/@mohsinakram871">TikTok</a> · <a href="/contact/">Contact</a></p></footer></body>
 </html>
